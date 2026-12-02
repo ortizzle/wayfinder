@@ -1,0 +1,547 @@
+{
+ "v": 4,
+ "records": {
+  "unit-hist-u8-p4": {
+   "id": "unit-hist-u8-p4",
+   "type": "unit",
+   "updatedAt": 1796205495835,
+   "classId": "history",
+   "quarter": 2,
+   "title": "Unit 8 · 4 The French and Indian War",
+   "srcName": "Colonial America Practice Packet (History, Unit 8), page 6",
+   "source": "Her class’s Colonial America Practice Packet",
+   "summary": {
+    "text": "How European powers claimed land, the French and Indian War, and Franklin’s \"Join, or Die.\" cartoon: who made it, when, for whom and what it means.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This war is where the road to the American Revolution begins.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain who made \"Join, or Die.\", when, for whom and what it means",
+     "from": "source"
+    },
+    {
+     "text": "Explain who fought the French and Indian War and why",
+     "from": "added"
+    },
+    {
+     "text": "Describe what the Treaty of Paris of 1763 did",
+     "from": "added"
+    },
+    {
+     "text": "Explain how the war led to new taxes on the colonists",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the last page of her class’s Colonial America Practice Packet, The French and Indian War. That page is almost all questions: a Do Now about how European powers decided who controlled what land, and four questions about the \"JOIN, or DIE.\" cartoon printed on it. The packet does not answer them, so nearly everything here is added, flagged as a study suggestion. Added: Franklin, 1754, the Pennsylvania Gazette, the audience, the message, the Albany Plan, and the war itself (who fought, the Ohio Valley, the Treaty of Paris of 1763 and the taxes that followed). The one thing taken straight from the page is the cartoon’s own labels, read off the picture.\n\nThe cartoon cannot be shown in the app, so the cards describe it in words. Its four packet questions are written answers; the cards give what a good answer covers.\n\nThe packet is a blank practice copy with no answer key, so every multiple-choice answer was worked out independently. Its written parts (the Do Nows, Early Finishers and 2–3 sentence answers) cannot be graded by the app, so the cards carry what a good answer would include and she can check her own writing against them. No test date is printed in the packet.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Say the four cartoon answers out loud: who, when, for whom, what it means. Then a round.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "How European powers claimed land",
+     "def": "**By exploring it, settling it, signing treaties over it, and fighting wars for it.**\n• Two countries often claimed the same land\n• The Native nations already living there were rarely asked",
+     "hint": "Explore, settle, sign, fight.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "New France",
+     "def": "**France’s colony in North America: Canada, the Great Lakes and the Mississippi River valley.**\n• Few French colonists, mostly fur traders\n• They traded with Native nations and often became their allies",
+     "hint": "Huge land, few settlers, lots of beaver pelts.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The French and Indian War",
+     "def": "**A war from 1754 to 1763 between Britain and France for control of North America.**\n• Named for Britain’s enemies: the French and their Native allies\n• Part of a bigger worldwide war called the Seven Years’ War",
+     "hint": "Named for who the British were fighting.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The Ohio River Valley",
+     "def": "**The land west of the Appalachian Mountains that both Britain and France claimed, where the war began.**\n• British colonists wanted to settle it\n• The French built forts to keep them out",
+     "hint": "Two claims, one valley.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Native nations in the war",
+     "def": "**Many Native nations sided with the French, who mostly came to trade rather than clear land for farms.**\n• The Iroquois leaned toward the British\n• Native nations chose sides to protect their own land and trade",
+     "hint": "Traders were less of a threat than farmers.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "George Washington in the war",
+     "def": "**A young Virginia officer whose 1754 fight in the Ohio Valley helped start the war.**\n• Twenty-one years later he led the colonial army in the Revolution",
+     "hint": "The future first president got his start here.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Join, or Die.",
+     "def": "**A 1754 political cartoon by Benjamin Franklin, printed in his newspaper, the Pennsylvania Gazette.**\n• A snake cut into eight pieces, each labeled for a colony or region\n• The words \"JOIN, or DIE.\" are printed underneath",
+     "hint": "Franklin, 1754, a snake in pieces.",
+     "from": "added"
+    },
+    {
+     "id": "c7",
+     "term": "The labels on the snake",
+     "def": "**Each piece is a colony or group of colonies: S.C., N.C., V., M., P., N.J., N.Y. and N.E.**\n• V. = Virginia, M. = Maryland, P. = Pennsylvania, N.E. = all of New England\n• Georgia and Delaware are left out",
+     "hint": "Read the snake from tail (South Carolina) to head (New England).",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "The message of Join, or Die",
+     "def": "**The colonies had to unite, or they would be destroyed one by one.**\n• An old belief said a cut snake could live again if its pieces were joined before sunset\n• Franklin wanted the colonies to join together against the French and their allies",
+     "hint": "Apart, each piece dies. Together, the snake lives.",
+     "from": "added"
+    },
+    {
+     "id": "c9",
+     "term": "Who Join, or Die was for",
+     "def": "**The colonists in Britain’s American colonies, and their leaders.**\n• Franklin printed it while colonial leaders were meeting at Albany, New York, to talk about working together",
+     "hint": "He was talking to his fellow colonists.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "The Albany Plan",
+     "def": "**Franklin’s 1754 plan to unite the colonies under one council for defense; the colonies turned it down.**\n• It was the first serious plan to join the colonies",
+     "hint": "Albany is where the meeting was held.",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "Political cartoon",
+     "def": "**A drawing that uses pictures, symbols and few words to make a point about a public issue.**\n• Ask four things: who made it, when, for whom, and what it wants you to think",
+     "hint": "A cartoon with an argument.",
+     "from": "added"
+    },
+    {
+     "id": "c12",
+     "term": "The Treaty of Paris, 1763",
+     "def": "**It ended the war: France lost Canada and its land east of the Mississippi River to Britain.**\n• Britain also gained Florida from Spain\n• A different Treaty of Paris, in 1783, ended the American Revolution",
+     "hint": "1763: the end of New France on the mainland.",
+     "from": "added"
+    },
+    {
+     "id": "c13",
+     "term": "After the war",
+     "def": "**Britain was deep in debt from the war, so it began taxing the colonists, and they were angry.**\n• Britain also banned settling west of the Appalachians, in the Proclamation of 1763\n• These quarrels led toward the American Revolution",
+     "hint": "Winning the war cost money, and Britain sent the bill to the colonies.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who created the 1754 cartoon of a snake cut into pieces above the words \"JOIN, or DIE.\"?",
+     "opts": [
+      "Benjamin Franklin",
+      "George Washington",
+      "Paul Revere",
+      "Thomas Jefferson"
+     ],
+     "ans": 0,
+     "hint": "He was a printer with a Philadelphia newspaper.",
+     "steps": [
+      "The cartoon ran in the Pennsylvania Gazette.",
+      "That newspaper’s printer was Benjamin Franklin.",
+      "He drew it while pushing a plan to unite the colonies."
+     ],
+     "ex": {
+      "main": "**Benjamin Franklin.** Paul Revere made famous drawings too, but later, about the Boston Massacre. Washington was fighting in the Ohio Valley that year.",
+      "tip": "Franklin: printer, inventor, cartoonist."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In what year was \"Join, or Die.\" first printed?",
+     "opts": [
+      "1620",
+      "1754",
+      "1763",
+      "1776"
+     ],
+     "ans": 1,
+     "hint": "It came out when the French and Indian War began.",
+     "steps": [
+      "The French and Indian War began in 1754.",
+      "Franklin printed the cartoon that same year.",
+      "1763 is when the war ended, and 1776 is the Declaration of Independence."
+     ],
+     "ex": {
+      "main": "**1754.** It was printed as the war with France began. It was reused in 1776, which is why that year is the trap.",
+      "tip": "Start of the war, start of the snake."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What was the message of \"Join, or Die.\"?",
+     "opts": [
+      "Snakes were a danger to settlers moving west",
+      "The colonies should break away from Britain",
+      "The colonies had to unite or be destroyed",
+      "Each colony should defend itself alone"
+     ],
+     "ans": 2,
+     "hint": "What happens to a snake cut into pieces?",
+     "steps": [
+      "Each piece of the snake is a colony.",
+      "Apart, the pieces are dead.",
+      "Joined, the snake could live.",
+      "So the colonies had to unite or be destroyed."
+     ],
+     "ex": {
+      "main": "**The colonies had to unite or be destroyed.** In 1754 that meant uniting against France, not breaking from Britain. Colonists reused the cartoon for independence twenty years later.",
+      "tip": "The snake is the colonies; the cuts are their divisions."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who was the intended audience of \"Join, or Die.\"?",
+     "opts": [
+      "Native nations in the Ohio Valley",
+      "The French army in Canada",
+      "The king and lords in London",
+      "The colonists and their leaders"
+     ],
+     "ans": 3,
+     "hint": "Who did Franklin want to unite?",
+     "steps": [
+      "The snake’s pieces are the colonies.",
+      "Franklin wanted the colonies to join together.",
+      "So he was speaking to his fellow colonists and their leaders."
+     ],
+     "ex": {
+      "main": "**The colonists and their leaders.** It ran in a colonial newspaper while colonial leaders met at Albany to talk about uniting.",
+      "tip": "Ask who the cartoon is trying to persuade."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "In \"Join, or Die.\", the snake’s pieces are labeled N.E., N.Y., N.J., P., M., V., N.C. and S.C. What do the labels stand for?",
+     "opts": [
+      "Colonies, or groups of colonies",
+      "Battles of the French and Indian War",
+      "Native nations allied with France",
+      "Rivers in the Ohio River Valley"
+     ],
+     "ans": 0,
+     "hint": "N.Y. and N.J. are a big clue.",
+     "steps": [
+      "N.Y. is New York and N.J. is New Jersey.",
+      "P. is Pennsylvania and V. is Virginia.",
+      "N.E. stands for all of New England together.",
+      "So the labels are colonies, or groups of them."
+     ],
+     "ex": {
+      "main": "**Colonies, or groups of colonies.** Each piece of the snake is one part of British America, from South Carolina at the tail to New England at the head.",
+      "tip": "Read the labels like map abbreviations."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why did Franklin draw a snake cut into pieces, rather than one whole snake?",
+     "opts": [
+      "To show the French army had already been beaten",
+      "To show the colonies were divided, and weak apart",
+      "To warn settlers about the snakes out in the west",
+      "To show the colonies had already joined together"
+     ],
+     "ans": 1,
+     "hint": "What does the cut say about the colonies?",
+     "steps": [
+      "A whole snake would mean the colonies were united.",
+      "The cuts show they were not.",
+      "A cut snake cannot survive.",
+      "So divided colonies were in danger."
+     ],
+     "ex": {
+      "main": "**To show the colonies were divided and weak apart.** The cuts are the problem; joining them is Franklin’s answer.",
+      "tip": "In a political cartoon, every detail is a choice. Ask why."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "The French and Indian War was fought mainly between which two powers?",
+     "opts": [
+      "France and Spain",
+      "Britain and Spain",
+      "Britain and France",
+      "Spain and Portugal"
+     ],
+     "ans": 2,
+     "hint": "The war is named for one side’s enemies.",
+     "steps": [
+      "British colonists fought the French and their Native allies.",
+      "Spain and Portugal were not the main fighters in North America here.",
+      "So the two powers were Britain and France."
+     ],
+     "ex": {
+      "main": "**Britain and France.** They were fighting over North America, especially the Ohio River Valley.",
+      "tip": "Two empires, one continent."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why is it called the French and Indian War?",
+     "opts": [
+      "Only French soldiers and Native warriors took part in it",
+      "It is named for a war between the French and Native nations",
+      "Native nations fought against both France and Britain",
+      "It is named for Britain’s enemies: France and its Native allies"
+     ],
+     "ans": 3,
+     "hint": "It is named from the British colonists’ point of view.",
+     "steps": [
+      "British colonists named the war.",
+      "They were fighting the French.",
+      "Many Native nations fought beside the French.",
+      "So it was named for both of those enemies."
+     ],
+     "ex": {
+      "main": "**It is named for Britain’s enemies: the French and their Native allies.** The French and the Native nations were mostly on the same side, against Britain.",
+      "tip": "Named for the enemy, not the place."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which land, claimed by both Britain and France, helped start the war in 1754?",
+     "opts": [
+      "The Ohio River Valley",
+      "The coast of New England",
+      "The Florida peninsula",
+      "The Rio Grande valley"
+     ],
+     "ans": 0,
+     "hint": "It lay just west of the Appalachian Mountains.",
+     "steps": [
+      "British colonists wanted to settle west of the Appalachians.",
+      "The French built forts there to keep them out.",
+      "That land was the Ohio River Valley."
+     ],
+     "ex": {
+      "main": "**The Ohio River Valley.** Both empires claimed it, and the first fighting broke out there in 1754.",
+      "tip": "Two claims on one valley started the war."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why did many Native nations side with the French rather than the British?",
+     "opts": [
+      "The French promised to give them all of Canada for keeps",
+      "The French mostly came to trade, not to clear farmland",
+      "The British had no soldiers anywhere in North America",
+      "The French had already beaten the Spanish Armada"
+     ],
+     "ans": 1,
+     "hint": "Which newcomers were taking more land?",
+     "steps": [
+      "British colonists kept clearing land for farms.",
+      "French colonists were mostly fur traders.",
+      "Traders were less of a threat to Native land.",
+      "So many Native nations allied with France."
+     ],
+     "ex": {
+      "main": "**The French mostly came to trade, not to farm.** British settlers kept pushing onto Native land, which made them the bigger threat.",
+      "tip": "Ask which side threatened their land more."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What did the Treaty of Paris of 1763 do?",
+     "opts": [
+      "Started the war by splitting the Ohio Valley in two halves",
+      "Ended the war and gave France all of Britain’s colonies",
+      "Ended the war; France lost its land east of the Mississippi",
+      "Made the thirteen colonies an independent country at last"
+     ],
+     "ans": 2,
+     "hint": "Which side won the war?",
+     "steps": [
+      "Britain won the French and Indian War.",
+      "The treaty that ended it was signed in Paris in 1763.",
+      "France gave up Canada and its land east of the Mississippi.",
+      "The colonies’ independence came with a different Treaty of Paris, in 1783."
+     ],
+     "ex": {
+      "main": "**It ended the war and gave Britain France’s land east of the Mississippi.** Watch the date: the Treaty of Paris of 1783 is the one that ended the Revolution.",
+      "tip": "Two Treaties of Paris: 1763 ends this war, 1783 ends the Revolution."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "After winning the war, Britain was deep in debt. What did it do next that angered the colonists?",
+     "opts": [
+      "It let colonists settle anywhere they liked out west",
+      "It handed all of its colonies back to France",
+      "It stopped protecting the colonies at all",
+      "It began taxing the colonists to help pay for it"
+     ],
+     "ans": 3,
+     "hint": "Someone had to pay for the war.",
+     "steps": [
+      "The war cost Britain a fortune.",
+      "Britain decided the colonists should help pay.",
+      "It passed new taxes on them.",
+      "It also banned settling west of the Appalachians, so it did not open the west."
+     ],
+     "ex": {
+      "main": "**It began taxing the colonists.** Britain also banned settling west of the mountains. Both angered the colonists and led toward the Revolution.",
+      "tip": "War debt → taxes → anger → revolution."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Two European empires both claim the same river valley. How did European powers usually settle a claim like that?",
+     "opts": [
+      "With treaties, and often by fighting wars",
+      "By letting the Native nations living there vote",
+      "By giving it to whichever had more churches",
+      "By letting the first farmer there draw the border"
+     ],
+     "ans": 0,
+     "hint": "Think about how the French and Indian War started and ended.",
+     "steps": [
+      "Britain and France both claimed the Ohio Valley.",
+      "They fought a war over it.",
+      "A treaty decided who kept the land afterward."
+     ],
+     "ex": {
+      "main": "**With treaties, and often wars.** The French and Indian War is the example: a fight over a shared claim, ended by a treaty. The Native nations who lived there were rarely asked.",
+      "tip": "Claims were settled by force and by paper."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which future American leader fought as a young Virginia officer in the French and Indian War?",
+     "opts": [
+      "Benjamin Franklin",
+      "George Washington",
+      "Thomas Jefferson",
+      "John Adams"
+     ],
+     "ans": 1,
+     "hint": "He later led the colonial army in the Revolution.",
+     "steps": [
+      "Franklin was a printer in Philadelphia.",
+      "Jefferson and Adams were still young students.",
+      "Washington led Virginia soldiers into the Ohio Valley in 1754."
+     ],
+     "ex": {
+      "main": "**George Washington.** His fight in the Ohio Valley in 1754 helped start the war. Twenty years later he commanded the colonial army.",
+      "tip": "Washington learned soldiering in this war."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is a political cartoon meant to do?",
+     "opts": [
+      "Report the news with no opinion of its own",
+      "Tell a funny story that has no real message",
+      "Make a point about a public issue with pictures",
+      "Teach newspaper readers how to draw animals"
+     ],
+     "ans": 2,
+     "hint": "Political means it is about public life and government.",
+     "steps": [
+      "A political cartoon is about a public issue.",
+      "It uses pictures and symbols, and few words.",
+      "It wants you to agree with its point."
+     ],
+     "ex": {
+      "main": "**To make a point about a public issue.** It is an argument drawn as a picture. Ask who made it, when, for whom, and what it wants you to think.",
+      "tip": "Every political cartoon has an argument."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events in order, from earliest to latest.",
+     "opts": [
+      "William Penn founds Pennsylvania",
+      "Franklin prints \"Join, or Die.\"",
+      "The Treaty of Paris ends the war",
+      "Britain begins taxing the colonists"
+     ],
+     "ans": 0,
+     "hint": "The cartoon came out as the war began.",
+     "steps": [
+      "Penn founded Pennsylvania in 1681.",
+      "Franklin printed the cartoon in 1754, as the war began.",
+      "The Treaty of Paris ended the war in 1763.",
+      "Britain began taxing the colonists right after, to pay its war debt."
+     ],
+     "ex": {
+      "main": "**1681, 1754, 1763, then the new taxes.** The taxes came after the war because the war was what Britain needed the money for.",
+      "tip": "Cause, then effect: the war came before the taxes that paid for it."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

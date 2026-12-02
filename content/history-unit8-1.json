@@ -1,0 +1,575 @@
+{
+ "v": 4,
+ "records": {
+  "unit-hist-u8-p1": {
+   "id": "unit-hist-u8-p1",
+   "type": "unit",
+   "updatedAt": 1796205495826,
+   "classId": "history",
+   "quarter": 2,
+   "title": "Unit 8 · 1 The Age of Exploration",
+   "srcName": "Colonial America Practice Packet (History, Unit 8), page 1",
+   "source": "Her class’s Colonial America Practice Packet",
+   "summary": {
+    "text": "Why Europeans explored, who went first, Columbus and the explorers who sailed around Africa, the Columbian Exchange, and how the triangular trade worked, from the first page of the Colonial America Practice Packet.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Every colony in the rest of this unit exists because of the voyages in this part.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain why Europeans explored between 1450 and 1700",
+     "from": "source"
+    },
+    {
+     "text": "Name the first colonizing powers and the explorer of 1492",
+     "from": "source"
+    },
+    {
+     "text": "Give examples of the Columbian Exchange",
+     "from": "source"
+    },
+    {
+     "text": "Describe what moved on each side of the triangular trade",
+     "from": "source"
+    },
+    {
+     "text": "Explain how the Renaissance led to exploration",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the first page of her class’s Colonial America Practice Packet (The Age of Exploration), plus the triangular-trade fill-in from the Southern Colonies page and the \"who controlled which areas by 1700\" Early Finisher. From the packet: the motives, Spain and Portugal, Columbus, Vespucci, the Columbian Exchange and the three sides of the triangular trade. Added, flagged as study suggestions: the dates of Dias and da Gama, the Renaissance tools, raw vs. manufactured goods, the Middle Passage, smallpox, and who held what in 1700.\n\nTwo small things on the page: it spells Bartolomeu Dias as \"Bartholomew\" (both are used) and Great Britain as \"Great Britian\". The Columbus question says \"in traditional history\" because Norse sailors reached North America first; the card says so.\n\nThe packet is a blank practice copy with no answer key, so every multiple-choice answer was worked out independently. Its written parts (the Do Nows, Early Finishers and 2–3 sentence answers) cannot be graded by the app, so the cards carry what a good answer would include and she can check her own writing against them. No test date is printed in the packet.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Flashcards first, then a round. The triangular trade is the part worth saying out loud.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Age of Exploration",
+     "def": "**About 1450 to 1700, when European countries sent ships across the oceans to trade, claim land and build colonies.**\n• Spain and Portugal went first\n• England, France and the Netherlands followed",
+     "hint": "Ships, not armies on foot: the oceans were the road.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Why Europeans explored",
+     "def": "**For spices and gold, and for new trade routes to Asia.**\n• Spices like pepper and cinnamon were worth a fortune in Europe\n• The overland routes to Asia were long, slow and costly, so explorers looked for a way by sea\n• Finding new continents was a RESULT of exploring, not the reason for it",
+     "hint": "Gold, spices, and a shortcut to Asia.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "How the Renaissance led to exploration",
+     "def": "**The Renaissance brought new learning and better tools, and they made long ocean voyages possible.**\n• Better maps, the magnetic compass and the astrolabe helped sailors find their way\n• The printing press spread maps and travelers’ stories\n• Curious, wealthy rulers and merchants were ready to pay for voyages",
+     "hint": "New ideas plus new tools equals ships that could go farther.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The first colonizing powers",
+     "def": "**Spain and Portugal.**\n• Spain: Mexico, Central America, most of South America, and Florida\n• Portugal: Brazil\n• England and France came to North America later",
+     "hint": "The two countries on the Iberian Peninsula, closest to the Atlantic routes.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Christopher Columbus",
+     "def": "**Sailed west from Spain in 1492, reached the Caribbean, and began lasting contact between Europe and the Americas.**\n• He was looking for a sea route to Asia, not a new continent\n• Norse sailors led by Leif Erikson reached North America about 500 years earlier, but did not stay, which is why historians say “in traditional history”",
+     "hint": "In fourteen hundred ninety-two, Columbus sailed the ocean blue.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Explorers who sailed around Africa",
+     "def": "**Henry the Navigator, Bartolomeu Dias and Vasco da Gama went SOUTH and EAST around Africa, not west.**\n• Henry the Navigator: a Portuguese prince who paid for voyages down Africa’s coast\n• Bartolomeu Dias (also spelled Bartholomew): rounded the southern tip of Africa, 1488\n• Vasco da Gama: sailed all the way around Africa to India, 1498",
+     "hint": "Portugal went around Africa; Spain went west.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Amerigo Vespucci",
+     "def": "**The Americas are named after him.**\n• An Italian explorer who argued these lands were a “New World,” not part of Asia\n• A mapmaker wrote “America” on a map in 1507, from his first name",
+     "hint": "Amerigo → America.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "The Columbian Exchange",
+     "def": "**The movement of plants, animals, people and diseases between the Americas and Europe, Africa and Asia after 1492.**\n• To the Americas: horses, cattle, pigs, wheat\n• To Europe: potatoes, corn, tomatoes, cacao\n• Diseases like smallpox crossed too, and killed huge numbers of Native Americans",
+     "hint": "Named for Columbus, because his voyages started it.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Triangular trade",
+     "def": "**A three-sided trade route across the Atlantic between Europe, Africa and the Americas.**\n• Americas → Europe: raw materials like sugarcane and tobacco, and precious metals like silver\n• Europe → Africa: manufactured goods\n• Africa → Americas: enslaved men, women and children, forced to work on plantations",
+     "hint": "Three corners: Europe, Africa, the Americas.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "The triangular trade",
+       "head": [
+        "From",
+        "To",
+        "What was carried"
+       ],
+       "rows": [
+        [
+         "The Americas",
+         "Europe",
+         "Raw materials (sugarcane, tobacco) and silver"
+        ],
+        [
+         "Europe",
+         "Africa",
+         "Manufactured goods"
+        ],
+        [
+         "Africa",
+         "The Americas",
+         "Enslaved people, forced to work on plantations"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "c9",
+     "term": "Raw materials and manufactured goods",
+     "def": "**Raw materials come straight from the land; manufactured goods are made out of them.**\n• Cotton is a raw material; cloth woven from it is a manufactured good\n• Europe bought raw materials from its colonies and sold back the finished goods",
+     "hint": "Raw = as it grew or was dug up. Manufactured = made by people.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "The Middle Passage",
+     "def": "**The forced voyage of enslaved Africans across the Atlantic to the Americas.**\n• People were chained and crowded below deck for weeks\n• Many did not survive the crossing",
+     "hint": "The middle side of the triangle.",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "Who controlled what by 1700",
+     "def": "**Spain held Mexico, Central and South America (but not Brazil) and Florida; France held Canada and the Mississippi valley; England held the Atlantic coast.**\n• Portugal held Brazil\n• The Dutch had held New York until England took it in 1664",
+     "hint": "Spain south, France north and inland, England along the coast.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "Who held what by 1700",
+       "head": [
+        "Power",
+        "Where"
+       ],
+       "rows": [
+        [
+         "Spain",
+         "Mexico, Central and most of South America, Florida"
+        ],
+        [
+         "Portugal",
+         "Brazil"
+        ],
+        [
+         "France",
+         "Canada and the Mississippi valley"
+        ],
+        [
+         "England",
+         "The Atlantic coast of North America"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why did European rulers pay for voyages across the oceans between 1450 and 1700?",
+     "opts": [
+      "To find spices, gold and new sea routes to Asia",
+      "To prove to doubters that the earth was round",
+      "To escape a famine that had emptied Europe",
+      "To find land for building bigger castles"
+     ],
+     "ans": 0,
+     "hint": "Think about what Europeans wanted to BUY.",
+     "steps": [
+      "Spices and gold were worth a fortune in Europe.",
+      "Getting spices from Asia over land was slow and costly.",
+      "A sea route to Asia would make trading cheaper and faster.",
+      "So the reason was spices, gold and new routes to Asia."
+     ],
+     "ex": {
+      "main": "**Spices, gold and a sea route to Asia.** Educated Europeans already knew the earth was round; the question was whether a ship could reach Asia by sea and make money doing it.",
+      "tip": "Wealth and trade drove exploration. New continents were a surprise along the way."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A merchant in 1490 pays a fortune for a small bag of pepper that came overland from Asia. Why would a sea route to Asia interest him?",
+     "opts": [
+      "It would make pepper rarer and even costlier",
+      "It could bring spices to Europe more cheaply",
+      "It would let him grow pepper in Europe",
+      "It would end the demand for spices in Europe"
+     ],
+     "ans": 1,
+     "hint": "Why is the pepper so expensive in the first place?",
+     "steps": [
+      "Spices traveled thousands of miles over land.",
+      "Every trader along the way added to the price.",
+      "A ship could carry far more, with fewer middlemen.",
+      "So a sea route meant cheaper spices."
+     ],
+     "ex": {
+      "main": "**A sea route could bring spices more cheaply.** Fewer traders in between and bigger cargoes meant a lower cost, and a big profit for whoever controlled the route.",
+      "tip": "When a question asks WHY someone explored, follow the money."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which two countries were the first major colonizing powers in the Americas?",
+     "opts": [
+      "England and the Netherlands",
+      "France and England",
+      "Spain and Portugal",
+      "France and Portugal"
+     ],
+     "ans": 2,
+     "hint": "They sit side by side on the Iberian Peninsula.",
+     "steps": [
+      "Columbus sailed for Spain in 1492.",
+      "Portugal claimed Brazil soon after.",
+      "England and France built colonies later, mostly in North America.",
+      "So the first two were Spain and Portugal."
+     ],
+     "ex": {
+      "main": "**Spain and Portugal.** They started exploring first, so they claimed land first. England and France came to North America about a century later.",
+      "tip": "First explorers, first colonies."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In traditional history, who was the first European to sail west across the Atlantic and begin lasting contact with the Americas?",
+     "opts": [
+      "Bartolomeu Dias",
+      "Leif Erikson the Norse",
+      "Vasco da Gama",
+      "Christopher Columbus"
+     ],
+     "ans": 3,
+     "hint": "Lasting contact is the key phrase.",
+     "steps": [
+      "Leif Erikson reached North America about the year 1000, but the Norse did not stay.",
+      "Dias and da Gama sailed around Africa, not west.",
+      "Columbus sailed west in 1492, and contact never stopped after that.",
+      "So the answer is Columbus."
+     ],
+     "ex": {
+      "main": "**Christopher Columbus.** Leif Erikson got there first, which is why historians say \"traditional history,\" but his visit did not lead to lasting contact. Columbus’s did.",
+      "tip": "Leif Erikson is the trap: first to arrive, but not lasting."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A Portuguese captain sails all the way around the southern tip of Africa in 1498 and reaches India. Who is he?",
+     "opts": [
+      "Vasco da Gama",
+      "Bartolomeu Dias",
+      "Christopher Columbus",
+      "Amerigo Vespucci"
+     ],
+     "ans": 0,
+     "hint": "Two Portuguese captains rounded Africa. Only one reached India.",
+     "steps": [
+      "Columbus and Vespucci sailed west, to the Americas.",
+      "Dias rounded the tip of Africa in 1488 but turned back.",
+      "Da Gama went on and reached India in 1498.",
+      "So the answer is Vasco da Gama."
+     ],
+     "ex": {
+      "main": "**Vasco da Gama.** Dias proved a ship could get around Africa; da Gama used that route to reach India ten years later.",
+      "tip": "Dias: the tip of Africa. Da Gama: all the way to India."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Who were the Americas named after?",
+     "opts": [
+      "Christopher Columbus",
+      "Amerigo Vespucci",
+      "Henry Hudson",
+      "Bartolomeu Dias"
+     ],
+     "ans": 1,
+     "hint": "Say the explorer’s first name out loud.",
+     "steps": [
+      "Columbus thought he had reached Asia.",
+      "Another Italian explorer argued these lands were a New World.",
+      "A mapmaker named the land after him in 1507.",
+      "His first name was Amerigo."
+     ],
+     "ex": {
+      "main": "**Amerigo Vespucci.** Columbus is the famous name, but he believed he had reached Asia. Vespucci saw that it was a New World, and a mapmaker put his first name on the map.",
+      "tip": "Amerigo → America."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Tomatoes from the Americas became part of Italian cooking, and cattle from Spain spread across Mexico. Both are effects of what?",
+     "opts": [
+      "The Silk Road to China",
+      "The Renaissance in Italy",
+      "The Columbian Exchange",
+      "The Asian spice trade"
+     ],
+     "ans": 2,
+     "hint": "Something crossed the Atlantic in BOTH directions.",
+     "steps": [
+      "Tomatoes went from the Americas to Europe.",
+      "Cattle went from Europe to the Americas.",
+      "That two-way swap of plants and animals began after 1492.",
+      "It is called the Columbian Exchange."
+     ],
+     "ex": {
+      "main": "**The Columbian Exchange.** It was a swap of plants, animals and diseases in both directions across the Atlantic. The Silk Road and the spice trade connected Europe with Asia, not the Americas.",
+      "tip": "Two directions across the Atlantic means the Columbian Exchange."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these traveled FROM the Americas TO Europe in the Columbian Exchange?",
+     "opts": [
+      "Sheep and oats",
+      "Horses and cattle",
+      "Wheat and pigs",
+      "Corn and cacao"
+     ],
+     "ans": 3,
+     "hint": "Which of these grew in the Americas before 1492?",
+     "steps": [
+      "Horses, cattle, pigs, sheep, wheat and oats all came from Europe.",
+      "Corn and cacao were grown by Native Americans.",
+      "They crossed to Europe after 1492.",
+      "So the answer is corn and cacao."
+     ],
+     "ex": {
+      "main": "**Corn and cacao.** Both were grown in the Americas long before Europeans arrived. Every other pair went the other way, from Europe to the Americas.",
+      "tip": "Chocolate, corn, potatoes and tomatoes: all from the Americas."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why did diseases like smallpox harm Native Americans far more than they harmed Europeans?",
+     "opts": [
+      "Native Americans had never met them, so had no defense",
+      "European medicine only worked on European bodies",
+      "The diseases first began in the Americas and spread",
+      "Native Americans lived in colder, wetter places"
+     ],
+     "ans": 0,
+     "hint": "Bodies build defenses against germs they have met before.",
+     "steps": [
+      "Smallpox had spread in Europe for centuries.",
+      "Many Europeans who survived it had built up defenses.",
+      "Native Americans had never been exposed to it.",
+      "So it spread fast and killed huge numbers of people."
+     ],
+     "ex": {
+      "main": "**They had never been exposed, so they had no defenses.** Europeans had lived with smallpox for centuries. In the Americas it was brand new, and it spread through whole communities.",
+      "tip": "New germ + no defenses = disaster."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On one side of the triangular trade, ships carried tobacco, sugar and silver across the Atlantic. Where were they headed?",
+     "opts": [
+      "Africa",
+      "Europe",
+      "The Americas",
+      "Asia"
+     ],
+     "ans": 1,
+     "hint": "Who wanted raw materials to turn into finished goods?",
+     "steps": [
+      "Tobacco, sugar and silver came from the Americas.",
+      "Europe turned raw materials into manufactured goods.",
+      "So these ships sailed from the Americas to Europe."
+     ],
+     "ex": {
+      "main": "**Europe.** Raw materials and precious metals flowed from the colonies to Europe, where they were sold or made into finished goods.",
+      "tip": "Raw materials went to Europe; finished goods left it."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What did European ships carry to Africa on the triangular trade?",
+     "opts": [
+      "Precious metals like silver and gold",
+      "Raw materials like sugarcane and tobacco",
+      "Manufactured goods like cloth and tools",
+      "Grain grown in the Middle colonies"
+     ],
+     "ans": 2,
+     "hint": "Europe made things. What would it have to trade?",
+     "steps": [
+      "Europe turned raw materials into manufactured goods.",
+      "Those goods were shipped to Africa.",
+      "There they were traded for enslaved people.",
+      "So the ships to Africa carried manufactured goods."
+     ],
+     "ex": {
+      "main": "**Manufactured goods.** Cloth, tools and guns made in Europe were traded in Africa for enslaved people, who were then shipped to the Americas.",
+      "tip": "Each side of the triangle carried something different. Learn all three."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Cotton grown on a plantation is shipped to a mill and woven into cloth. Which part of that is the manufactured good?",
+     "opts": [
+      "The ship",
+      "The cotton",
+      "The plantation",
+      "The cloth"
+     ],
+     "ans": 3,
+     "hint": "Which one did people MAKE out of something else?",
+     "steps": [
+      "Cotton comes straight from a plant: a raw material.",
+      "The mill turns it into something new.",
+      "Something made from raw materials is a manufactured good.",
+      "So the cloth is the manufactured good."
+     ],
+     "ex": {
+      "main": "**The cloth.** The cotton is the raw material; the cloth is what people manufactured from it.",
+      "tip": "Ask: did it grow, or was it made?"
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "How did the Renaissance help lead to the Age of Exploration?",
+     "opts": [
+      "Its new learning and tools made long voyages possible",
+      "It ended trade with Asia, so Europe ran out of spices",
+      "It forced Spain to give its colonies to England",
+      "It brought horses and potatoes to Europe"
+     ],
+     "ans": 0,
+     "hint": "Think about maps, the compass and the printing press.",
+     "steps": [
+      "The Renaissance was a time of new learning in Europe.",
+      "It brought better maps and tools like the compass and astrolabe.",
+      "Those let sailors cross open ocean.",
+      "So it made long voyages possible."
+     ],
+     "ex": {
+      "main": "**New learning and better tools made long voyages possible.** Better maps, navigation tools and curious, wealthy sponsors all came out of the Renaissance.",
+      "tip": "Renaissance = new ideas and tools; exploration = using them at sea."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "By 1700, which European power claimed most of what is now Canada and the Mississippi River valley?",
+     "opts": [
+      "England",
+      "France",
+      "Spain",
+      "Portugal"
+     ],
+     "ans": 1,
+     "hint": "Think of the fur traders along rivers and lakes.",
+     "steps": [
+      "England held the Atlantic coast.",
+      "Spain held lands to the south.",
+      "Portugal held Brazil.",
+      "France claimed Canada and the Mississippi valley."
+     ],
+     "ex": {
+      "main": "**France.** New France stretched from Canada down the Mississippi. England held the coast, Spain the south.",
+      "tip": "France north and inland, England on the coast, Spain to the south."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these voyages and events in order, from earliest to latest.",
+     "opts": [
+      "Dias rounds the southern tip of Africa",
+      "Columbus reaches the Caribbean",
+      "Da Gama reaches India by sea",
+      "A mapmaker names the new lands America"
+     ],
+     "ans": 0,
+     "hint": "Columbus sailed in 1492. Which came before him?",
+     "steps": [
+      "Dias rounded Africa in 1488.",
+      "Columbus reached the Caribbean in 1492.",
+      "Da Gama reached India in 1498.",
+      "The name America first appeared on a map in 1507."
+     ],
+     "ex": {
+      "main": "**Dias (1488), Columbus (1492), da Gama (1498), the name America (1507).** Portugal’s route around Africa and Spain’s route west were being tried at the same time.",
+      "tip": "1492 is the anchor date. Place everything else around it."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

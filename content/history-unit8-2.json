@@ -1,0 +1,495 @@
+{
+ "v": 4,
+ "records": {
+  "unit-hist-u8-p2": {
+   "id": "unit-hist-u8-p2",
+   "type": "unit",
+   "updatedAt": 1796205495829,
+   "classId": "history",
+   "quarter": 2,
+   "title": "Unit 8 · 2 England’s Colonies and New England",
+   "srcName": "Colonial America Practice Packet (History, Unit 8), pages 2–3",
+   "source": "Her class’s Colonial America Practice Packet",
+   "summary": {
+    "text": "How England started its colonies (joint-stock companies, royal charters and the Spanish Armada), and the New England colonies: the Pilgrims, the Puritans, the Mayflower Compact and daily life.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Self-government started here, and it is the idea the rest of American history keeps coming back to.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain what a joint-stock company and a royal charter were",
+     "from": "source"
+    },
+    {
+     "text": "Describe the effect of England’s defeat of the Spanish Armada",
+     "from": "source"
+    },
+    {
+     "text": "Explain who the Pilgrims and Puritans were and why they came",
+     "from": "source"
+    },
+    {
+     "text": "Explain why the Mayflower Compact mattered",
+     "from": "source"
+    },
+    {
+     "text": "Describe life in the New England colonies",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from two pages of her class’s Colonial America Practice Packet: England’s North American Colonies and The New England Colonies. From the packet: joint-stock companies, royal charters, the Spanish Armada, the Pilgrims, the Puritans and the Mayflower Compact. Added, flagged as study suggestions: Jamestown, the dates, the list of New England colonies, and what daily life was like there (the packet asks for that in writing but does not say).\n\nTHREE PACKET ITEMS ARE SOFTER THAN THEY LOOK, and none of them is graded here. (1) \"What was a joint-stock company?\" offers both \"a business that would receive grants from the monarchy\" and \"wealthy investors who funded voyages\"; the textbook meaning is investors pooling money, so the second is the likely key, but the first describes something such companies did. (2) The Armada item’s likely answer, \"England had the most powerful navy,\" is a simplification: the win made England’s navy a rival to Spain’s, and its lead came later. (3) \"How were these colonies different from Spain’s?\" most likely wants \"Both A and C\", but A (\"fur trade rather than cash crops\") fits New England and New France better than Virginia, which grew tobacco. Worth checking her class notes on all three.\n\nThe packet is a blank practice copy with no answer key, so every multiple-choice answer was worked out independently. Its written parts (the Do Nows, Early Finishers and 2–3 sentence answers) cannot be graded by the app, so the cards carry what a good answer would include and she can check her own writing against them. No test date is printed in the packet.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Do the timeline question twice: Armada, Jamestown, Mayflower, Massachusetts Bay.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Joint-stock company",
+     "def": "**A business owned by many investors who pooled their money to pay for a voyage or a colony, and shared any profit.**\n• If the colony failed, each investor lost only what he had put in\n• The Virginia Company, a joint-stock company, founded Jamestown",
+     "hint": "Joint = together. Stock = a share of the business.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Royal charter",
+     "def": "**Written permission from the king or queen to start a colony, with its borders and rules.**\n• England handed out charters to companies and groups instead of running every colony itself",
+     "hint": "A permission slip from the crown.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "The Spanish Armada",
+     "def": "**A huge Spanish war fleet that England defeated in 1588.**\n• Spain had been the strongest power at sea\n• The win made England’s navy a match for any in Europe and opened the way to English colonies in North America",
+     "hint": "Armada is Spanish for a fleet of warships.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "How England’s colonies differed from Spain’s",
+     "def": "**England ruled its colonies less directly, through charters, and its northern colonies leaned on furs, fishing and farming more than gold and silver.**\n• Spain ran its colonies tightly from Spain and wanted gold, silver and converts to Catholicism\n• England’s Southern colonies did grow cash crops like tobacco",
+     "hint": "Spain: gold and tight control. England: charters and a looser grip.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Jamestown",
+     "def": "**The first permanent English settlement in North America, founded in Virginia in 1607.**\n• Started by the Virginia Company\n• Nearly failed in its first years; tobacco later made it profitable",
+     "hint": "James was the English king at the time.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "The Pilgrims",
+     "def": "**Puritan Separatists who sailed on the Mayflower and founded Plymouth Colony in 1620.**\n• Separatists wanted to leave the Church of England completely",
+     "hint": "Pilgrim = someone who travels for their faith.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "The Puritans",
+     "def": "**English Protestants who wanted to purify the Church of England, and were persecuted for it.**\n• They came to New England for religious freedom: the freedom to worship their own way\n• They founded the Massachusetts Bay Colony in 1630",
+     "hint": "Puritans wanted to make the church pure.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "The Mayflower Compact",
+     "def": "**The Pilgrims’ 1620 agreement to make fair laws together and obey them: the first example of self-government in the New World.**\n• Signed on board the Mayflower before they landed",
+     "hint": "A compact is an agreement.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Self-government",
+     "def": "**People making their own rules and choosing their own leaders.**\n• The Mayflower Compact and New England town meetings are early examples",
+     "hint": "Self = ourselves. Government = rules and leaders.",
+     "from": "added"
+    },
+    {
+     "id": "c9",
+     "term": "The New England colonies",
+     "def": "**Massachusetts, New Hampshire, Connecticut and Rhode Island.**\n• The northernmost of the English colonies",
+     "hint": "Four colonies in the cold northeast corner.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "New England land and weather",
+     "def": "**Rocky soil, long cold winters and a short growing season.**\n• Farms were small and grew just enough for the family: subsistence farming",
+     "hint": "Rocks in the field and frost by October.",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "New England jobs",
+     "def": "**Fishing, whaling, shipbuilding, lumber and trade.**\n• Thick forests gave wood for ships\n• The coast gave fish and good harbors",
+     "hint": "When the soil is poor, turn to the sea and the forest.",
+     "from": "added"
+    },
+    {
+     "id": "c12",
+     "term": "Life in a New England town",
+     "def": "**Life centered on the town and its Puritan church.**\n• Town meetings let men vote on local matters\n• Puritans wanted everyone able to read the Bible, so schools mattered",
+     "hint": "Church in the middle, houses around it, school down the lane.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What was a joint-stock company in the 1600s?",
+     "opts": [
+      "A business of investors who pooled money for a colony",
+      "A business run by a church to spread its religion",
+      "A bank first started on Wall Street in New York",
+      "A government office in London that ruled every colony"
+     ],
+     "ans": 0,
+     "hint": "Joint means together.",
+     "steps": [
+      "Voyages and colonies cost far more than one person could pay.",
+      "Many investors each bought a share.",
+      "Together they paid for the colony and shared any profit.",
+      "That is a joint-stock company."
+     ],
+     "ex": {
+      "main": "**A business owned by investors who pooled their money.** Sharing the cost meant sharing the risk, which is how a colony like Jamestown got paid for.",
+      "tip": "Joint = together, stock = shares."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A group in England wants to start a colony in North America. What does it need from the king first?",
+     "opts": [
+      "A trade route",
+      "A royal charter",
+      "A town meeting",
+      "A peace treaty"
+     ],
+     "ans": 1,
+     "hint": "Think of a permission slip from the crown.",
+     "steps": [
+      "The king claimed the land.",
+      "Nobody could start a colony there without his permission.",
+      "That written permission was called a royal charter."
+     ],
+     "ex": {
+      "main": "**A royal charter.** It gave permission to start the colony and set its borders and rules.",
+      "tip": "Charter = permission in writing."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "England defeated the Spanish Armada in 1588. What did that change?",
+     "opts": [
+      "England gave up on overseas trade altogether",
+      "Spain handed its South American colonies to England",
+      "England’s navy became a match for any power in Europe",
+      "England became too weak to start any colonies"
+     ],
+     "ans": 2,
+     "hint": "Who now had a strong enough navy to cross the Atlantic safely?",
+     "steps": [
+      "Spain had been the strongest power at sea.",
+      "England beat its great fleet.",
+      "England’s navy now rivaled any in Europe.",
+      "That opened the way to English colonies."
+     ],
+     "ex": {
+      "main": "**England’s navy became a match for any in Europe.** Spain kept its colonies, but it could no longer keep England off the Atlantic, and English colonies followed within twenty years.",
+      "tip": "Armada defeated → England strong at sea → English colonies."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "How were England’s early North American colonies different from Spain’s colonies to the south?",
+     "opts": [
+      "England’s colonies used no forced labor at all",
+      "England founded them mainly to spread Catholicism",
+      "England kept tighter control from London than Spain",
+      "England ruled them less directly, through charters"
+     ],
+     "ans": 3,
+     "hint": "Who ran the colony day to day?",
+     "steps": [
+      "Spain ran its colonies tightly and wanted converts to Catholicism.",
+      "England was Protestant, not Catholic.",
+      "England gave charters to companies and groups and let them run things.",
+      "So England ruled less directly."
+     ],
+     "ex": {
+      "main": "**England ruled less directly, through charters.** Spain kept tight control and spread Catholicism. England’s colonies also used forced labor, so that option is false too.",
+      "tip": "Charters = a looser grip."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which was the first permanent English settlement in North America?",
+     "opts": [
+      "Jamestown",
+      "Plymouth",
+      "Roanoke",
+      "St. Mary’s"
+     ],
+     "ans": 0,
+     "hint": "Permanent is the key word.",
+     "steps": [
+      "Roanoke was tried in the 1580s and vanished.",
+      "Jamestown was founded in 1607 and lasted.",
+      "Plymouth came later, in 1620, and St. Mary’s in Maryland in 1634."
+     ],
+     "ex": {
+      "main": "**Jamestown, 1607.** Roanoke came first but disappeared, so it was not permanent. Plymouth and St. Mary’s came later.",
+      "tip": "Roanoke: first try, lost. Jamestown: first to last."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Who founded Plymouth Colony in 1620?",
+     "opts": [
+      "The Massachusetts Bay Company",
+      "The Pilgrims, Puritan Separatists",
+      "Catholic missionaries from France",
+      "Quakers led by William Penn"
+     ],
+     "ans": 1,
+     "hint": "They sailed on the Mayflower.",
+     "steps": [
+      "The Mayflower landed at Plymouth in 1620.",
+      "Its passengers were Separatists who had left the Church of England.",
+      "They are called the Pilgrims."
+     ],
+     "ex": {
+      "main": "**The Pilgrims.** The Massachusetts Bay Company came ten years later, to Boston. Penn’s Quakers founded Pennsylvania.",
+      "tip": "Mayflower, Plymouth, Pilgrims: 1620."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A Puritan family in England is fined and jailed for worshipping its own way. Why might it sail to New England?",
+     "opts": [
+      "To escape a famine that emptied England’s farms",
+      "To find gold to pay for a new church",
+      "For the freedom to practice its own religion",
+      "To join the Catholic Church in America"
+     ],
+     "ans": 2,
+     "hint": "What were they being punished for?",
+     "steps": [
+      "The family is persecuted for its religion.",
+      "In New England, Puritans could worship as they believed.",
+      "So they came for religious freedom."
+     ],
+     "ex": {
+      "main": "**Religious freedom.** Puritans were persecuted in England, and New England let them worship their own way. They were Protestants, not Catholics.",
+      "tip": "Puritans came for their faith, not for gold."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Before landing, the passengers of a ship agree in writing to make fair laws together and obey them. Why do historians call that 1620 agreement important?",
+     "opts": [
+      "It declared the colony independent from England",
+      "It founded the Massachusetts Bay Colony",
+      "It let anyone practice any religion they chose",
+      "It was the New World’s first self-government"
+     ],
+     "ans": 3,
+     "hint": "Who was making the rules?",
+     "steps": [
+      "This was the Mayflower Compact.",
+      "The settlers agreed to make and follow their own laws.",
+      "Making your own rules is self-government.",
+      "It was the first example in the New World."
+     ],
+     "ex": {
+      "main": "**It was the first example of self-government in the New World.** It did not found Massachusetts Bay or declare independence; that came more than 150 years later.",
+      "tip": "Mayflower Compact = self-government."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these is an example of self-government?",
+     "opts": [
+      "Townspeople voting on their own local rules",
+      "A king sending a governor to run a colony",
+      "A company in London writing a colony’s laws",
+      "A ship’s captain deciding every rule alone"
+     ],
+     "ans": 0,
+     "hint": "Who makes the rules in each option?",
+     "steps": [
+      "In three options, someone else makes the rules.",
+      "Only one has the people making rules for themselves.",
+      "That is self-government."
+     ],
+     "ex": {
+      "main": "**Townspeople voting on their own rules.** New England town meetings worked this way. A king, a distant company or one captain deciding is not self-government.",
+      "tip": "Self-government: the people who follow the rules make them."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A colonial farmer keeps hitting rocks as he plows, and the frost comes early every fall. What kind of farm does he most likely have?",
+     "opts": [
+      "A huge plantation growing tobacco to sell",
+      "A small farm growing just enough for his family",
+      "A big wheat farm feeding the other colonies",
+      "A rice plantation in a warm, wet lowland"
+     ],
+     "ans": 1,
+     "hint": "Rocky soil and a short season: which region is that?",
+     "steps": [
+      "Rocks and early frost describe New England.",
+      "Poor soil and short summers meant small harvests.",
+      "Farmers grew just enough for the family.",
+      "That is subsistence farming."
+     ],
+     "ex": {
+      "main": "**A small subsistence farm.** That is New England. Plantations needed the South’s warm weather, and big grain farms the Middle colonies’ rich soil.",
+      "tip": "Rocky soil and cold winters point to New England."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A colonial town sits on a deep harbor with thick forests behind it and poor, rocky soil. Which jobs fit it best?",
+     "opts": [
+      "Growing wheat and rye",
+      "Growing tobacco and indigo",
+      "Fishing and building ships",
+      "Mining silver and gold"
+     ],
+     "ans": 2,
+     "hint": "Use what the land and sea give.",
+     "steps": [
+      "The soil is poor, so big farms are out.",
+      "The harbor gives fish and a place to launch ships.",
+      "The forests give wood for building them.",
+      "So fishing and shipbuilding fit best."
+     ],
+     "ex": {
+      "main": "**Fishing and shipbuilding.** That is New England. Tobacco and indigo were Southern; wheat and rye were Middle-colony crops.",
+      "tip": "Poor soil, good harbor: turn to the sea."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why did Puritan towns in New England care so much about schools?",
+     "opts": [
+      "Children earned wages by working in schools",
+      "The king required every town to build a college",
+      "Schools trained boys to run plantations",
+      "They wanted everyone able to read the Bible"
+     ],
+     "ans": 3,
+     "hint": "What did Puritans believe every person should be able to do?",
+     "steps": [
+      "Puritan faith centered on reading the Bible.",
+      "So children had to learn to read.",
+      "Towns set up schools to teach them."
+     ],
+     "ex": {
+      "main": "**So everyone could read the Bible.** Their faith is the reason New England had some of the first public schools in the colonies.",
+      "tip": "Puritan faith explains Puritan schools."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these was a New England colony?",
+     "opts": [
+      "Massachusetts",
+      "Virginia",
+      "Pennsylvania",
+      "Georgia"
+     ],
+     "ans": 0,
+     "hint": "New England is the cold northeast corner.",
+     "steps": [
+      "Virginia and Georgia were Southern colonies.",
+      "Pennsylvania was a Middle colony.",
+      "Massachusetts was in New England."
+     ],
+     "ex": {
+      "main": "**Massachusetts.** The New England colonies were Massachusetts, New Hampshire, Connecticut and Rhode Island.",
+      "tip": "Learn the colonies in their three regions."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events in order, from earliest to latest.",
+     "opts": [
+      "England defeats the Spanish Armada",
+      "Jamestown is founded in Virginia",
+      "The Pilgrims sign the Mayflower Compact",
+      "Puritans found the Massachusetts Bay Colony"
+     ],
+     "ans": 0,
+     "hint": "The Armada came first, before any lasting English colony.",
+     "steps": [
+      "England defeated the Armada in 1588.",
+      "Jamestown was founded in 1607.",
+      "The Pilgrims signed the Mayflower Compact in 1620.",
+      "The Puritans founded Massachusetts Bay in 1630."
+     ],
+     "ex": {
+      "main": "**1588, 1607, 1620, 1630.** First England had to be strong at sea; then came Virginia, then the Pilgrims, then the much larger Puritan migration.",
+      "tip": "Navy first, then Virginia, then New England."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1
+  }
+ }
+}

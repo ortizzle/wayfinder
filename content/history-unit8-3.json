@@ -1,0 +1,622 @@
+{
+ "v": 4,
+ "records": {
+  "unit-hist-u8-p3": {
+   "id": "unit-hist-u8-p3",
+   "type": "unit",
+   "updatedAt": 1796205495832,
+   "classId": "history",
+   "quarter": 2,
+   "title": "Unit 8 · 3 The Middle and Southern Colonies",
+   "srcName": "Colonial America Practice Packet (History, Unit 8), pages 4–5",
+   "source": "Her class’s Colonial America Practice Packet",
+   "summary": {
+    "text": "The breadbasket Middle colonies and their many faiths, the Southern colonies’ cash crops and plantations, indentured servants and slavery, and how the three regions’ economies compared.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Weather and soil decided how each region lived, and that difference shaped the country for the next two hundred years.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain why the Middle colonies were called the breadbasket",
+     "from": "source"
+    },
+    {
+     "text": "Show how the Middle colonies were more religiously diverse than New England",
+     "from": "source"
+    },
+    {
+     "text": "Name the Southern colonies’ cash crops",
+     "from": "source"
+    },
+    {
+     "text": "Explain who indentured servants were",
+     "from": "source"
+    },
+    {
+     "text": "Compare the economies of New England and the Southern colonies",
+     "from": "source"
+    },
+    {
+     "text": "Explain why the South had far more enslaved people",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from two pages of her class’s Colonial America Practice Packet: The Middle Colonies and The Southern Colonies. From the packet: the breadbasket exports (wheat, rye, flax and corn), the religious diversity, the Southern cash crops (tobacco, rice and indigo) and indentured servants. Added, flagged as study suggestions: the lists of colonies in each region, William Penn and the Quakers, New Netherland, plantations, subsistence farming, the region comparison table, and the Early Finisher’s answer about slavery and the Civil War. The slavery material is stated plainly and briefly.\n\nONE PACKET ITEM IS WORTH A GROWN-UP’S EYE. The religious-tolerance question likely wants \"Both A and C\", and A says only Puritan men could vote in New England while all white landowning men could vote in the Middle colonies. That is a simplification: for a while Massachusetts limited voting to church members, but the Middle colonies also had property rules and some barred Catholics and Jews from office. No question here depends on it; the graded fact is the variety of faiths, which is solid. The sort set drills New England against the South.\n\nThe packet is a blank practice copy with no answer key, so every multiple-choice answer was worked out independently. Its written parts (the Do Nows, Early Finishers and 2–3 sentence answers) cannot be graded by the app, so the cards carry what a good answer would include and she can check her own writing against them. No test date is printed in the packet.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Start with the sort, twelve tiles, then a round.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Middle colonies",
+     "def": "**New York, New Jersey, Pennsylvania and Delaware.**\n• In the middle, between New England and the South",
+     "hint": "Middle of the map, middle of the weather.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The breadbasket colonies",
+     "def": "**The Middle colonies, named for the grain they exported: wheat, rye, flax and corn.**\n• Fertile soil and milder weather than New England\n• Their grain fed the other colonies and was shipped overseas",
+     "hint": "A breadbasket is where the bread comes from.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Many faiths in the Middle colonies",
+     "def": "**The Middle colonies were religiously diverse: Quakers, Lutherans, German and Dutch Reformed, Mennonites and the Amish.**\n• New England was mostly Puritan\n• Living side by side made the Middle colonies more tolerant",
+     "hint": "Many churches, one region.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Why the Middle colonies were founded",
+     "def": "**For trade and for religious freedom.**\n• New York began as the Dutch colony of New Netherland; England took it in 1664\n• William Penn founded Pennsylvania in 1681 as a safe home for Quakers",
+     "hint": "Dutch traders first, then Penn’s Quakers.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The Quakers",
+     "def": "**A Protestant group who believed everyone is equal before God and refused to fight in wars.**\n• Persecuted in England\n• Pennsylvania was founded for them",
+     "hint": "Penn → Pennsylvania → Quakers.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "The Southern colonies",
+     "def": "**Maryland, Virginia, North Carolina, South Carolina and Georgia.**\n• Warm weather, a long growing season and rich soil",
+     "hint": "Five colonies, from Maryland down to Georgia.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Cash crops",
+     "def": "**Crops grown to sell, not to eat at home: in the South, tobacco, rice and indigo.**\n• Indigo is a plant that makes a deep blue dye\n• Rice grew in wet lowlands along the coast",
+     "hint": "Grown for cash, not for supper.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Plantations",
+     "def": "**Huge farms that grew one cash crop and needed many workers.**\n• The South’s long, warm growing season made them possible\n• Owners relied on indentured servants and, more and more, on enslaved people",
+     "hint": "Plant one crop, a lot of it.",
+     "from": "added"
+    },
+    {
+     "id": "c8",
+     "term": "Indentured servants",
+     "def": "**People who worked for a set number of years in exchange for the trip over, food, shelter and clothes.**\n• When the years were up, they were free\n• Many came to work in the Southern colonies",
+     "hint": "Indenture = a work contract with an end date.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Slavery in the Southern colonies",
+     "def": "**Enslaved Africans were forced to work their whole lives without pay, and so were their children.**\n• Plantations needed huge numbers of workers, so the South had far more enslaved people than the North\n• That divide between North and South later helped lead to the Civil War",
+     "hint": "No end date, no pay, no choice.",
+     "from": "added"
+    },
+    {
+     "id": "c10",
+     "term": "Subsistence farming and cash crops",
+     "def": "**Subsistence farming grows food for your own family; cash crops are grown to sell.**\n• New England farms were mostly subsistence\n• Southern plantations grew cash crops",
+     "hint": "Subsist = get by. Cash = sell.",
+     "from": "added"
+    },
+    {
+     "id": "c11",
+     "term": "The three regions side by side",
+     "def": "**New England fished and built ships, the Middle colonies grew grain, and the South grew cash crops on plantations.**\n• Weather and soil decided most of it",
+     "hint": "Sea, grain, plantations: north to south.",
+     "from": "added",
+     "graph": {
+      "table": {
+       "title": "The three colonial regions",
+       "head": [
+        "",
+        "New England",
+        "Middle",
+        "Southern"
+       ],
+       "rows": [
+        [
+         "Weather and soil",
+         "Cold, rocky",
+         "Milder, fertile",
+         "Warm, rich"
+        ],
+        [
+         "Main work",
+         "Fishing, ships, lumber",
+         "Grain, trade",
+         "Cash-crop plantations"
+        ],
+        [
+         "Religion",
+         "Mostly Puritan",
+         "Many faiths",
+         "Mostly Church of England"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why were the Middle colonies known as the breadbasket colonies?",
+     "opts": [
+      "They grew and exported grain like wheat and rye",
+      "Their land formed a basket shape on the map",
+      "They bought most of their bread from other colonies",
+      "They had more bakeries than any other region"
+     ],
+     "ans": 0,
+     "hint": "What is bread made from?",
+     "steps": [
+      "Bread is made from grain.",
+      "The Middle colonies had fertile soil and milder weather.",
+      "They grew wheat, rye, flax and corn and shipped it out.",
+      "So they were the breadbasket."
+     ],
+     "ex": {
+      "main": "**They grew and exported grain.** Wheat, rye and corn grew well in their rich soil, and they shipped it to the other colonies and overseas.",
+      "tip": "Breadbasket = grain."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ship leaves Philadelphia, a Middle-colony port, loaded with goods to sell overseas. What is it most likely carrying?",
+     "opts": [
+      "Tobacco and indigo",
+      "Wheat and flour",
+      "Fish and whale oil",
+      "Silver and gold"
+     ],
+     "ans": 1,
+     "hint": "Which region is Philadelphia in, and what did it grow?",
+     "steps": [
+      "Philadelphia is in Pennsylvania, a Middle colony.",
+      "The Middle colonies were the breadbasket.",
+      "Tobacco and indigo were Southern; fish and whale oil came from New England.",
+      "So the cargo is wheat and flour."
+     ],
+     "ex": {
+      "main": "**Wheat and flour.** Each region shipped what it was good at: grain from the Middle colonies, cash crops from the South, fish from New England.",
+      "tip": "Match the port to its region, then the region to its goods."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fact best shows that the Middle colonies were more religiously tolerant than New England?",
+     "opts": [
+      "Their charter required every colonist to be Catholic",
+      "Nearly every settler there belonged to the Puritan church",
+      "Quakers, Lutherans, Mennonites and the Amish all settled there",
+      "They allowed only one church in each town"
+     ],
+     "ans": 2,
+     "hint": "Tolerance means many groups living side by side.",
+     "steps": [
+      "New England was mostly Puritan.",
+      "The Middle colonies held many different faiths.",
+      "Many faiths living together shows tolerance.",
+      "So the answer is the list of groups that settled there."
+     ],
+     "ex": {
+      "main": "**Many faiths settled there side by side.** New England was mostly Puritan; the Middle colonies mixed Quakers, Lutherans, Mennonites, the Amish and more.",
+      "tip": "More faiths living together = more tolerance."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "William Penn started Pennsylvania in 1681. Which group was it meant to shelter?",
+     "opts": [
+      "The Catholics",
+      "The Puritans",
+      "The Pilgrims",
+      "The Quakers"
+     ],
+     "ans": 3,
+     "hint": "Penn himself belonged to this group.",
+     "steps": [
+      "Penn was a Quaker.",
+      "Quakers were persecuted in England.",
+      "He founded Pennsylvania as a safe home for them."
+     ],
+     "ex": {
+      "main": "**The Quakers.** Penn was one himself. Puritans and Pilgrims settled New England; Maryland was the colony founded as a haven for Catholics.",
+      "tip": "Penn → Pennsylvania → Quakers."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What was the main export of the Southern colonies?",
+     "opts": [
+      "Cash crops like tobacco, rice and indigo",
+      "Lumber and fish from forests and the sea",
+      "Grains like wheat, rye and corn",
+      "Furs and beaver pelts from trapping"
+     ],
+     "ans": 0,
+     "hint": "Think of the warm weather and long growing season.",
+     "steps": [
+      "Lumber and fish came from New England.",
+      "Grain came from the Middle colonies.",
+      "Furs were the French fur traders’ business.",
+      "The South grew cash crops."
+     ],
+     "ex": {
+      "main": "**Cash crops like tobacco, rice and indigo.** The South’s warm weather and long growing season suited big plantations growing crops to sell.",
+      "tip": "South = cash crops."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A South Carolina planter’s crop is soaked in water and turned into a deep blue dye for cloth. What is he growing?",
+     "opts": [
+      "Tobacco",
+      "Indigo",
+      "Rice",
+      "Flax"
+     ],
+     "ans": 1,
+     "hint": "Which crop was grown for color?",
+     "steps": [
+      "Tobacco was smoked, and rice was eaten.",
+      "Flax was a Middle-colony crop spun into linen.",
+      "Indigo was grown for its blue dye."
+     ],
+     "ex": {
+      "main": "**Indigo.** It was one of South Carolina’s big cash crops, sold to Britain to dye cloth.",
+      "tip": "Indigo is a color too: deep blue."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Who were indentured servants?",
+     "opts": [
+      "Colonists sent back to England as a punishment",
+      "Enslaved Africans forced to work their whole lives",
+      "People who worked set years in return for the trip over",
+      "Children who worked on their family’s own farm"
+     ],
+     "ans": 2,
+     "hint": "Their work had an end date.",
+     "steps": [
+      "They could not afford the trip to America.",
+      "Someone paid it for them.",
+      "In return they worked for a set number of years.",
+      "Then they were free."
+     ],
+     "ex": {
+      "main": "**People who worked a set number of years in exchange for the trip and their keep.** The end date is what separates them from enslaved people, who were never freed.",
+      "tip": "Indentured: years, then freedom."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A young man in London cannot afford the voyage. A Virginia planter pays it, and the young man must work for him for seven years and then go free. What is he?",
+     "opts": [
+      "A Puritan Separatist",
+      "An enslaved worker",
+      "A joint-stock investor",
+      "An indentured servant"
+     ],
+     "ans": 3,
+     "hint": "He agreed to it, and it ends.",
+     "steps": [
+      "He agreed to the deal.",
+      "His work ends after seven years.",
+      "Enslaved people never agreed and were never freed.",
+      "So he is an indentured servant."
+     ],
+     "ex": {
+      "main": "**An indentured servant.** He traded years of work for the passage, and he goes free when the time is up.",
+      "tip": "Agreement + end date = indenture."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What was the biggest difference between an indentured servant and an enslaved person?",
+     "opts": [
+      "An indentured servant went free after set years",
+      "An indentured servant earned a full weekly wage",
+      "Enslaved people chose to come to the colonies",
+      "Only enslaved people worked on plantations"
+     ],
+     "ans": 0,
+     "hint": "Think about how long each one had to work.",
+     "steps": [
+      "Indentured servants worked for a set number of years.",
+      "Enslaved people were forced to work for life, and so were their children.",
+      "Both worked on plantations, and neither earned a wage.",
+      "So the difference is that one went free."
+     ],
+     "ex": {
+      "main": "**The indentured servant went free.** Both worked on plantations without wages, but enslaved people were taken by force and held for life.",
+      "tip": "End date versus no end date."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why were there far more enslaved people in the Southern colonies than in New England?",
+     "opts": [
+      "The South had more cities full of factories",
+      "Plantations needed many workers to grow cash crops",
+      "New England’s laws freed every enslaved person",
+      "Southern farms were small family farms"
+     ],
+     "ans": 1,
+     "hint": "What kind of farm needs the most workers?",
+     "steps": [
+      "Plantations grew huge amounts of one crop.",
+      "That took a great many workers.",
+      "Plantation owners forced enslaved people to do that work.",
+      "New England’s small farms needed far fewer."
+     ],
+     "ex": {
+      "main": "**Plantations needed huge numbers of workers.** Slavery was legal in New England too, but its small farms did not need many workers. Later, this North–South divide helped lead to the Civil War.",
+      "tip": "Big plantations, big demand for forced labor."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why did the Southern colonies build plantations while New England mostly did not?",
+     "opts": [
+      "The South had better harbors for its fishing fleets",
+      "New England settlers were not allowed to own any land",
+      "The South had warm weather, rich soil and long seasons",
+      "New England had too few people to buy all the crops"
+     ],
+     "ans": 2,
+     "hint": "Think about the weather and the soil.",
+     "steps": [
+      "Plantation crops need a long, warm growing season.",
+      "The South had one, with rich soil.",
+      "New England had rocky soil and long winters.",
+      "So the South could farm on a huge scale."
+     ],
+     "ex": {
+      "main": "**Warm weather, rich soil and a long growing season.** New England’s rocky soil and short summers made big farms impossible, so it turned to the sea instead.",
+      "tip": "Weather and soil decide the economy."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A colonist writes home: \"Our town has Quakers, Lutherans and Mennonites, and our wheat fields stretch to the river.\" Which region does she live in?",
+     "opts": [
+      "New France",
+      "The New England colonies",
+      "The Southern colonies",
+      "The Middle colonies"
+     ],
+     "ans": 3,
+     "hint": "Two clues: many faiths, and wheat.",
+     "steps": [
+      "Many faiths side by side points to the Middle colonies.",
+      "Wheat fields point to the breadbasket.",
+      "New England was mostly Puritan; the South grew cash crops.",
+      "So she lives in the Middle colonies."
+     ],
+     "ex": {
+      "main": "**The Middle colonies.** Religious variety plus wheat is the Middle colonies’ fingerprint.",
+      "tip": "Use every clue, not just one."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which statement correctly compares New England and the Middle colonies?",
+     "opts": [
+      "Both farmed, but the Middle grew far more grain to sell",
+      "Both were mostly Puritan towns built around one church",
+      "New England had the richer soil and the longer summers",
+      "The Middle colonies relied on big tobacco plantations"
+     ],
+     "ans": 0,
+     "hint": "Check each statement against both regions.",
+     "steps": [
+      "Only New England was mostly Puritan.",
+      "The Middle colonies, not New England, had the richer soil.",
+      "Tobacco plantations were Southern.",
+      "Both regions farmed, but the Middle colonies grew grain to export."
+     ],
+     "ex": {
+      "main": "**Both farmed, but the Middle colonies grew far more grain to sell.** New England farms fed their families; the Middle colonies fed everyone else too.",
+      "tip": "Compare: one thing alike, one thing different."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A family grows corn, beans and squash only to feed itself through the winter. What kind of farming is that?",
+     "opts": [
+      "Cash-crop farming",
+      "Subsistence farming",
+      "Plantation farming",
+      "Export farming"
+     ],
+     "ans": 1,
+     "hint": "Do they sell any of it?",
+     "steps": [
+      "They keep all of it.",
+      "Growing food just for your own family is subsistence farming.",
+      "Cash crops, plantations and exports all mean selling."
+     ],
+     "ex": {
+      "main": "**Subsistence farming.** It means growing just enough to live on, which is how most New England farms worked.",
+      "tip": "Subsist = get by."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these was a Middle colony?",
+     "opts": [
+      "Virginia",
+      "Massachusetts",
+      "Pennsylvania",
+      "Georgia"
+     ],
+     "ans": 2,
+     "hint": "The Middle colonies sat between New England and the South.",
+     "steps": [
+      "Massachusetts was in New England.",
+      "Virginia and Georgia were Southern.",
+      "Pennsylvania was a Middle colony."
+     ],
+     "ex": {
+      "main": "**Pennsylvania.** The Middle colonies were New York, New Jersey, Pennsylvania and Delaware.",
+      "tip": "Learn the colonies in their three regions."
+     }
+    }
+   ],
+   "round": 10,
+   "prep": true,
+   "libv": 1,
+   "sorts": [
+    {
+     "id": "s1",
+     "title": "New England, or the South?",
+     "a": "New England",
+     "b": "The South",
+     "items": [
+      {
+       "t": "Rocky soil and long, cold winters",
+       "k": "a",
+       "why": "A short growing season and stony fields: the north."
+      },
+      {
+       "t": "Fishing fleets and whaling ships",
+       "k": "a",
+       "why": "Poor soil sent New Englanders to the sea."
+      },
+      {
+       "t": "Shipyards using wood from thick forests",
+       "k": "a",
+       "why": "Forests plus harbors made shipbuilding a New England job."
+      },
+      {
+       "t": "A town built around a Puritan church",
+       "k": "a",
+       "why": "Puritans settled New England, and the church was the center of town."
+      },
+      {
+       "t": "A small farm growing just enough to eat",
+       "k": "a",
+       "why": "Subsistence farming fit rocky soil and short summers."
+      },
+      {
+       "t": "Men voting at a town meeting",
+       "k": "a",
+       "why": "Town meetings were New England’s way of governing itself."
+      },
+      {
+       "t": "Tobacco fields stretching to the river",
+       "k": "b",
+       "why": "Tobacco was a cash crop of Virginia and Maryland."
+      },
+      {
+       "t": "Rice growing in wet coastal lowlands",
+       "k": "b",
+       "why": "Rice was a cash crop of the Carolinas and Georgia."
+      },
+      {
+       "t": "Indigo grown to make blue dye",
+       "k": "b",
+       "why": "Indigo was a South Carolina cash crop."
+      },
+      {
+       "t": "A huge plantation with many workers",
+       "k": "b",
+       "why": "Plantations needed the long, warm growing season of the south."
+      },
+      {
+       "t": "A long, hot growing season",
+       "k": "b",
+       "why": "Warm weather is what made plantations possible."
+      },
+      {
+       "t": "Many enslaved people forced to work the fields",
+       "k": "b",
+       "why": "Plantations relied on forced labor, so the enslaved population was far larger there."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
