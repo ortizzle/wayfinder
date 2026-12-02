@@ -1,0 +1,832 @@
+{
+ "v": 1,
+ "records": {
+  "unit-sci-atmo-test": {
+   "id": "unit-sci-atmo-test",
+   "type": "unit",
+   "updatedAt": 1796169634579,
+   "classId": "science",
+   "quarter": 2,
+   "title": "Unit 3 · Atmosphere Study Test",
+   "srcName": "Atmosphere Test Study Guide + answer key (Drive)",
+   "source": "source",
+   "summary": {
+    "text": "Fresh practice on everything the Atmosphere test covers: the layers of the atmosphere, convection, pressure and wind, weather or climate, the four weather instruments, clouds, fronts on a weather map, extreme weather, and the greenhouse effect and climate change.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The real test asks the same ideas about places and maps you have not seen, so practicing on new examples is the best check that you know the idea and not just one question.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Put the layers of the atmosphere in order and name the weather layer.",
+     "from": "added"
+    },
+    {
+     "text": "Use convection and pressure to explain how air and wind move.",
+     "from": "source"
+    },
+    {
+     "text": "Sort statements into weather and climate.",
+     "from": "source"
+    },
+    {
+     "text": "Read fronts and pressure on a weather map and predict the weather.",
+     "from": "source"
+    },
+    {
+     "text": "Name extreme storms, greenhouse gases and impacts of climate change.",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "This is the parallel study test: the same skills as the teacher's study guide on all-new examples (no Minot, Bismarck, Waco, Rapid City or Alaska), so she cannot answer from memory of the paper. It runs as one 21-question sitting with the options shuffled, and anything she misses lands in the Growth Zone. It adds two things the guide does not ask outright: the order of the four layers of the atmosphere (the guide names only the troposphere and the stratosphere), and two data tables, a falling barometer and a week of rain-gauge readings. There are two swipe-sort sets, weather or climate and high or low pressure. The test is Thursday 12/3.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Twenty-one questions in one sitting, then the two sort games. Do it after the paper guide and see which ideas still wobble.",
+    "minutes": 20,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Layers of the atmosphere",
+     "def": "**From the ground up: troposphere, stratosphere, mesosphere, thermosphere.**\n• The weather is all in the bottom layer, the troposphere.",
+     "hint": "Tropo, Strato, Meso, Thermo: \"Tall Stacks Make Towers.\"",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Convection",
+     "def": "**Warm air rises, cools and sinks again, carrying heat around in a loop.**\n• Rising warm, moist air is how clouds and storms get started.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Pressure and wind",
+     "def": "**Wind blows from high pressure to low pressure. High pressure brings calm, nice weather; low pressure brings clouds and rain.**\n• A barometer that keeps falling means low pressure is on the way.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Weather or climate",
+     "def": "**Weather is the next few hours or days. Climate is the usual pattern over many years.**\n• A forecast is about weather; \"every winter\" is about climate.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Four instruments",
+     "def": "**Anemometer: wind speed. Thermometer: temperature. Barometer: air pressure. Rain gauge: precipitation.**",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Clouds by name",
+     "def": "**Cirrus is high and wispy, cumulus is puffy, stratus is a flat layer, and nimbus means rain.**\n• Cumulonimbus is the thunderstorm cloud.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Fronts",
+     "def": "**A front is where two air masses meet. It moves the way its triangles or half-circles point.**\n• Cold: blue triangles. Warm: red half-circles.\n• Stationary: both, pointing opposite ways. Occluded: purple, both on one side.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Cold front and warm front weather",
+     "def": "**A cold front shoves warm air up fast, making tall storm clouds; behind it, the air is cooler. A warm front slides warm air up gently, making high, thin, layered clouds.**",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Extreme weather",
+     "def": "**Dangerous weather driven by the atmosphere: tornadoes, hurricanes, blizzards and severe thunderstorms.**\n• A tornado is a funnel from a cloud; a hurricane is a huge spiral with a calm eye.\n• Earthquakes and volcanoes are not weather.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Greenhouse effect and climate change",
+     "def": "**Greenhouse gases like carbon dioxide and methane trap the Sun's energy. People adding more of them is warming Earth quickly.**\n• Nitrogen and oxygen are not greenhouse gases.\n• Impacts: rising seas, melting ice, more extreme weather, animals moving, health problems.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "An airplane climbs high above the clouds and into smooth air. Which layer of the atmosphere holds nearly all the clouds, rain and storms it left below?",
+     "opts": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "ans": 0,
+     "hint": "Weather happens in the bottom layer.",
+     "steps": [
+      "The clouds and storms are below the plane.",
+      "All weather happens in the layer closest to the ground.",
+      "That layer is the troposphere."
+     ],
+     "ex": {
+      "main": "**Troposphere.** It is the bottom layer, where all of Earth's weather happens. Planes often fly near its top to stay above the bumps.",
+      "tip": "Above the troposphere is the stratosphere, with no weather."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put the layers of the atmosphere in order, starting at the ground and going up.",
+     "opts": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "ans": 0,
+     "hint": "The weather layer comes first.",
+     "steps": [
+      "The troposphere is closest to the ground; it holds the weather.",
+      "The stratosphere is next.",
+      "The mesosphere is above that.",
+      "The thermosphere is highest: troposphere, stratosphere, mesosphere, thermosphere."
+     ],
+     "ex": {
+      "main": "**Troposphere, stratosphere, mesosphere, thermosphere.** The weather is all in the troposphere at the bottom.",
+      "tip": "Tall Stacks Make Towers: T, S, M, T."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A space heater sits on the floor of a cold bedroom. How does the warm air move around the room?",
+     "opts": [
+      "It spreads along the floor and stays there while cold air rises",
+      "It rises to the ceiling, cools, sinks and flows back toward the heater",
+      "It stays in one warm spot right next to the heater all night",
+      "It sinks into the floor first and then comes up the walls"
+     ],
+     "ans": 1,
+     "hint": "Warm air is less dense than cold air.",
+     "steps": [
+      "Warm air is less dense, so it rises.",
+      "Near the ceiling it cools.",
+      "Cooler air is denser, so it sinks.",
+      "It flows back to the heater and the loop repeats: that is convection."
+     ],
+     "ex": {
+      "main": "**It rises to the ceiling, cools, sinks and flows back toward the heater.** That loop is convection.",
+      "tip": "Warm rises, cold sinks."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a summer afternoon, the air pressure is high over a cool lake and low over the hot town beside it. Which way does the breeze blow?",
+     "opts": [
+      "Straight up from the lake",
+      "From the town toward the lake",
+      "From the lake toward the town",
+      "Nowhere, since the two pressures are different"
+     ],
+     "ans": 2,
+     "hint": "Wind moves from high pressure to low pressure.",
+     "steps": [
+      "The lake has high pressure.",
+      "The town has low pressure.",
+      "Wind blows from high to low.",
+      "So the breeze blows from the lake toward the town."
+     ],
+     "ex": {
+      "main": "**From the lake toward the town.** Air flows from high pressure to low pressure, and that moving air is the breeze.",
+      "tip": "Wind is air evening out the pressure."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these statements describes CLIMATE?",
+     "opts": [
+      "It is foggy this morning near the river and the park",
+      "Tomorrow will be windy with a high of 68°F and sun",
+      "A thunderstorm rolled through town late last night",
+      "Phoenix gets little rain and has hot summers most years"
+     ],
+     "ans": 3,
+     "hint": "Climate is a pattern over many years.",
+     "steps": [
+      "Tomorrow, last night and this morning are short times.",
+      "Those are weather.",
+      "Most years is a long-term pattern.",
+      "So the Phoenix statement is climate."
+     ],
+     "ex": {
+      "main": "**Phoenix gets little rain and has hot summers most years.** It describes the usual pattern over many years.",
+      "tip": "Look for \"most years\" or \"every winter\"."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A weather station needs to record how fast the wind is blowing. Which instrument does it need?",
+     "opts": [
+      "Anemometer",
+      "Barometer",
+      "Thermometer",
+      "Rain gauge"
+     ],
+     "ans": 0,
+     "hint": "It has cups that spin.",
+     "steps": [
+      "How fast the wind blows is wind speed.",
+      "Wind speed is measured with an anemometer.",
+      "So it needs an anemometer."
+     ],
+     "ex": {
+      "main": "**Anemometer.** Its cups spin faster as the wind blows harder.",
+      "tip": "Barometer: pressure. Thermometer: temperature. Rain gauge: rain."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A student records the reading on her barometer each morning, shown in the table. What weather is most likely on its way?",
+     "opts": [
+      "Clear, sunny skies, since high pressure is building",
+      "Clouds and rain, since low pressure is moving in",
+      "No change at all, since the readings are close",
+      "Hotter weather, since a barometer measures heat"
+     ],
+     "ans": 1,
+     "hint": "Is the pressure going up or down?",
+     "steps": [
+      "A barometer measures air pressure.",
+      "The readings drop every day: 1022, 1016, 1009, 1003.",
+      "Falling pressure means low pressure is moving in.",
+      "Low pressure with moisture brings clouds and rain."
+     ],
+     "ex": {
+      "main": "**Clouds and rain, since low pressure is moving in.** A barometer that keeps falling means a low-pressure system is arriving.",
+      "tip": "Rising barometer: nice weather coming. Falling: wet weather coming."
+     },
+     "graph": {
+      "table": {
+       "title": "Barometer readings (millibars)",
+       "head": [
+        "Day",
+        "Reading"
+       ],
+       "rows": [
+        [
+         "Monday",
+         "1022"
+        ],
+        [
+         "Tuesday",
+         "1016"
+        ],
+        [
+         "Wednesday",
+         "1009"
+        ],
+        [
+         "Thursday",
+         "1003"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A class collected the rain shown in the table over five school days. Which instrument collected it, and how much rain fell in all?",
+     "opts": [
+      "A barometer; 1.4 inches",
+      "A rain gauge; 0.5 inch",
+      "A rain gauge; 1.4 inches",
+      "An anemometer; 1.4 inches"
+     ],
+     "ans": 2,
+     "hint": "Add up every day, including the dry one.",
+     "steps": [
+      "Rain is collected in a rain gauge.",
+      "Add the days: 0.2 + 0 + 0.5 + 0.3 + 0.4.",
+      "That is 1.4 inches.",
+      "So it was a rain gauge, and 1.4 inches fell."
+     ],
+     "ex": {
+      "main": "**A rain gauge; 1.4 inches.** A rain gauge measures precipitation, and 0.2 + 0 + 0.5 + 0.3 + 0.4 = 1.4.",
+      "tip": "0.5 inch is only the wettest day, not the total."
+     },
+     "graph": {
+      "table": {
+       "title": "Rain collected each day (inches)",
+       "head": [
+        "Day",
+        "Rain"
+       ],
+       "rows": [
+        [
+         "Monday",
+         "0.2"
+        ],
+        [
+         "Tuesday",
+         "0"
+        ],
+        [
+         "Wednesday",
+         "0.5"
+        ],
+        [
+         "Thursday",
+         "0.3"
+        ],
+        [
+         "Friday",
+         "0.4"
+        ]
+       ],
+       "rowHead": true
+      }
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Tall, dark clouds pile up into a tower with a flat top, and thunder starts to rumble. What type of cloud is it?",
+     "opts": [
+      "Altocumulus",
+      "Cirrus",
+      "Stratus",
+      "Cumulonimbus"
+     ],
+     "ans": 3,
+     "hint": "Which name has the part that means rain?",
+     "steps": [
+      "Nimbus means rain.",
+      "Cumulus means puffy, piled up.",
+      "Tall, dark, piled-up storm clouds are cumulonimbus."
+     ],
+     "ex": {
+      "main": "**Cumulonimbus.** These are the thunderstorm clouds: puffy towers that bring rain.",
+      "tip": "Cirrus is high and wispy; stratus is a flat layer; alto means middle height."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A forecaster has one minute with a weather map. Which two features should she check to predict tomorrow's weather?",
+     "opts": [
+      "Fronts and pressure systems",
+      "Cities and highways",
+      "Rivers and mountains",
+      "Time zones and state lines"
+     ],
+     "ans": 0,
+     "hint": "What does a weather map draw on top of the land?",
+     "steps": [
+      "A weather map shows fronts as colored lines.",
+      "It shows H and L for pressure systems.",
+      "Those tell you where weather is changing.",
+      "So she checks fronts and pressure systems."
+     ],
+     "ex": {
+      "main": "**Fronts and pressure systems.** Fronts show where air masses meet, and H and L show the pressure.",
+      "tip": "The map is about the air, not the land."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A big blue H sits over your town on the weather map. What weather do you expect?",
+     "opts": [
+      "Thunderstorms nearby",
+      "Calm, clear and dry",
+      "Steady rain all day",
+      "A tornado"
+     ],
+     "ans": 1,
+     "hint": "H stands for high pressure.",
+     "steps": [
+      "H means high pressure.",
+      "In high pressure, air sinks and clouds do not form easily.",
+      "So expect calm, clear and dry weather."
+     ],
+     "ex": {
+      "main": "**Calm, clear and dry.** High pressure usually brings nice weather.",
+      "tip": "L, low pressure, is where storms are."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a weather map, a line of red half-circles points east across Kansas. What is it, and which way is it moving?",
+     "opts": [
+      "A warm front moving west",
+      "A cold front moving east",
+      "A warm front moving east",
+      "A stationary front, not moving much"
+     ],
+     "ans": 2,
+     "hint": "Color and shape tell the type; the direction they point tells the way.",
+     "steps": [
+      "Red half-circles mean a warm front.",
+      "A front moves the way its symbols point.",
+      "They point east.",
+      "So it is a warm front moving east."
+     ],
+     "ex": {
+      "main": "**A warm front moving east.** Red half-circles are a warm front, and it moves the way they point.",
+      "tip": "Blue triangles would be a cold front."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A front with red half-circles on one side and blue triangles on the other has sat over Omaha for three days, with lots of moist air around. What weather is Omaha likely having?",
+     "opts": [
+      "Dry air with no clouds at all",
+      "Clear skies, since nothing is moving",
+      "A short shower, then clear and cool",
+      "Rain and storms, day after day"
+     ],
+     "ans": 3,
+     "hint": "What kind of front is it, and is it going anywhere?",
+     "steps": [
+      "Both shapes, pointing opposite ways, is a stationary front.",
+      "Two air masses meet there, so air rises.",
+      "Moist rising air makes clouds and rain.",
+      "The front is stalled, so the rain and storms keep coming."
+     ],
+     "ex": {
+      "main": "**Rain and storms, day after day.** A stationary front is stalled, so its wet weather stays too.",
+      "tip": "A short shower and then clearing is what a fast cold front does."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is happening to the air at an occluded front?",
+     "opts": [
+      "Warm air is lifted off the ground, with cold air beneath on both sides",
+      "Warm air slides gently up over a long, sloping wedge of cold air",
+      "Cold air pushes under the warm air and shoves it straight up fast",
+      "A warm and a cold air mass sit side by side, and neither one moves"
+     ],
+     "ans": 0,
+     "hint": "Occluded means cut off.",
+     "steps": [
+      "A cold front catches up to a warm front.",
+      "The warm air gets lifted off the ground.",
+      "Cold air ends up underneath on both sides.",
+      "So warm air is lifted, with cold air beneath on both sides."
+     ],
+     "ex": {
+      "main": "**Warm air is lifted off the ground, with cold air beneath on both sides.** The other three describe a warm front, a cold front and a stationary front.",
+      "tip": "Occluded fronts are drawn in purple."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cold front moving southeast has already passed Omaha but has not yet reached Kansas City. Which city is cooler today?",
+     "opts": [
+      "Kansas City",
+      "Omaha",
+      "They are the same",
+      "There is no way to tell"
+     ],
+     "ans": 1,
+     "hint": "Where is the cold air: behind the front or ahead of it?",
+     "steps": [
+      "The cold air is behind a cold front.",
+      "The front has already passed Omaha.",
+      "Kansas City is still ahead of it, in the warm air.",
+      "So Omaha is cooler."
+     ],
+     "ex": {
+      "main": "**Omaha.** The cold front has passed Omaha, so the cold air is there now. Kansas City is still in the warm air ahead of it.",
+      "tip": "Behind a cold front: cooler."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A warm front is still far away but heading your way. Which clouds usually show up first?",
+     "opts": [
+      "Puffy, fair-weather cumulus clouds",
+      "Tall cumulonimbus storm towers",
+      "High, thin, wispy cirrus clouds",
+      "Low gray fog right at the ground"
+     ],
+     "ans": 2,
+     "hint": "Warm air climbs gently up over the cold air, starting far ahead.",
+     "steps": [
+      "At a warm front, warm air slides slowly up over cold air.",
+      "The highest part of that slope is far ahead of the front.",
+      "Up there it makes thin, wispy cirrus clouds.",
+      "So cirrus clouds show up first."
+     ],
+     "ex": {
+      "main": "**High, thin, wispy cirrus clouds.** Warm air slides far up over the cold air ahead of a warm front, so the first sign is high cirrus.",
+      "tip": "Next come cirrostratus and altostratus, then rain."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is extreme weather?",
+     "opts": [
+      "A meteor shower at midnight",
+      "An earthquake cracking a road",
+      "A light drizzle on a cool morning",
+      "A tornado tearing through a town"
+     ],
+     "ans": 3,
+     "hint": "It has to be dangerous AND come from the atmosphere.",
+     "steps": [
+      "An earthquake is dangerous, but it comes from inside the Earth.",
+      "A drizzle comes from the air but is not dangerous.",
+      "A meteor shower happens in space.",
+      "A tornado is dangerous and driven by the atmosphere, so it is extreme weather."
+     ],
+     "ex": {
+      "main": "**A tornado tearing through a town.** It is dangerous and driven by the atmosphere. An earthquake is dangerous but not weather.",
+      "tip": "Dangerous plus atmosphere equals extreme weather."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Weather radar shows a huge spinning storm over the ocean with a quiet circle in its middle. What is the storm, and what is the quiet circle?",
+     "opts": [
+      "A hurricane; the eye",
+      "A hurricane; the eye wall",
+      "A tornado; the funnel",
+      "A blizzard; the eye"
+     ],
+     "ans": 0,
+     "hint": "Which storm has a calm center?",
+     "steps": [
+      "A huge spinning storm over the ocean is a hurricane.",
+      "Its calm center is called the eye.",
+      "The eye wall around it has the strongest winds.",
+      "So it is a hurricane, and the quiet circle is the eye."
+     ],
+     "ex": {
+      "main": "**A hurricane; the eye.** A hurricane's calm center is the eye. The eye wall around it is where the winds are strongest.",
+      "tip": "Eye: calm. Eye wall: strongest winds."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which gas in the air traps heat and adds to the greenhouse effect?",
+     "opts": [
+      "Nitrogen",
+      "Methane",
+      "Oxygen",
+      "Argon"
+     ],
+     "ans": 1,
+     "hint": "Three of these do not trap heat.",
+     "steps": [
+      "Greenhouse gases include carbon dioxide, methane and nitrous oxide.",
+      "Nitrogen and oxygen are not greenhouse gases.",
+      "Argon does not trap heat either.",
+      "So the answer is methane."
+     ],
+     "ex": {
+      "main": "**Methane.** Methane is a greenhouse gas. Nitrogen and oxygen make up most of the air but do not trap heat.",
+      "tip": "CO₂, CH₄ (methane) and N₂O are the greenhouse gases to know."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why is Earth warming so quickly right now?",
+     "opts": [
+      "Earth is moving closer to the Sun each year",
+      "The Sun is getting much hotter every year",
+      "People burn fuels that add greenhouse gases",
+      "Volcanoes are erupting far more than before"
+     ],
+     "ans": 2,
+     "hint": "What adds extra greenhouse gases to the air?",
+     "steps": [
+      "Burning gasoline and coal adds carbon dioxide.",
+      "Carbon dioxide is a greenhouse gas.",
+      "More greenhouse gases trap more heat.",
+      "So people burning fuels is the main cause."
+     ],
+     "ex": {
+      "main": "**People burn fuels that add greenhouse gases.** Today's rapid warming is mostly from human activity.",
+      "tip": "Mostly means primarily: the same word the test uses."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is NOT an impact of climate change?",
+     "opts": [
+      "Animals moving to find cooler homes",
+      "Sea levels rising as ice melts",
+      "More extreme storms and heat waves",
+      "More earthquakes shaking cities"
+     ],
+     "ans": 3,
+     "hint": "Which one starts inside the Earth, not in the air?",
+     "steps": [
+      "Melting ice raises sea levels.",
+      "A warmer atmosphere fuels more extreme weather.",
+      "Animals move when their homes get too warm.",
+      "Earthquakes come from inside the Earth, so they are not an impact of climate change."
+     ],
+     "ex": {
+      "main": "**More earthquakes shaking cities.** Earthquakes come from inside the Earth. The other three are real impacts of a warming climate.",
+      "tip": "Name two impacts you can explain: rising seas and more extreme weather are good ones."
+     }
+    }
+   ],
+   "round": 21,
+   "order": 2,
+   "prep": true,
+   "libv": 1,
+   "sorts": [
+    {
+     "id": "s1",
+     "title": "Weather or climate?",
+     "a": "Weather",
+     "b": "Climate",
+     "items": [
+      {
+       "t": "Thunderstorms are likely this afternoon",
+       "k": "a",
+       "why": "One afternoon is a short time."
+      },
+      {
+       "t": "Tomorrow's high will be 54°F with a cold wind",
+       "k": "a",
+       "why": "A forecast for one day."
+      },
+      {
+       "t": "Six inches of snow fell last night",
+       "k": "a",
+       "why": "It happened on one night."
+      },
+      {
+       "t": "The fog should clear by 10 this morning",
+       "k": "a",
+       "why": "One morning is a short time."
+      },
+      {
+       "t": "A cold front brings showers on Sunday",
+       "k": "a",
+       "why": "It names a single day."
+      },
+      {
+       "t": "Hail fell during recess today",
+       "k": "a",
+       "why": "It happened today."
+      },
+      {
+       "t": "Phoenix has hot summers and mild winters",
+       "k": "b",
+       "why": "It is true year after year."
+      },
+      {
+       "t": "Seattle is rainy through most winters",
+       "k": "b",
+       "why": "Most winters is a long-term pattern."
+      },
+      {
+       "t": "Antarctica stays below freezing almost all year",
+       "k": "b",
+       "why": "It is the usual pattern, every year."
+      },
+      {
+       "t": "July in this city has averaged 106°F for 30 years",
+       "k": "b",
+       "why": "An average over 30 years is a long-term pattern."
+      },
+      {
+       "t": "Hurricane season in Florida runs from June to November",
+       "k": "b",
+       "why": "It happens on the same schedule every year."
+      },
+      {
+       "t": "The rainforest gets rain nearly every day, year after year",
+       "k": "b",
+       "why": "Year after year is a long-term pattern."
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "title": "High pressure or low pressure?",
+     "a": "High pressure",
+     "b": "Low pressure",
+     "items": [
+      {
+       "t": "Clear, sunny skies all day",
+       "k": "a",
+       "why": "Sinking air in high pressure keeps clouds away."
+      },
+      {
+       "t": "Calm, dry air sinking toward the ground",
+       "k": "a",
+       "why": "Air sinks in high pressure."
+      },
+      {
+       "t": "A big blue H on the map",
+       "k": "a",
+       "why": "H stands for high pressure."
+      },
+      {
+       "t": "A barometer reading that keeps rising",
+       "k": "a",
+       "why": "Rising pressure means high pressure is building."
+      },
+      {
+       "t": "Light winds and a nice day for a picnic",
+       "k": "a",
+       "why": "High pressure usually means nice weather."
+      },
+      {
+       "t": "Thunderstorms building nearby",
+       "k": "b",
+       "why": "Low pressure with moisture brings storms."
+      },
+      {
+       "t": "Clouds and rain moving in",
+       "k": "b",
+       "why": "Rising air in low pressure makes clouds and rain."
+      },
+      {
+       "t": "Warm, moist air rising and cooling into clouds",
+       "k": "b",
+       "why": "Air rises in low pressure."
+      },
+      {
+       "t": "A big red L on the map",
+       "k": "b",
+       "why": "L stands for low pressure."
+      },
+      {
+       "t": "A barometer reading that keeps falling",
+       "k": "b",
+       "why": "Falling pressure means low pressure is coming."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

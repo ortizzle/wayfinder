@@ -2087,6 +2087,41 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Atmosphere test review, and the study units that ship live (v207)
+
+Chris, 12/2, uploading a batch for both girls: *"Can we make questions for self
+practice and study? No need to ask for approval in the app, you can just post
+them all to the app when ready."* **So from this batch on, units built from
+class material ship with no `status`** (absent = approved): they go live on the
+next "Check the library" instead of waiting in the review queue. The one
+exception he named is **The Phantom Tollbooth**, whose chapter reviews stay
+`status:'draft'` so he can release them as River reads. `check_content.py`
+reports "status is None" on a live unit by design; that error is expected for
+these files and the checker was left as the guard against an accidental one.
+
+**`Unit 3 · Atmosphere Test Study Guide`** (`unit-sci-atmo-guide`, `guide:true`,
+`order:1`) is the teacher's study guide, 29 items, transcribed in the paper's
+option order; the builder asserts the key `BABABDBCABABACBDACCAABCAAAADD`, all
+29 re-derived first with no disagreements, a hand-checked variant on every
+question. Item 30 is free response and lives on a card. The pictures (four
+instruments, four fronts, three weather maps) are described in words in the
+options or the stem, so a missed picture question still answers from the
+Growth Zone without the paper. The teacher's margin notes are on the cards.
+**`Unit 3 · Atmosphere Study Test`** (`unit-sci-atmo-test`, `prep:true`,
+`order:2`, `round:21`) asks the same skills fresh, with the four layers as a
+`kind:'order'` question, two data tables and two sort sets (weather or
+climate, high or low pressure). `tools/test_sci_atmo.js` (26 assertions).
+
+**The graph field gained new visuals (engine, both apps, Ad Astra v223):**
+`g.table` (a labelled table — Punnett squares, numeral charts, data tables —
+rendered by `tableNode()` through `graphNode()`, so every render site shows it),
+series `circle` and `trig`, `g.xpi` (x ticks in multiples of π), `g.square`
+(equal scale, so a circle is round) and `pts[].pos` (label corner). **This app
+never had the base `.graph-wrap` graph-paper rule**, so its ordinary
+(non-atlas) graphs drew grey ink straight onto the dark page; the rule is
+ported, along with the `poly` series type. `tools/test_visuals.js` is the same
+file in both repos.
+
 ### Winter Spirit Days (v206)
 
 The Cub Hub of 11/27 gave the daily themes for Spirit Week, 12/14–12/18, so
