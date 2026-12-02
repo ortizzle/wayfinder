@@ -1,0 +1,300 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c17": {
+   "id": "unit-ptb-c17",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 17: Unwelcoming Committee",
+   "srcName": "The Phantom Tollbooth, chapter 17",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 17",
+   "summary": {
+    "text": "Chapter 17 of The Phantom Tollbooth: in the Mountains of Ignorance a well-dressed gentleman with no face, the Terrible Trivium, sets the travelers pointless jobs until Milo uses the Mathemagician's pencil to show they would take more than eight hundred years. Running away, they follow a voice into a pit; it belongs to the Demon of Insincerity, who never means what he says. Then they are caught by the Gelatinous Giant, who copies whatever is near him and is afraid of ideas, and Milo frightens him by threatening to let out the ideas in his box.",
+    "from": "added"
+   },
+   "why": {
+    "text": "Each demon is named for a bad habit of mind, which makes this chapter a list of traps worth knowing: busywork, insincerity, and being afraid to think anything new.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe the Terrible Trivium and his jobs.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what insincere means and how the Demon of Insincerity tricks them.",
+     "from": "added"
+    },
+    {
+     "text": "Explain why ideas frighten the Gelatinous Giant.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 17 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 17, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The Trivium's pointless jobs make a natural conversation about busywork.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Terrible Trivium",
+     "def": "**A well-dressed gentleman with no face, who keeps people busy with small, pointless jobs.**\n• He is a demon of wasted effort and worthless tasks.\n• If he can, he will keep the travelers busy forever.",
+     "hint": "Trivial means small and unimportant.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The three jobs",
+     "def": "**Moving a pile of sand with tweezers, emptying a well with an eyedropper, and digging through a cliff with a needle.**\n• Each job can be done one tiny bit at a time.\n• None of them would ever really be finished.",
+     "hint": "Busy is not the same as useful.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The pencil does the math",
+     "def": "**Milo uses the pencil from the Mathemagician to work out how long the jobs would take: more than eight hundred years.**\n• That is when the travelers see what the man really is.",
+     "hint": "A little math can show a trap for what it is.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The Demon of Insincerity",
+     "def": "**A voice that shouts for the travelers to run, and leads them straight into a pit.**\n• He never means what he says.\n• Insincere means not honest about what you really think.",
+     "hint": "A helpful-sounding voice can still be lying.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The Gelatinous Giant",
+     "def": "**A huge demon with no real shape of his own, who copies whatever is near him so he can blend in.**\n• The travelers end up in his hand.\n• He is afraid of new ideas.",
+     "hint": "Gelatin takes the shape of whatever it is poured into.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Escaping the Giant",
+     "def": "**Milo threatens to open his box and let out all the ideas in it, and the Giant lets them go.**\n• The box was a gift from King Azaz.\n• A demon who hides from change can be beaten with ideas.",
+     "hint": "Ideas are the one thing a copycat fears.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: what are your Trivium jobs?",
+     "def": "**What small, busy task do you sometimes do to avoid something important?**\n• How can you tell busy from useful?",
+     "hint": "Think about the last time you tidied your desk instead of starting homework.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which tool does the Terrible Trivium give for moving a pile of sand?",
+     "opts": [
+      "Tweezers",
+      "A shovel",
+      "A bucket",
+      "A wheelbarrow"
+     ],
+     "ans": 0,
+     "hint": "He wants the job to take forever.",
+     "steps": [
+      "The Trivium wastes people's time.",
+      "So he hands out the most useless tool for each job.",
+      "For a pile of sand, that is tweezers."
+     ],
+     "ex": {
+      "main": "**Tweezers.** Moving sand one grain at a time is busy work that never ends, which is exactly what he wants.",
+      "tip": "The other three are the tools you would actually use."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How do the travelers find out how long the Trivium's jobs would take?",
+     "opts": [
+      "The Trivium tells them, proud of his jobs",
+      "Milo works it out with the Mathemagician's pencil",
+      "Tock counts the seconds on the clock inside him",
+      "The Humbug makes a wild guess that happens to be right"
+     ],
+     "ans": 1,
+     "hint": "Remember the gift Milo was given in Digitopolis.",
+     "steps": [
+      "Milo has the small pencil from the Mathemagician.",
+      "He uses it to figure out how long the jobs would take.",
+      "The answer is more than eight hundred years."
+     ],
+     "ex": {
+      "main": "**Milo works it out with the Mathemagician's pencil.** The gift the Humbug laughed at turns out to be what saves them.",
+      "tip": "A tool you learn to use can get you out of trouble."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What kind of demon is the Terrible Trivium?",
+     "opts": [
+      "One who snatches the words from your mouth",
+      "One who tells lies about which way to go",
+      "One who wastes your time on pointless jobs",
+      "One who copies the shape of what is near"
+     ],
+     "ans": 2,
+     "hint": "Think about the jobs he gives them.",
+     "steps": [
+      "He gives jobs like moving sand with tweezers.",
+      "Each job is small, busy and pointless.",
+      "He is a demon of wasted time."
+     ],
+     "ex": {
+      "main": "**One who wastes your time on pointless jobs.** He does not fight; he just keeps you busy so you never get anywhere.",
+      "tip": "The quietest dangers can be the hardest to notice."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A voice shouts for the travelers to run, and they fall into a pit. Who was the voice?",
+     "opts": [
+      "The Gelatinous Giant",
+      "The Terrible Trivium",
+      "The Everpresent Wordsnatcher",
+      "The Demon of Insincerity"
+     ],
+     "ans": 3,
+     "hint": "This demon never means what he says.",
+     "steps": [
+      "The voice sounds like it is helping.",
+      "Following it leads them into a pit.",
+      "The voice belongs to the Demon of Insincerity."
+     ],
+     "ex": {
+      "main": "**The Demon of Insincerity.** He sounds helpful, but he never means what he says.",
+      "tip": "A friendly voice is not proof of a friendly plan."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "One demon in this chapter is called the Demon of Insincerity. What does insincere mean?",
+     "opts": [
+      "Not honest about what you really think",
+      "Too shy to speak up in a group",
+      "Very loud and bossy with others",
+      "Unable to make up your mind"
+     ],
+     "ans": 0,
+     "hint": "Sincere means honest and meant.",
+     "steps": [
+      "Sincere means you mean what you say.",
+      "The prefix in- means not.",
+      "So insincere means not honest about what you really think."
+     ],
+     "ex": {
+      "main": "**Not honest about what you really think.** The demon's name tells you not to trust his advice.",
+      "tip": "Watch the prefix in-: it often means not, as in incorrect or incomplete."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does the Gelatinous Giant copy the shape of whatever is near him?",
+     "opts": [
+      "So he can sneak up on travelers",
+      "So he can blend in and never stand out",
+      "Because he is practicing to be an artist",
+      "Because the Mathemagician ordered it"
+     ],
+     "ans": 1,
+     "hint": "Think about what he is afraid of.",
+     "steps": [
+      "The Giant has no shape of his own.",
+      "He copies what is around him.",
+      "That way he blends in and never has to be different."
+     ],
+     "ex": {
+      "main": "**So he can blend in and never stand out.** He would rather be like everything else than risk anything new.",
+      "tip": "Gelatin takes the shape of its mold, and so does he."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why would ideas frighten a creature like the Gelatinous Giant?",
+     "opts": [
+      "He thinks ideas are a kind of fire that burns",
+      "Ideas are heavy and might crush him",
+      "New ideas mean change, and he only wants to blend in",
+      "He has never heard anyone speak before"
+     ],
+     "ans": 2,
+     "hint": "What does a new idea ask you to do?",
+     "steps": [
+      "The Giant copies what is around him to stay the same.",
+      "A new idea asks you to think or act differently.",
+      "That is exactly what he is afraid of."
+     ],
+     "ex": {
+      "main": "**New ideas mean change, and he only wants to blend in.** Milo's threat works because it aims at the Giant's real fear.",
+      "tip": "Characters in this book are often beaten by the thing their name says they lack."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The Trivium sets them pointless jobs",
+      "Milo works out how long the jobs would take",
+      "A voice leads them into a pit",
+      "The travelers end up in the Gelatinous Giant's hand"
+     ],
+     "ans": 0,
+     "hint": "First comes the gentleman with no face.",
+     "steps": [
+      "The Trivium gives them pointless jobs.",
+      "Milo uses the pencil to work out the time.",
+      "They flee, and a voice leads them into a pit.",
+      "After climbing out, they end up in the Giant's hand."
+     ],
+     "ex": {
+      "main": "**Jobs, math, pit, Giant.** Each demon tries a different way to stop them.",
+      "tip": "The demons are named for bad habits, so each danger is a habit to avoid."
+     }
+    }
+   ]
+  }
+ }
+}

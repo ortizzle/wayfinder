@@ -1,0 +1,281 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c11": {
+   "id": "unit-ptb-c11",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 7,
+   "title": "The Phantom Tollbooth · Ch. 11: Dischord and Dynne",
+   "srcName": "The Phantom Tollbooth, chapter 11",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 11",
+   "summary": {
+    "text": "Chapter 11 of The Phantom Tollbooth: Milo wakes early and tries to conduct the sunrise himself, which goes wrong. Then the travelers meet Kakofonous A. Dischord, a doctor who sells noise as medicine, and his smoky assistant, the awful Dynne, who collects the world's unpleasant noises. When the doctor hears the travelers must pass through the Valley of Sound, he and the Dynne shudder.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter is a good place to practice reading names: almost every name hides a real word for noise. It also introduces a big idea the next chapters build on, the difference between sound and noise.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe Dr. Dischord and the Dynne and what they do.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the real words hiding in Kakofonous, Dischord and Dynne.",
+     "from": "added"
+    },
+    {
+     "text": "Explain why Dischord's idea of medicine is upside down.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 11 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 11, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The chapter opens with Milo trying to conduct the sunrise; this unit says only that it goes wrong, since the chapter 10 review covers Chroma and the orchestra.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, saying each name out loud, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Milo conducts the sunrise",
+     "def": "**Milo wakes early and tries to conduct the sunrise himself, and it goes wrong.**\n• It looked easy when Chroma did it.\n• Conducting turns out to be much harder than it looks.",
+     "hint": "Watching a job is not the same as doing it.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Kakofonous A. Dischord",
+     "def": "**A doctor of dissonance who sells noise as medicine.**\n• His ears are enormous, bigger than his head.\n• His wagon is stocked with noise pills, racket lotion, clamor salve and hubbub tonic.",
+     "hint": "A doctor whose cures are all ugly sounds.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The awful Dynne",
+     "def": "**Dischord's assistant, a smoky creature who gathers the world's unpleasant noises.**\n• Dischord found him as an orphan, living alone in an abandoned soda bottle.\n• Every day he collects the noises the doctor mixes into his medicines.",
+     "hint": "He fetches the noise; the doctor bottles it.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Names that are jokes",
+     "def": "**Every name in this chapter is a word for ugly sound.**\n• Kakofonous sounds like cacophony: a harsh jumble of noise.\n• Dischord sounds like discord, and Dynne like din: a loud, steady racket.\n• Dissonance means notes that clash instead of fitting together.",
+     "hint": "Say each name out loud and listen for the real word hiding in it.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Noise as treasure",
+     "def": "**Dischord believes noise is the most valuable thing in the world, and treats a love of pleasant sounds like an illness.**\n• His cures are doses of ugly noise.\n• Milo and his friends refuse to take any, so the Dynne gulps it down instead.",
+     "hint": "He has everything upside down: noise is good, music is the sickness.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "A warning about the road",
+     "def": "**Dischord and the Dynne shudder when they hear the travelers must pass through the Valley of Sound on the way to Digitopolis.**\n• The two noisemakers are afraid of the place.\n• Ask yourself why a valley named for sound would frighten them.",
+     "hint": "When a character shudders at a place, the story is pointing at it.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: noise or sound?",
+     "def": "**What makes a sound pleasant, and what makes it noise?**\n• Is a fire alarm noise, even though it keeps you safe?\n• Could the same sound be music to one person and a racket to another?",
+     "hint": "Think of a sound you love that someone else in your house cannot stand.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does Dr. Dischord sell from his wagon?",
+     "opts": [
+      "Medicines made out of noise",
+      "Paints for coloring the sunrise",
+      "Letters and words by the pound",
+      "Maps of every road in the land"
+     ],
+     "ans": 0,
+     "hint": "Think about what kind of doctor he is.",
+     "steps": [
+      "Dischord calls himself a doctor.",
+      "His wagon holds noise pills, racket lotion, clamor salve and hubbub tonic.",
+      "Every one of them is made of noise.",
+      "So he sells medicines made out of noise."
+     ],
+     "ex": {
+      "main": "**Medicines made out of noise.** Every bottle on his wagon is a kind of racket, which is the joke: a doctor whose cures are all ugly sounds.",
+      "tip": "The names of his medicines (racket, clamor, hubbub) are all words for noise."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Where does Dischord say he found the Dynne?",
+     "opts": [
+      "Hiding inside a drum in an orchestra",
+      "Alone in an abandoned soda bottle",
+      "Asleep under a bridge on the road",
+      "Locked inside a broken alarm clock"
+     ],
+     "ans": 1,
+     "hint": "He found him as an orphan, all alone.",
+     "steps": [
+      "Dischord explains that he raised the Dynne himself.",
+      "He found him as an orphan, unwanted.",
+      "He was living alone in an abandoned soda bottle."
+     ],
+     "ex": {
+      "main": "**Alone in an abandoned soda bottle.** Like a genie in a bottle, except this one is made of smoke and noise.",
+      "tip": "A smoky creature living in a bottle is a joke on the genie stories."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The doctor's first name, Kakofonous, is built to sound like a real word. What does that word mean?",
+     "opts": [
+      "A long stretch of total silence",
+      "A gentle tune played very softly",
+      "A harsh, jarring mix of sounds",
+      "A song sung by a very large choir"
+     ],
+     "ans": 2,
+     "hint": "Say the name out loud: ka-KOF-o-nus.",
+     "steps": [
+      "Kakofonous sounds like cacophony.",
+      "A cacophony is a harsh, clashing jumble of noise.",
+      "That fits a doctor who sells noise as medicine.",
+      "So the word means a harsh, jarring mix of sounds."
+     ],
+     "ex": {
+      "main": "**A harsh, jarring mix of sounds.** The author hides a real word inside almost every name in this book, and here the name tells you exactly what the doctor stands for.",
+      "tip": "Dischord (discord) and Dynne (din) work the same way."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Milo, Tock and the Humbug refuse the medicine Dischord mixes for them. What happens to it?",
+     "opts": [
+      "It is saved for the next patient",
+      "Dischord pours it out on the road",
+      "The Humbug sells it at a market",
+      "The Dynne drinks it instead"
+     ],
+     "ans": 3,
+     "hint": "Dischord does not like to waste anything.",
+     "steps": [
+      "Dischord mixes up a foul-sounding medicine.",
+      "All three travelers refuse to take it.",
+      "Rather than waste it, he calls his assistant.",
+      "The Dynne gulps it down."
+     ],
+     "ex": {
+      "main": "**The Dynne drinks it.** To the Dynne, a dose of ugly noise is a treat, which shows how upside down this pair's idea of good and bad is.",
+      "tip": "What is a cure to one character can be poison to another."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Dischord treats a liking for pleasant sounds as something to be cured. What does that show about him?",
+     "opts": [
+      "He has turned things upside down, calling noise good and music bad",
+      "He is a careful doctor who wants his patients to be healthy",
+      "He secretly loves music and is trying to hide it from everyone",
+      "He thinks children are too young to choose their own sounds"
+     ],
+     "ans": 0,
+     "hint": "Ask what he thinks is healthy and what he thinks is sick.",
+     "steps": [
+      "A doctor cures what he thinks is an illness.",
+      "Dischord thinks enjoying pleasant sounds is the illness.",
+      "His cures are doses of noise.",
+      "So he has good and bad the wrong way round."
+     ],
+     "ex": {
+      "main": "**He has turned things upside down.** He calls noise the most valuable thing in the world, so music looks like a disease to him. The chapter asks you to notice how odd that is.",
+      "tip": "Many characters in this book have one idea backwards, and the joke is in how sure they are."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "When Dischord and the Dynne hear the travelers must cross the Valley of Sound, they shudder. What is the most sensible thing to guess at this point?",
+     "opts": [
+      "The valley is full of the loud noises they love most",
+      "Something in that valley is bad news for noisemakers like them",
+      "They have never heard of the valley before today",
+      "They are planning to travel there with Milo"
+     ],
+     "ans": 1,
+     "hint": "Would you shudder at a place you loved?",
+     "steps": [
+      "People shudder at things they dread.",
+      "Dischord and the Dynne love noise.",
+      "So the valley must hold something noisemakers dislike.",
+      "A good guess: something there is bad news for them."
+     ],
+     "ex": {
+      "main": "**Something in that valley is bad news for noisemakers.** A good reader notices a warning like this and keeps it in mind without deciding too much yet.",
+      "tip": "Make a guess, then check it when you read the next chapter."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "Milo tries to conduct the sunrise on his own",
+      "The travelers come upon Dr. Dischord's wagon",
+      "The Dynne gulps down the medicine the travelers refused",
+      "Dischord and the Dynne shudder at the Valley of Sound"
+     ],
+     "ans": 0,
+     "hint": "The chapter opens at dawn.",
+     "steps": [
+      "The chapter begins with Milo trying to conduct the sunrise.",
+      "Later the travelers reach Dischord's wagon.",
+      "They refuse his medicine, and the Dynne drinks it.",
+      "Last, the pair shudder when they hear about the Valley of Sound."
+     ],
+     "ex": {
+      "main": "**Sunrise, wagon, medicine, warning.** The warning comes last because it points ahead to the next part of the journey.",
+      "tip": "A warning near the end of a chapter often sets up the next one."
+     }
+    }
+   ]
+  }
+ }
+}

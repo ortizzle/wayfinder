@@ -1,0 +1,300 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c18": {
+   "id": "unit-ptb-c18",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 18: Castle in the Air",
+   "srcName": "The Phantom Tollbooth, chapter 18",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 18",
+   "summary": {
+    "text": "Chapter 18 of The Phantom Tollbooth: at the foot of the stairs the Senses Taker asks the travelers endless, pointless questions, then traps each of them in his favorite fantasy. The package of sounds Milo carries breaks open and laughter breaks the spell, because a sense of humor is the one sense that cannot be taken. They reach the Castle in the Air and meet the princesses Rhyme and Reason. When the castle drifts loose, Tock flies everyone down, because time flies.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter is where the quest reaches its goal, and it is packed with sayings made real: a census taker who takes senses, a castle in the air, and time that really flies.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain the pun in the Senses Taker's name.",
+     "from": "added"
+    },
+    {
+     "text": "Explain why laughter breaks his spell.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the saying castle in the air.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 18 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 18, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. Reason's advice about mistakes is paraphrased on one card; it is worth reading that passage together, and worth checking against her copy if the wording matters.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Senses Taker",
+     "def": "**A small round man at the foot of the stairs who asks question after question and writes every answer in his book.**\n• The questions get more and more pointless.\n• His name is a pun on census taker: someone who counts people and records facts about them.",
+     "hint": "He takes your answers, and then he tries to take more.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The illusions",
+     "def": "**After the questions, he shows each traveler the fantasy he would like best.**\n• Lost in them, they forget the castle and the demons behind them.",
+     "hint": "The nicest dream can still be a trap.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Laughter breaks the spell",
+     "def": "**The package of sounds Milo has been carrying breaks open, and laughter fills the air.**\n• The Senses Taker can take many senses, but not a sense of humor.\n• The spell breaks, and the travelers race up the stairs.",
+     "hint": "A laugh brings you back to what is real.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Rhyme and Reason",
+     "def": "**At the top of the stairs, the travelers find the two princesses in the Castle in the Air.**\n• It is where they were banished.\n• When Milo talks about his mistakes, Reason tells him mistakes are fine as long as he learns from them.",
+     "hint": "The princesses he set out to rescue, at last.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Castle in the air",
+     "def": "**A real saying: a castle in the air is a dream or plan with nothing holding it up.**\n• In the book it is a real castle, high above the mountains.\n• When the stairway is lost, it drifts loose.",
+     "hint": "Another saying the book makes real.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Time flies",
+     "def": "**With the castle drifting, Tock flies everyone down.**\n• It is a pun: time flies, and Tock is a watchdog with a clock in him.",
+     "hint": "The oldest joke about clocks, put to work.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: which fantasy would trap you?",
+     "def": "**What would the Senses Taker show you?**\n• Why might laughter be the thing that breaks the spell?",
+     "hint": "Think about what you daydream about most.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the Senses Taker do when the travelers reach the stairs?",
+     "opts": [
+      "Asks endless questions and writes down the answers",
+      "Challenges them all to a race up to the top",
+      "Sells them tickets to go and visit the castle",
+      "Sings a song that slowly puts them to sleep"
+     ],
+     "ans": 0,
+     "hint": "Think about his name.",
+     "steps": [
+      "His name sounds like census taker.",
+      "A census taker asks questions and records facts.",
+      "He asks question after question and writes every answer down."
+     ],
+     "ex": {
+      "main": "**Asks endless questions and writes down the answers.** The questions get more pointless as they go, wasting the travelers' time.",
+      "tip": "It is a joke about long forms that never end."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The Senses Taker's name is a pun. On what?",
+     "opts": [
+      "Sense of direction, the skill of finding your way",
+      "Census taker, a person who counts people and records facts",
+      "Sentence maker, someone whose job is writing books",
+      "Fence maker, someone who builds walls around fields"
+     ],
+     "ans": 1,
+     "hint": "Say his name out loud.",
+     "steps": [
+      "Senses Taker sounds like census taker.",
+      "A census taker counts people and writes down facts about them.",
+      "That is exactly what he does with his questions."
+     ],
+     "ex": {
+      "main": "**Census taker.** And he also tries to take their senses, so the name works both ways.",
+      "tip": "Many names in this book work twice."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What finally breaks the Senses Taker's spell?",
+     "opts": [
+      "The princesses calling down from above",
+      "Tock's alarm ringing at full volume",
+      "Laughter pouring out of Milo's package of sounds",
+      "The Humbug stepping on his foot"
+     ],
+     "ans": 2,
+     "hint": "Think of the one sense he cannot take.",
+     "steps": [
+      "Each traveler is lost in a favorite fantasy.",
+      "The package of sounds Milo carries breaks open.",
+      "Laughter fills the air, and the spell breaks."
+     ],
+     "ex": {
+      "main": "**Laughter from Milo's package of sounds.** The Senses Taker can take many senses, but not a sense of humor.",
+      "tip": "Being able to laugh helps you see what is real."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "The Senses Taker can steal many senses but not a sense of humor. What idea does that suggest?",
+     "opts": [
+      "Only children have a sense of humor",
+      "Jokes are more important than facts",
+      "Taking things seriously is the safest way",
+      "Being able to laugh helps you see through tricks"
+     ],
+     "ans": 3,
+     "hint": "Think about what laughter does to the spell.",
+     "steps": [
+      "The spell works by trapping them in fantasies.",
+      "Laughter breaks it.",
+      "So a sense of humor helps you see what is really happening."
+     ],
+     "ex": {
+      "main": "**Being able to laugh helps you see through tricks.** A sense of humor keeps you from taking a trap too seriously.",
+      "tip": "The book's heroes win with wit more than with strength."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who do the travelers find inside the Castle in the Air?",
+     "opts": [
+      "The princesses Rhyme and Reason",
+      "King Azaz and the Mathemagician",
+      "The Soundkeeper and the Dynne",
+      "Chroma and his orchestra"
+     ],
+     "ans": 0,
+     "hint": "Think about why they set out on this journey.",
+     "steps": [
+      "The quest was to rescue two princesses.",
+      "They were banished to the Castle in the Air.",
+      "So the travelers find Rhyme and Reason there."
+     ],
+     "ex": {
+      "main": "**The princesses Rhyme and Reason.** After the whole journey, Milo finally reaches the people he set out to rescue.",
+      "tip": "The goal of a quest is usually reached near the end of a book."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Outside the book, what does it mean to say a plan is a castle in the air?",
+     "opts": [
+      "It is a plan that is sure to work",
+      "It is a dream with nothing holding it up",
+      "It is a building made out of clouds",
+      "It is a secret place to hide away"
+     ],
+     "ans": 1,
+     "hint": "Picture a castle with no ground under it.",
+     "steps": [
+      "A castle needs solid ground.",
+      "One in the air has nothing holding it up.",
+      "So a castle in the air is a dream with no real support."
+     ],
+     "ex": {
+      "main": "**A dream with nothing holding it up.** In the book it is a real castle, and it drifts loose once the stairway is lost.",
+      "tip": "The book keeps turning sayings into real things."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How do they all get down once the castle is drifting loose?",
+     "opts": [
+      "The castle lands gently all by itself",
+      "They slide down a rope made of words",
+      "Tock flies them down, because time flies",
+      "The Gelatinous Giant catches them"
+     ],
+     "ans": 2,
+     "hint": "Tock has a clock in him.",
+     "steps": [
+      "The stairway is lost and the castle drifts.",
+      "Tock is a watchdog with a clock.",
+      "Time flies, so Tock flies, carrying everyone down."
+     ],
+     "ex": {
+      "main": "**Tock flies them down, because time flies.** The saying turns into a real escape.",
+      "tip": "One more saying made real: watch for them."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The Senses Taker questions the travelers",
+      "Each traveler is lost in a favorite fantasy",
+      "Laughter breaks the spell",
+      "The travelers meet the princesses in the castle"
+     ],
+     "ans": 0,
+     "hint": "The questions come before the trick.",
+     "steps": [
+      "The Senses Taker asks his endless questions.",
+      "He shows each one a fantasy.",
+      "Laughter breaks the spell.",
+      "They race up and meet the princesses."
+     ],
+     "ex": {
+      "main": "**Questions, fantasies, laughter, princesses.** The Senses Taker is the last thing between Milo and the castle.",
+      "tip": "The final obstacle is often the trickiest."
+     }
+    }
+   ]
+  }
+ }
+}

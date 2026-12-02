@@ -1,0 +1,303 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c16": {
+   "id": "unit-ptb-c16",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 16: A Very Dirty Bird",
+   "srcName": "The Phantom Tollbooth, chapter 16",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 16",
+   "summary": {
+    "text": "Chapter 16 of The Phantom Tollbooth: on the endless stairs to infinity Milo meets a boy who is only .58 of a person, from the average family of 2.58 children, and turns back. He wins the Mathemagician's agreement to rescue the princesses by pointing out that he and King Azaz have agreed to disagree, and is given a small pencil like the Mathemagician's staff. Heading toward the Mountains of Ignorance, the travelers meet the Everpresent Wordsnatcher, a dirty bird from Context who takes the words out of your mouth.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter is about thinking carefully: averages that are useful but not real, and an argument won by reading a condition exactly as it was said.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain the .58 boy and what it shows about averages.",
+     "from": "added"
+    },
+    {
+     "text": "Explain how Milo wins the Mathemagician's agreement.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the joke behind the Wordsnatcher's job.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 16 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 16, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The pencil Milo receives is described only by what the Mathemagician says about it.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The endless stairs",
+     "def": "**Milo climbs and climbs toward infinity, and the stairs never end.**\n• Infinity is not a place you can reach by climbing.\n• He decides to turn back.",
+     "hint": "You cannot get to the end of something endless.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The .58 boy",
+     "def": "**A boy on the stairs who is only .58 of a person.**\n• His family is the average family: a mother, a father and 2.58 children.\n• He is the .58.",
+     "hint": "A joke on how averages can come out as parts of people.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Averages",
+     "def": "**An average is what you get when you share a total out evenly.**\n• No real family has 2.58 children.\n• Milo says averages are not real; the boy insists they are still useful.",
+     "hint": "Not real, but still useful: both can be true.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Agreeing to disagree",
+     "def": "**The Mathemagician will let the princesses be rescued only if Milo can prove he and King Azaz have ever agreed.**\n• Milo points out that if they always disagree, they have agreed to disagree.\n• So they have agreed on something after all.",
+     "hint": "Even a quarrel can be something two people share.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The pencil",
+     "def": "**The Mathemagician gives Milo a small version of his magic staff: a pencil.**\n• The Humbug scoffs that it is just a pencil.\n• The Mathemagician answers that once you learn to use it, it can do a great deal.",
+     "hint": "An ordinary tool, in the right hands.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "The Everpresent Wordsnatcher",
+     "def": "**A large, very dirty bird from a place called Context, whose job is taking the words right out of your mouth.**\n• He says he is not a demon.\n• When Milo calls out for him to wait, he answers with his weight.",
+     "hint": "Wait or weight: the bird hears the word that sounds the same.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: was it a fair win?",
+     "def": "**Is agreeing to disagree really an agreement?**\n• Did Milo win fairly, or with a trick?\n• Have you ever agreed to disagree with someone?",
+     "hint": "Try arguing both sides.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why is the boy Milo meets on the stairs only part of a boy?",
+     "opts": [
+      "His family has the average 2.58 children, and he is the .58",
+      "A wizard once cut him in half as a punishment",
+      "He is still slowly growing into the rest of himself",
+      "He left the rest of himself at home that morning"
+     ],
+     "ans": 0,
+     "hint": "Think about averages.",
+     "steps": [
+      "The boy's family is the average family.",
+      "The average family has 2.58 children.",
+      "Two whole children, plus .58 of one.",
+      "He is the .58."
+     ],
+     "ex": {
+      "main": "**His family has the average 2.58 children, and he is the .58.** The joke shows how an average can describe a family that does not exist.",
+      "tip": "Averages are useful, but no real family has part of a child."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does Milo give up climbing toward infinity?",
+     "opts": [
+      "He is afraid of heights",
+      "He realizes the stairs will never end",
+      "The Mathemagician calls him back down",
+      "The boy blocks his way up"
+     ],
+     "ans": 1,
+     "hint": "Think about what infinity means.",
+     "steps": [
+      "Infinity means going on forever.",
+      "So the stairs to infinity never end.",
+      "Milo realizes he can never reach the top.",
+      "He turns back."
+     ],
+     "ex": {
+      "main": "**He realizes the stairs will never end.** That is exactly what infinity means.",
+      "tip": "Some goals are directions to head in, not places to arrive."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Milo says averages are not real, since no family has 2.58 children. What does the boy insist?",
+     "opts": [
+      "Averages are only for grown-ups to use",
+      "Every family really does have part of a child",
+      "Averages can still be useful even if nobody matches them",
+      "Numbers are less important than words"
+     ],
+     "ans": 2,
+     "hint": "Can something be useful without being exactly real?",
+     "steps": [
+      "Milo is right that no family has 2.58 children.",
+      "But an average still tells you something about many families.",
+      "The boy insists averages are useful anyway."
+     ],
+     "ex": {
+      "main": "**Averages can still be useful even if nobody matches them.** Both of them have a point, which is what makes the scene interesting.",
+      "tip": "Class averages and average rainfall are useful the same way."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the Mathemagician say Milo must prove before he will agree to the rescue?",
+     "opts": [
+      "That Milo can climb all the way to infinity",
+      "That Milo can solve the hardest problem",
+      "That the princesses want to come home",
+      "That he and King Azaz have ever agreed"
+     ],
+     "ans": 3,
+     "hint": "The Mathemagician and Azaz are known for arguing.",
+     "steps": [
+      "The Mathemagician and King Azaz always disagree.",
+      "So he refuses to agree with Azaz about the rescue.",
+      "He sets a condition: prove they have ever agreed."
+     ],
+     "ex": {
+      "main": "**That he and King Azaz have ever agreed.** He thinks it can never be proved, which is what makes Milo's answer clever.",
+      "tip": "Watch for conditions that look unbeatable; a clever answer often hides in the wording."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "How does Milo win the Mathemagician's agreement?",
+     "opts": [
+      "He points out that always disagreeing means they agreed to disagree",
+      "He tricks him into signing his name on a blank page",
+      "He promises to bring him back a giant 3 from the workshop",
+      "He gets King Azaz to come and apologize to him first"
+     ],
+     "ans": 0,
+     "hint": "Look closely at the Mathemagician's own condition.",
+     "steps": [
+      "The condition was to prove the two kings ever agreed.",
+      "They always disagree.",
+      "That means they agree to disagree.",
+      "So they have agreed on something, and the condition is met."
+     ],
+     "ex": {
+      "main": "**He points out they have agreed to disagree.** Milo uses the Mathemagician's own words to win, the way the Mathemagician used Milo's words against him before.",
+      "tip": "Careful wording can work for you as well as against you."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "When the Humbug scoffs that the Mathemagician's gift is just a pencil, what is the answer he gets?",
+     "opts": [
+      "It is the only pencil left in all of Digitopolis",
+      "Once you learn to use it, it can do a great deal",
+      "It will write all by itself when it is needed",
+      "It must be given back when the journey ends"
+     ],
+     "ans": 1,
+     "hint": "Think about what a pencil can do in skilled hands.",
+     "steps": [
+      "The gift is a small version of the magic staff.",
+      "The Humbug thinks a pencil is nothing special.",
+      "The Mathemagician says it can do a great deal once you learn to use it."
+     ],
+     "ex": {
+      "main": "**Once you learn to use it, it can do a great deal.** An ordinary tool becomes powerful with skill, which is true of most tools.",
+      "tip": "Keep an eye on the pencil; gifts in stories often matter later."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The Everpresent Wordsnatcher's job is taking the words right out of your mouth. What does that saying usually mean?",
+     "opts": [
+      "Making someone forget how to speak",
+      "Stealing food off someone's plate",
+      "Saying what someone was just about to say",
+      "Correcting someone's spelling"
+     ],
+     "ans": 2,
+     "hint": "People use this saying when they agree with you.",
+     "steps": [
+      "The saying is used in everyday talk.",
+      "It means someone said what you were about to say.",
+      "The bird makes the saying literal by snatching words."
+     ],
+     "ex": {
+      "main": "**Saying what someone was just about to say.** The bird turns the saying into a real job, the same trick as jumping to conclusions.",
+      "tip": "Look for sayings that the book turns into characters or places."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "Milo meets a boy who is only .58 of a person",
+      "Milo turns back down the stairs",
+      "Milo wins the Mathemagician's agreement to the rescue",
+      "A dirty bird snatches words in the dark"
+     ],
+     "ans": 0,
+     "hint": "The chapter starts on the stairs.",
+     "steps": [
+      "On the stairs, Milo meets the .58 boy.",
+      "He realizes the stairs never end and turns back.",
+      "He wins the Mathemagician's agreement.",
+      "On the road toward the Mountains of Ignorance, they meet the Wordsnatcher."
+     ],
+     "ex": {
+      "main": "**Stairs, turning back, agreement, the bird.** The chapter finishes Digitopolis and starts the last, darkest part of the journey.",
+      "tip": "When the setting gets darker, the story is usually heading into danger."
+     }
+    }
+   ]
+  }
+ }
+}

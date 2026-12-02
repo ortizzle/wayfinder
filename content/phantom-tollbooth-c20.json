@@ -1,0 +1,271 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c20": {
+   "id": "unit-ptb-c20",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 7,
+   "title": "The Phantom Tollbooth · Ch. 20: Good-by and Hello",
+   "srcName": "The Phantom Tollbooth, chapter 20",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 20",
+   "summary": {
+    "text": "Chapter 20 of The Phantom Tollbooth: Milo drives home and finds much less time has passed than the journey seemed to take. The next day the tollbooth has vanished, and a note says other children need it now and that Milo can find his own way to new places. Looking out his window, the boy who was bored by everything notices the blue sky and green trees and sees how much there is to do.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The ending gathers up the whole book: the adventure was really about learning to be curious, and that is something Milo keeps.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain why the tollbooth disappears.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what the note tells Milo.",
+     "from": "added"
+    },
+    {
+     "text": "Describe how Milo has changed since chapter 1.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 20 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. Approve it only once she has finished the book: it covers the ending. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The exact amount of time that has passed and the exact wording of the note are left out, because the sources checked did not agree on them.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Heading home",
+     "def": "**Milo leaves his friends in the Lands Beyond and drives home through the tollbooth.**\n• Back in his room, he finds much less time has passed than the journey seemed to take.",
+     "hint": "A long adventure, a short absence.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The tollbooth is gone",
+     "def": "**The next day the tollbooth has vanished, and a note has been left for Milo.**\n• The note says other children need the tollbooth now.",
+     "hint": "It was never meant to be his forever.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The message",
+     "def": "**The note says Milo now knows the way, and can reach new places by himself if he really wants to.**",
+     "hint": "He has learned to find adventure without help.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Seeing with new eyes",
+     "def": "**Milo looks out his window and notices the blue sky and the green trees.**\n• The boy who was bored by everything at the start now sees how much there is to do.",
+     "hint": "Nothing outside changed. Milo did.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The whole journey",
+     "def": "**Every land Milo visited taught him to notice something: words, numbers, sounds, and how to think clearly.**\n• He set out bored and comes home curious.",
+     "hint": "The journey was really about how to look at the world.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: was the tollbooth ever magic?",
+     "def": "**What did Milo learn that he can keep without it?**\n• Where would you go first, if you knew the way?",
+     "hint": "Think about what makes an ordinary day interesting.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "When Milo gets home, how much time has passed?",
+     "opts": [
+      "Much less time than the journey seemed to take",
+      "Exactly as long as the journey felt",
+      "A full year, so everyone had been worried",
+      "No time at all, because every clock had stopped"
+     ],
+     "ans": 0,
+     "hint": "Think about how long the adventure felt.",
+     "steps": [
+      "The journey felt like it lasted a long time.",
+      "Milo worries that people have missed him.",
+      "Back home, much less time has passed than he expected."
+     ],
+     "ex": {
+      "main": "**Much less time than the journey seemed to take.** The adventure was huge, but the world at home had hardly moved.",
+      "tip": "Some of the best experiences feel long and take little time."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does Milo find the day after he gets home?",
+     "opts": [
+      "A second, bigger tollbooth in its place",
+      "The tollbooth is gone, and a note is left for him",
+      "Tock asleep at the foot of his bed",
+      "A new box of words from King Azaz"
+     ],
+     "ans": 1,
+     "hint": "He goes looking for the tollbooth.",
+     "steps": [
+      "Milo wants to go back.",
+      "When he looks, the tollbooth has vanished.",
+      "A note has been left for him instead."
+     ],
+     "ex": {
+      "main": "**The tollbooth is gone, and a note is left for him.** The adventure is over, but the note tells him something important.",
+      "tip": "Endings often take something away and leave something behind."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "According to the note, why is the tollbooth gone?",
+     "opts": [
+      "The Mathemagician took it back",
+      "It was only lent for one trip",
+      "Other children need it now",
+      "Milo broke it on the way home"
+     ],
+     "ans": 2,
+     "hint": "Milo is not the only bored child.",
+     "steps": [
+      "The tollbooth helped Milo.",
+      "Other children need that help too.",
+      "So it has gone to them."
+     ],
+     "ex": {
+      "main": "**Other children need it now.** Milo does not need it anymore, because he has learned what it was there to teach.",
+      "tip": "Think about who might need the tollbooth next."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "The note says Milo can find his own way to new places. What does that suggest he learned?",
+     "opts": [
+      "Grown-ups always know the best places for him to go",
+      "He should never try to travel anywhere again",
+      "Only magic can make an ordinary life interesting",
+      "Curiosity and imagination can take him places without the tollbooth"
+     ],
+     "ans": 3,
+     "hint": "What did Milo have at the end that he lacked at the start?",
+     "steps": [
+      "At the start Milo was bored.",
+      "Now he is curious about everything.",
+      "Curiosity and imagination are his own.",
+      "So he no longer needs the tollbooth."
+     ],
+     "ex": {
+      "main": "**Curiosity and imagination can take him places.** The magic was never really in the tollbooth.",
+      "tip": "The book's last lesson is one you can use today."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "At the start of the book Milo was bored by everything. How has he changed by the end?",
+     "opts": [
+      "He notices the world around him and finds plenty to do",
+      "He is still bored but has learned to hide it",
+      "He only wants to play with the tollbooth now",
+      "He has decided school is a waste of his time"
+     ],
+     "ans": 0,
+     "hint": "Look at what he notices out the window.",
+     "steps": [
+      "Milo used to find everything boring.",
+      "Now he notices the sky and the trees.",
+      "He sees how much there is to do."
+     ],
+     "ex": {
+      "main": "**He notices the world around him and finds plenty to do.** The journey changed how he looks, not where he lives.",
+      "tip": "A change in a main character is often the point of the whole story."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "As Milo looks out his window, what does he notice?",
+     "opts": [
+      "The tollbooth coming back down the street",
+      "The blue sky and the green trees",
+      "Tock waving from the corner",
+      "A crowd of demons in the yard"
+     ],
+     "ans": 1,
+     "hint": "It is something that was always there.",
+     "steps": [
+      "Milo looks out his window.",
+      "He sees the sky is blue and the trees are green.",
+      "They were always there; now he notices them."
+     ],
+     "ex": {
+      "main": "**The blue sky and the green trees.** Ordinary things he never noticed before now look worth looking at.",
+      "tip": "Try noticing three ordinary things today as if for the first time."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "Milo drives home through the tollbooth",
+      "Milo finds the tollbooth has vanished",
+      "Milo reads the note left for him",
+      "Milo looks out at the world with new eyes"
+     ],
+     "ans": 0,
+     "hint": "First he has to get home.",
+     "steps": [
+      "Milo drives home through the tollbooth.",
+      "Later he finds it gone.",
+      "He reads the note left in its place.",
+      "He looks out the window and sees the world differently."
+     ],
+     "ex": {
+      "main": "**Home, gone, note, new eyes.** The book ends on what Milo sees, not on the tollbooth.",
+      "tip": "The last image of a book is often its message."
+     }
+    }
+   ],
+   "capstone": true
+  }
+ }
+}

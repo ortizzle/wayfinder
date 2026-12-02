@@ -1,0 +1,293 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c12": {
+   "id": "unit-ptb-c12",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 12: The Silent Valley",
+   "srcName": "The Phantom Tollbooth, chapter 12",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 12",
+   "summary": {
+    "text": "Chapter 12 of The Phantom Tollbooth: the travelers enter the Valley of Sound and find it completely silent. The people, who can only use signs and a blackboard, explain that the Soundkeeper has locked every sound away in her fortress. She shows Milo her vault of every sound ever made but will not give them back, so Milo leaves with one sound hidden in his mouth, for the people's plan to fire it from their cannon.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter makes an idea easy to see: you often learn what something is worth when it is taken away.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe the Valley of Sound and the Soundkeeper.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the people's plan and Milo's part in it.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the idea the silent valley shows.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 12 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 12, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The sound Milo smuggles out is not named in this unit, because the sources checked did not agree on it.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Valley of Sound",
+     "def": "**A valley where there is no sound at all, not even from Milo's car.**\n• The people cannot speak aloud.\n• They carry signs and write on a blackboard to explain their problem.",
+     "hint": "A valley named for sound, with none in it.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Soundkeeper",
+     "def": "**The ruler of the valley, who has locked every sound away in her fortress.**\n• The people explain that noise had gotten out of hand, and then she took all the sounds away.\n• Now nobody in the valley can make a sound.",
+     "hint": "She keeps the sounds; nobody else gets any.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The vault of sounds",
+     "def": "**The Soundkeeper keeps every sound that has ever been made, stored away in a vault.**\n• She shows it to Milo.\n• Milo cannot change her mind about giving the sounds back.",
+     "hint": "A library, but for sounds instead of books.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The plan",
+     "def": "**The people ask Milo to sneak a single sound out of the fortress.**\n• They have a large cannon.\n• One sound, fired at the fortress, could break it open and free the rest.\n• Milo leaves with a sound hidden in his mouth.",
+     "hint": "One small sound is enough to start freeing all the others.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Missing what is gone",
+     "def": "**The chapter shows what something is worth by taking it away.**\n• The people miss sound so badly that they protest with signs.\n• You often notice how much you value something only once it is gone.",
+     "hint": "Think of the quiet after the power goes out.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: was the Soundkeeper wrong?",
+     "def": "**She was trying to protect sound from noise. Was taking everything away a good fix?**\n• Is removing everything ever the right way to solve a problem with some of it?\n• What could she have done instead?",
+     "hint": "Think about a rule that punishes everyone for what a few people did.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Since nobody in the Valley of Sound can speak aloud, how do the people tell Milo their problem?",
+     "opts": [
+      "With signs and a blackboard",
+      "By beating it out on drums",
+      "With hand puppets on a stage",
+      "Through a letter from a king"
+     ],
+     "ans": 0,
+     "hint": "They cannot make any sound at all.",
+     "steps": [
+      "Nobody in the valley can make a sound.",
+      "So talking and drumming are both out.",
+      "The people carry signs and write on a blackboard."
+     ],
+     "ex": {
+      "main": "**With signs and a blackboard.** Writing is the one way left to them, which shows how completely the sound is gone.",
+      "tip": "Drums would make a sound, and nothing in the valley can."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the Soundkeeper keep in her vault?",
+     "opts": [
+      "Every word that has ever been written",
+      "Every sound that has ever been made",
+      "Every color of every sunrise there was",
+      "Every clock that has ever stopped"
+     ],
+     "ans": 1,
+     "hint": "Think about her name.",
+     "steps": [
+      "Her name tells you her job: she keeps sounds.",
+      "She shows Milo her vault.",
+      "It holds every sound that has ever been made."
+     ],
+     "ex": {
+      "main": "**Every sound that has ever been made.** It is a huge collection, and she will not let any of it out.",
+      "tip": "Her name does most of the work in this question."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What do the people of the valley ask Milo to do?",
+     "opts": [
+      "Fetch Dr. Dischord to help them",
+      "Talk the Soundkeeper into leaving",
+      "Sneak one sound out of the fortress",
+      "Find them a new valley to live in"
+     ],
+     "ans": 2,
+     "hint": "They only need a little to get started.",
+     "steps": [
+      "The people have a plan to get their sounds back.",
+      "They cannot get into the fortress themselves.",
+      "They ask Milo to bring out a single sound."
+     ],
+     "ex": {
+      "main": "**Sneak one sound out of the fortress.** A visitor can go where they cannot, and one sound is all their plan needs.",
+      "tip": "Small help in the right place can matter a lot."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How does Milo carry a sound out of the fortress?",
+     "opts": [
+      "Folded inside his map",
+      "Wrapped in his handkerchief",
+      "Tucked inside Tock's alarm",
+      "Hidden in his mouth"
+     ],
+     "ans": 3,
+     "hint": "He needs a hiding place nobody would check.",
+     "steps": [
+      "The Soundkeeper will not give the sounds back.",
+      "So Milo has to take one quietly.",
+      "He leaves with a sound hidden in his mouth."
+     ],
+     "ex": {
+      "main": "**Hidden in his mouth.** It is a funny hiding place, and a fitting one, since a mouth is where sounds usually come from.",
+      "tip": "Notice how the author makes even the hiding place a small joke."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The people of the valley have a large cannon. What do they hope a single sound, fired from it, can do?",
+     "opts": [
+      "Burst the fortress open and free the rest",
+      "Wake the Soundkeeper from a long sleep",
+      "Scare Dr. Dischord far away from the valley",
+      "Signal a king to send them some help"
+     ],
+     "ans": 0,
+     "hint": "Think about what is locked inside the fortress.",
+     "steps": [
+      "All the sounds are locked in the fortress.",
+      "The cannon could fire one sound at its walls.",
+      "If the walls break, the rest of the sounds come out."
+     ],
+     "ex": {
+      "main": "**Burst the fortress open and free the rest.** One sound is the key to all the others.",
+      "tip": "This is a plan the chapter sets up; the next chapter shows whether it works."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In the Valley of Sound, people protest because they have lost all sound. What idea does this chapter show?",
+     "opts": [
+      "Quiet places are always happier places to live",
+      "You often value something most once it is taken away",
+      "Rules should never be argued with, even unfair ones",
+      "Noise is more useful than music in the end"
+     ],
+     "ans": 1,
+     "hint": "Think about how the people feel without sound.",
+     "steps": [
+      "The people had sound every day and did not think about it.",
+      "Once it was gone, they missed it enough to protest.",
+      "Losing it showed them what it was worth."
+     ],
+     "ex": {
+      "main": "**You often value something most once it is taken away.** The silent valley makes that idea easy to see.",
+      "tip": "Try it: what would you miss first if all sound disappeared?"
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Milo cannot change the Soundkeeper's mind by asking. What does he do instead?",
+     "opts": [
+      "He asks the Humbug to argue with her for him",
+      "He gives up and drives on to Digitopolis",
+      "He quietly takes a sound with him when he leaves",
+      "He writes her a long letter of complaint"
+     ],
+     "ans": 2,
+     "hint": "Asking did not work, so he finds another way.",
+     "steps": [
+      "Milo sees the vault and asks for the sounds back.",
+      "She will not change her mind.",
+      "He leaves with a sound hidden in his mouth, for the people's plan."
+     ],
+     "ex": {
+      "main": "**He quietly takes a sound with him.** When asking fails, he helps the people's plan instead of giving up.",
+      "tip": "Think about whether you agree with what Milo did."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The car rolls into the valley without a sound",
+      "Protesters with signs come to meet the travelers",
+      "The Soundkeeper shows Milo her vault",
+      "Milo leaves with a sound hidden in his mouth"
+     ],
+     "ans": 0,
+     "hint": "First the travelers notice something strange.",
+     "steps": [
+      "They first notice the car makes no sound.",
+      "Then people with signs come to explain.",
+      "Milo visits the Soundkeeper and sees the vault.",
+      "He leaves carrying a hidden sound."
+     ],
+     "ex": {
+      "main": "**Silence, signs, vault, hidden sound.** Each step moves Milo deeper into the valley's problem.",
+      "tip": "Strange detail first, explanation second: a common way stories open a new place."
+     }
+    }
+   ]
+  }
+ }
+}

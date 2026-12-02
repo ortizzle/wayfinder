@@ -1,0 +1,293 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c19": {
+   "id": "unit-ptb-c19",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 19: The Return of Rhyme and Reason",
+   "srcName": "The Phantom Tollbooth, chapter 19",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 19",
+   "summary": {
+    "text": "Chapter 19 of The Phantom Tollbooth: Tock lands with Milo, the Humbug and the princesses, and demons with names like the Gross Exaggeration and the Threadbare Excuse chase them. Just in time, a huge army from the Kingdom of Wisdom arrives, led by King Azaz and the Mathemagician, and the demons retreat. Azaz tells Milo the secret he had held back: the mission was impossible. Rhyme and Reason are restored and a three-day royal holiday is declared.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter carries one of the book's biggest ideas: some things are possible just because you do not know they are supposed to be impossible.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain how the demons' names describe bad habits.",
+     "from": "added"
+    },
+    {
+     "text": "Describe who rescues the travelers and why it matters that both kings lead.",
+     "from": "added"
+    },
+    {
+     "text": "Explain King Azaz's secret and why he kept it.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 19 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 19, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. Azaz's secret is worth talking through: would she rather have been told?",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The chase",
+     "def": "**Tock lands, and the demons of the mountains race after the travelers.**\n• They have names like the Gorgons of Hate and Malice, the Gross Exaggeration and the Threadbare Excuse.",
+     "hint": "Every bad habit of mind, all chasing at once.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Demons with telling names",
+     "def": "**Each demon is named for a bad habit of thinking or acting.**\n• A gross exaggeration makes things sound much bigger than they are.\n• A threadbare excuse is worn out from too much use.",
+     "hint": "Read each name as a habit to avoid.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The army of Wisdom",
+     "def": "**Just as the demons are about to catch the travelers, a huge army from the Kingdom of Wisdom appears.**\n• King Azaz and the Mathemagician lead it together.\n• The demons give up and retreat.",
+     "hint": "The two kings who never agreed, on the same side.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The secret",
+     "def": "**King Azaz finally tells Milo the secret he had held back: the mission was impossible.**\n• Nobody told him before he set out.\n• If he had known, would he have tried?",
+     "hint": "Some things are possible only until you know they are not.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Rhyme and Reason return",
+     "def": "**Rhyme and Reason are declared rulers again, and a royal holiday with three days of celebration is announced.**",
+     "hint": "With sense back in charge, the kingdom can be whole again.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: better not to know?",
+     "def": "**Milo succeeded partly because he did not know the mission was impossible.**\n• Should Azaz have told him?\n• Is there something you managed because nobody told you it was too hard?",
+     "hint": "Think of a time you surprised yourself.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who leads the army that arrives to save the travelers?",
+     "opts": [
+      "King Azaz and the Mathemagician",
+      "The Soundkeeper and Dr. Dischord",
+      "The Dodecahedron and Canby",
+      "The Senses Taker and the Trivium"
+     ],
+     "ans": 0,
+     "hint": "Think of the two rulers who argued all book long.",
+     "steps": [
+      "A huge army comes from the Kingdom of Wisdom.",
+      "Its leaders are the two rival rulers.",
+      "King Azaz and the Mathemagician lead it together."
+     ],
+     "ex": {
+      "main": "**King Azaz and the Mathemagician.** The two kings who could never agree are finally on the same side.",
+      "tip": "Notice what it takes to bring rivals together."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What do the demons do when the army appears?",
+     "opts": [
+      "They fight on for a long time",
+      "They give up and retreat",
+      "They capture King Azaz",
+      "They join the army's parade"
+     ],
+     "ans": 1,
+     "hint": "The army is huge.",
+     "steps": [
+      "The demons are about to catch the travelers.",
+      "The army of Wisdom arrives.",
+      "Seeing it, the demons give up and retreat."
+     ],
+     "ex": {
+      "main": "**They give up and retreat.** Ignorance cannot stand up to wisdom once it shows up in force.",
+      "tip": "The book's land names tell you who wins this fight."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What secret does King Azaz finally tell Milo?",
+     "opts": [
+      "Tock had really been a king in disguise",
+      "The princesses had been free the whole time",
+      "The mission had been impossible all along",
+      "The tollbooth had been a trick of his"
+     ],
+     "ans": 2,
+     "hint": "Azaz held this back before Milo set out.",
+     "steps": [
+      "Azaz had hinted at a secret earlier in the book.",
+      "Now the mission is done.",
+      "He tells Milo it was impossible."
+     ],
+     "ex": {
+      "main": "**The mission had been impossible all along.** Milo did it anyway, partly because nobody told him.",
+      "tip": "Ask yourself whether you would want to be told."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why might the kings have kept that secret until the end?",
+     "opts": [
+      "They thought he would tell the princesses",
+      "They forgot to mention it to him",
+      "They wanted the demons to win in the end",
+      "Milo might not have tried if he had known"
+     ],
+     "ans": 3,
+     "hint": "How would you feel starting a quest you were told was impossible?",
+     "steps": [
+      "Being told something is impossible can stop you before you start.",
+      "Milo did not know, so he kept going.",
+      "So the kings kept quiet to let him try."
+     ],
+     "ex": {
+      "main": "**Milo might not have tried if he had known.** Not knowing let him try, and trying let him succeed.",
+      "tip": "Believing you can is often the first step of doing it."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A demon called the Threadbare Excuse chases the travelers. What is a threadbare excuse?",
+     "opts": [
+      "A reason used so often that it is worn out",
+      "An apology written on fancy cloth",
+      "A good reason told with a big smile",
+      "A brand-new and very clever reason"
+     ],
+     "ans": 0,
+     "hint": "Threadbare describes cloth that has been used a lot.",
+     "steps": [
+      "Threadbare cloth is worn thin from use.",
+      "An excuse is a reason for not doing something.",
+      "A threadbare excuse has been used so often it is worn out."
+     ],
+     "ex": {
+      "main": "**A reason used so often that it is worn out.** Like the other demons, it is a bad habit given a body.",
+      "tip": "Try naming one of your own threadbare excuses."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How is the return of Rhyme and Reason celebrated?",
+     "opts": [
+      "A quiet dinner at the castle",
+      "A royal holiday with three days of celebration",
+      "A parade through the Valley of Sound",
+      "A single fireworks show at midnight"
+     ],
+     "ans": 1,
+     "hint": "It is a very big occasion.",
+     "steps": [
+      "Rhyme and Reason are declared rulers again.",
+      "A royal holiday is announced.",
+      "It lasts three days."
+     ],
+     "ex": {
+      "main": "**A royal holiday with three days of celebration.** The whole kingdom celebrates because sense is back where it belongs.",
+      "tip": "Big endings in stories often come with a celebration."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "The princesses are named Rhyme and Reason, and without them the land fell into arguing. What does their return suggest?",
+     "opts": [
+      "The two kings will never argue with each other again",
+      "Poetry has turned out to matter more than math",
+      "Good sense and good judgment are back where they belong",
+      "The demons have been welcomed into the kingdom"
+     ],
+     "ans": 2,
+     "hint": "Think about the saying without rhyme or reason.",
+     "steps": [
+      "Without rhyme or reason means without any sense.",
+      "The land fell into nonsense while the princesses were gone.",
+      "Their return means sense is back in charge."
+     ],
+     "ex": {
+      "main": "**Good sense and good judgment are back where they belong.** Their names make the book's point: a kingdom needs both.",
+      "tip": "The kings may still argue; the difference is that sense is back to settle it."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "Tock lands with everyone after the castle",
+      "Demons chase the travelers",
+      "The army of Wisdom appears",
+      "King Azaz reveals the mission was impossible"
+     ],
+     "ans": 0,
+     "hint": "The chapter starts with a landing.",
+     "steps": [
+      "Tock lands with everyone.",
+      "The demons chase them.",
+      "The army of Wisdom arrives and the demons retreat.",
+      "Then Azaz tells Milo the secret."
+     ],
+     "ex": {
+      "main": "**Landing, chase, army, secret.** The danger comes first; the meaning comes once it is over.",
+      "tip": "A story often saves its biggest idea for after the action."
+     }
+    }
+   ]
+  }
+ }
+}

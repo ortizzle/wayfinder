@@ -2087,6 +2087,43 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Colonial America, Unit 6, and The Phantom Tollbooth (v208)
+
+The rest of Chris's 12/2 batch. Everything except the novel ships **live**
+(no `status`), per the v207 rule.
+
+- **History Unit 8 · Colonial America**, four parts (`unit-hist-u8-p1..p4`,
+  `history-unit8-1..4.json`, `build_hist_unit8.py`, `test_hist_unit8.js`):
+  the Age of Exploration, England's colonies and New England, the Middle and
+  Southern Colonies (with a sort set), and the French and Indian War. Built
+  from her blank class packet, which has no key and no test date; `prep:true`.
+- **Unit 6 · Lessons 2–4, dividing decimals** (`unit-m6u2..4`,
+  `math-u6-l2..4.json`, `build_math_unit6.py`, `test_unit6_shelf.js`), the
+  Unit 5 shape. **There is no 6-1 page in the folder**, so there is no
+  Lesson 1. Every quotient is computed with `Decimal` and checked by
+  multiplying back, every wrong option is a named slip, and `use()` refuses
+  every division printed on the pages. One table card per lesson.
+- **The Phantom Tollbooth, one chapter review per chapter**
+  (`unit-ptb-c01..c20`, `phantom-tollbooth-cNN.json`, `build_ptb_a.py` for
+  1–10, `build_ptb_b.py` for 11–20). Chris: *"chapter reviews... short
+  sections... This can wait for approval, since I don't want River to get too
+  far ahead."* So these are the one exception: **`status:'draft'`**, released
+  as she reads (the bulk-approve pace "one a school day", or one at a time).
+  - 5–7 cards and 6–8 questions each, one Ponder card, `book:true`, `round`
+    equal to the question count so a chapter is one sitting; Ch. 20 carries
+    `capstone:true`.
+  - **Nothing is quoted**: there is no class material in Drive, so everything
+    is paraphrased from the novel, flagged `from:'added'`, and every
+    `parentNote` says so. Where a detail's chapter could not be confirmed it
+    was left out (the TKAM v210 rule: a misplaced detail is worse than none).
+  - **Spoiler-bounded twice**: each builder refuses a chapter containing a
+    later chapter's tell, and each test keeps its own independent list.
+  - Two things for a grown-up's eye: chapters 10 and 11 both touch Milo
+    conducting the sunrise (sources split the scene), and `build_ptb_a.py`'s
+    own first-appearance table places a few later names a chapter early
+    (Trivium, Wordsnatcher, Senses Taker). That only makes its guard stricter
+    than needed; nothing in chapters 1–10 names them.
+
 ### Atmosphere test review, and the study units that ship live (v207)
 
 Chris, 12/2, uploading a batch for both girls: *"Can we make questions for self

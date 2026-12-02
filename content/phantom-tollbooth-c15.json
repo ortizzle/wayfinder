@@ -1,0 +1,303 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c15": {
+   "id": "unit-ptb-c15",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 15: This Way to Infinity",
+   "srcName": "The Phantom Tollbooth, chapter 15",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 15",
+   "summary": {
+    "text": "Chapter 15 of The Phantom Tollbooth: the travelers eat subtraction stew, which makes them hungrier the more they eat. The Mathemagician erases the room with his pencil-shaped staff to bring them to his workshop. When Milo asks for the biggest number he is shown an enormous 3, and when he explains he meant the greatest, the Mathemagician talks about infinity and points him to a staircase. Milo starts to climb.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter is full of jokes that turn on exact wording, and it introduces infinity, one of the biggest ideas in math, in a way a reader can picture.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain why subtraction stew makes you hungrier.",
+     "from": "added"
+    },
+    {
+     "text": "Explain why the enormous 3 is a joke about wording.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what infinity means.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 15 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 15, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. What Milo finds on the stairs belongs to chapter 16 and is not mentioned here.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Subtraction stew",
+     "def": "**A stew that makes you hungrier the more you eat.**\n• The Humbug eats bowl after bowl and ends up starving.\n• In Digitopolis people eat when they are full and stop when they are hungry.",
+     "hint": "Each bowl subtracts, instead of adding.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The magic staff",
+     "def": "**The Mathemagician's staff looks like a giant pencil.**\n• He moves everyone to his workshop by erasing what is around them.",
+     "hint": "A pencil can write a world, and erase one.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The biggest number",
+     "def": "**Asked for the biggest number, the Mathemagician shows Milo an enormous 3.**\n• Asked for the longest, he shows a very long, stretched-out 8.\n• Milo meant the number worth the most, which is a different question.",
+     "hint": "Big on the page is not the same as big in value.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Infinity",
+     "def": "**Numbers never end: whatever number you name, there is always a bigger one.**\n• The Mathemagician talks about infinity when Milo asks for the greatest number.",
+     "hint": "Add one more, and one more, forever.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The staircase",
+     "def": "**The Mathemagician points Milo to a staircase he says leads to infinity.**\n• Milo is too curious to resist and starts to climb.\n• He tells Tock and the Humbug he will be back in a few minutes.",
+     "hint": "Curiosity pulls Milo up the first step.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Say what you mean",
+     "def": "**The Mathemagician answers the words Milo uses, not what Milo means.**\n• Biggest can mean size on the page or the amount a number stands for.\n• In Digitopolis, you have to say exactly what you mean.",
+     "hint": "Clear questions get clear answers.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: could you reach infinity?",
+     "def": "**If you climbed one step every second, would you ever get there?**\n• What do you guess Milo will find on the stairs?\n• Is a place you can never reach still worth heading toward?",
+     "hint": "Make a guess now and check it in the next chapter.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is strange about subtraction stew?",
+     "opts": [
+      "The more you eat, the hungrier you get",
+      "It tastes different with every spoonful",
+      "It disappears before you can taste it",
+      "It can only be eaten with a pencil"
+     ],
+     "ans": 0,
+     "hint": "Think about what subtraction does.",
+     "steps": [
+      "Subtraction takes away.",
+      "Each bowl takes away fullness instead of adding it.",
+      "So the more you eat, the hungrier you get."
+     ],
+     "ex": {
+      "main": "**The more you eat, the hungrier you get.** The Humbug finds out the hard way, bowl after bowl.",
+      "tip": "The name of the dish tells you the joke."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In Digitopolis, when do people eat?",
+     "opts": [
+      "Only on days whose dates are even numbers",
+      "When they are full, and they stop once they are hungry",
+      "Exactly three times a day, right on the minute",
+      "Whenever the Mathemagician rings his dinner bell"
+     ],
+     "ans": 1,
+     "hint": "Everything about the stew is backwards.",
+     "steps": [
+      "Subtraction stew makes you hungrier.",
+      "So people there eat when they are already full.",
+      "They keep eating until they are hungry."
+     ],
+     "ex": {
+      "main": "**When they are full, stopping once they are hungry.** It is the opposite of what the travelers are used to, which fits a stew that subtracts.",
+      "tip": "Many jokes in this book work by flipping an everyday rule."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the Mathemagician's magic staff look like?",
+     "opts": [
+      "A glowing wand",
+      "A golden ruler",
+      "A giant pencil",
+      "A tall clock hand"
+     ],
+     "ans": 2,
+     "hint": "Think about a tool for doing math on paper.",
+     "steps": [
+      "The Mathemagician works with numbers.",
+      "His staff is a math tool, made huge.",
+      "It looks like a giant pencil."
+     ],
+     "ex": {
+      "main": "**A giant pencil.** He even uses it to erase the room around them and move them to his workshop.",
+      "tip": "A pencil fits a ruler whose magic is math."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Milo asks for the biggest number, and the Mathemagician shows him an enormous 3. Why is that a joke?",
+     "opts": [
+      "The 3 is too heavy for anyone to lift",
+      "Three is the Mathemagician's lucky number",
+      "Three is the only number allowed in Digitopolis",
+      "It is huge in size, but Milo meant the number worth the most"
+     ],
+     "ans": 3,
+     "hint": "There are two ways a number can be big.",
+     "steps": [
+      "A number can be big on the page.",
+      "Or it can stand for a big amount.",
+      "The 3 is big on the page but small in value.",
+      "Milo meant the number worth the most."
+     ],
+     "ex": {
+      "main": "**It is huge in size, but Milo meant the number worth the most.** The Mathemagician answers the words, not the meaning.",
+      "tip": "When an answer seems silly, check whether the question was clear."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does infinity mean?",
+     "opts": [
+      "Numbers go on forever; there is always a bigger one",
+      "The largest number anyone has ever written",
+      "A number too long to fit on a page",
+      "The last step at the top of a staircase"
+     ],
+     "ans": 0,
+     "hint": "Can you ever name the very last number?",
+     "steps": [
+      "Pick any number.",
+      "You can always add one more.",
+      "So there is no last number.",
+      "Infinity means numbers go on forever."
+     ],
+     "ex": {
+      "main": "**Numbers go on forever; there is always a bigger one.** That is why there can be no biggest number at all.",
+      "tip": "Try naming the biggest number you can think of, then add one."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does the Mathemagician keep giving Milo answers he did not want?",
+     "opts": [
+      "He does not want Milo to learn anything at all",
+      "He answers exactly the words Milo used, not what Milo meant",
+      "He cannot hear Milo very well inside his workshop",
+      "He is too busy with his own work to listen"
+     ],
+     "ans": 1,
+     "hint": "Look closely at how Milo words his questions.",
+     "steps": [
+      "Milo asks for the biggest number and gets a huge 3.",
+      "He asks for the longest and gets a stretched 8.",
+      "Each answer fits his words exactly.",
+      "None fits what he meant."
+     ],
+     "ex": {
+      "main": "**He answers exactly the words Milo used.** It teaches Milo, and the reader, to say exactly what you mean.",
+      "tip": "This is a good habit for math class too: read the question carefully."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does Milo start up the staircase?",
+     "opts": [
+      "He is trying to get away from the stew",
+      "The Mathemagician orders him to climb it",
+      "He is too curious to resist seeing infinity",
+      "Tock tells him the way home is up there"
+     ],
+     "ans": 2,
+     "hint": "Think about what kind of boy Milo is becoming.",
+     "steps": [
+      "The Mathemagician says the stairs lead to infinity.",
+      "Milo wants to see it for himself.",
+      "He starts climbing, saying he will be back soon."
+     ],
+     "ex": {
+      "main": "**He is too curious to resist.** At the start of the book Milo was bored by everything; here he cannot wait to find out.",
+      "tip": "Notice how much Milo has changed since chapter 1."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The travelers are served subtraction stew",
+      "The staff erases the room to reach the workshop",
+      "Milo is shown an enormous 3",
+      "Milo starts climbing the stairs to infinity"
+     ],
+     "ans": 0,
+     "hint": "The meal comes first.",
+     "steps": [
+      "They eat subtraction stew first.",
+      "The Mathemagician erases the room to move them to the workshop.",
+      "Milo asks for the biggest number and is shown a huge 3.",
+      "Last, he starts climbing toward infinity."
+     ],
+     "ex": {
+      "main": "**Stew, workshop, the 3, the stairs.** Each step builds toward the big idea of the chapter, infinity.",
+      "tip": "A chapter title often names where the chapter is heading."
+     }
+    }
+   ]
+  }
+ }
+}

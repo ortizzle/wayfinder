@@ -1,0 +1,296 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c13": {
+   "id": "unit-ptb-c13",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 13: Unfortunate Conclusions",
+   "srcName": "The Phantom Tollbooth, chapter 13",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 13",
+   "summary": {
+    "text": "Chapter 13 of The Phantom Tollbooth: the people fire the sound Milo smuggled out at the Soundkeeper's fortress, it bursts open, and every sound pours out. The Soundkeeper admits that trying to improve sound with silence was a mistake. Then the travelers jump to conclusions and land on the Island of Conclusions, where Canby explains that it is far easier to jump there than to get away again.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The Island of Conclusions turns a common saying into a place, which makes it easy to remember: deciding too fast is quick, and getting back out of it is hard.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain how the Valley of Sound gets its sounds back.",
+     "from": "added"
+    },
+    {
+     "text": "Say what the Soundkeeper admits.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what jumping to conclusions means and why it is a trap.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 13 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 13, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. How the travelers get off the island is left out, because the sources checked did not agree on it.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The cannon fires",
+     "def": "**The people fire the one sound Milo smuggled out at the Soundkeeper's fortress, and it bursts open.**\n• Every stored sound pours out at once.\n• When the noise dies down, people take back their own sounds.",
+     "hint": "One sound opens the way for all the rest.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Soundkeeper admits a mistake",
+     "def": "**Sitting in the rubble, she admits that trying to improve sound with silence was a mistake.**\n• Taking everything away did not fix the noise problem.",
+     "hint": "Even a ruler can say she was wrong.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The Island of Conclusions",
+     "def": "**An island you reach by jumping to conclusions.**\n• To jump to a conclusion is to decide something too fast, without good reasons.\n• The travelers land there by doing exactly that.",
+     "hint": "The saying, made into a real place.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Canby",
+     "def": "**A man on the island whose name is a joke on the words \"can be.\"**\n• He describes himself by listing all the things he can be.",
+     "hint": "Say his name slowly: can-be.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Easy in, hard out",
+     "def": "**Canby explains that it is much easier to jump to Conclusions than to get away again.**\n• A hasty idea is quick to take up and slow to let go of.\n• Milo decides he will stop jumping to conclusions.",
+     "hint": "Getting stuck on a quick guess is the real trap.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: when did you jump?",
+     "def": "**When did you last jump to a conclusion?**\n• What did you decide too fast?\n• What would have slowed you down?",
+     "hint": "Think of a time you were sure about something and turned out to be wrong.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What happens when the people fire the cannon at the Soundkeeper's fortress?",
+     "opts": [
+      "It bursts open and every sound pours out",
+      "It bounces off and the valley stays silent",
+      "The Soundkeeper catches the sound in a jar",
+      "The cannon breaks and the people give up"
+     ],
+     "ans": 0,
+     "hint": "Remember the plan from the valley.",
+     "steps": [
+      "The cannon fires the one sound Milo brought out.",
+      "It hits the fortress walls.",
+      "The fortress bursts open.",
+      "All the stored sounds pour out at once."
+     ],
+     "ex": {
+      "main": "**It bursts open and every sound pours out.** The plan works, and the valley gets its sound back all at once.",
+      "tip": "Notice that one small sound was enough."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "After the fortress falls, what does the Soundkeeper admit?",
+     "opts": [
+      "Dr. Dischord tricked her into hiding the sounds",
+      "Trying to improve sound with silence was a mistake",
+      "She never liked any sound at all, even music",
+      "Milo should never have come into the valley"
+     ],
+     "ans": 1,
+     "hint": "She is sitting in the rubble, thinking about what she did.",
+     "steps": [
+      "The Soundkeeper had locked all sound away.",
+      "She meant to protect sound from noise.",
+      "Now she admits silence was not the right fix."
+     ],
+     "ex": {
+      "main": "**That trying to improve sound with silence was a mistake.** Taking everything away did not solve the noise problem, and she is honest enough to say so.",
+      "tip": "Admitting a mistake is a sign of good sense, not weakness."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "How do the travelers reach the island where they meet Canby?",
+     "opts": [
+      "By following a map Canby drew",
+      "By sailing a boat from the valley",
+      "By jumping to conclusions",
+      "By falling asleep in the car"
+     ],
+     "ans": 2,
+     "hint": "The island's name tells you how you get there.",
+     "steps": [
+      "The island is called Conclusions.",
+      "You reach it by jumping.",
+      "The travelers each jump to a conclusion and land there."
+     ],
+     "ex": {
+      "main": "**By jumping to conclusions.** The author turns a common saying into a real trip, which is how much of this book's humor works.",
+      "tip": "Watch for other sayings that turn into places or things."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Canby's name is a joke. What is it a play on?",
+     "opts": [
+      "The word \"canopy,\" since he lives under trees",
+      "The word \"candy,\" since he loves sweets",
+      "A city called Canby on the coast",
+      "The words \"can be,\" since he lists what he can be"
+     ],
+     "ans": 3,
+     "hint": "Say his name slowly.",
+     "steps": [
+      "Canby sounds like \"can be.\"",
+      "He describes himself by listing everything he can be.",
+      "So his name is a play on \"can be.\""
+     ],
+     "ex": {
+      "main": "**On the words \"can be.\"** Like Dischord and the Dynne, his name tells you what he is about.",
+      "tip": "Saying a name out loud often reveals the joke."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does it mean to jump to a conclusion in real life?",
+     "opts": [
+      "To decide something too quickly, without good reasons",
+      "To think a problem through before answering",
+      "To finish a book by reading the last page first",
+      "To leap safely across a gap without falling"
+     ],
+     "ans": 0,
+     "hint": "It is about deciding, not jumping.",
+     "steps": [
+      "A conclusion is something you decide.",
+      "Jumping means doing it too fast.",
+      "So it means deciding too quickly, without good reasons."
+     ],
+     "ex": {
+      "main": "**Deciding too quickly, without good reasons.** The chapter makes it a place you can get stuck.",
+      "tip": "The opposite is checking the facts before you decide."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Canby says it is easier to jump to Conclusions than to get away again. What real-life idea does that match?",
+     "opts": [
+      "Islands are easy to reach and easy to leave",
+      "A hasty idea is quick to take up but hard to let go of",
+      "Changing your mind is always simple to do",
+      "Good ideas only come from taking long walks"
+     ],
+     "ans": 1,
+     "hint": "Think about how hard it is to change your mind once it is made up.",
+     "steps": [
+      "Jumping to a conclusion is quick.",
+      "Once you believe it, you tend to hold on.",
+      "Letting go of it takes much more effort.",
+      "So a hasty idea is quick to take up but hard to drop."
+     ],
+     "ex": {
+      "main": "**A hasty idea is quick to take up but hard to let go of.** That is why it is worth slowing down before you decide.",
+      "tip": "This is the lesson Milo takes away from the island."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A girl sees a friend frowning and decides the friend is angry at her. Which choice would keep her off the Island of Conclusions?",
+     "opts": [
+      "Tell everyone the friend is in a bad mood",
+      "Stay away from the friend for the whole week",
+      "Ask the friend what is wrong before deciding",
+      "Decide the friend never really liked her"
+     ],
+     "ans": 2,
+     "hint": "Which choice checks the facts first?",
+     "steps": [
+      "A frown could mean many things.",
+      "Deciding it is about her is a jump.",
+      "Asking first gets the real reason.",
+      "So asking keeps her off the island."
+     ],
+     "ex": {
+      "main": "**Ask the friend what is wrong before deciding.** Every other choice acts on a guess as if it were a fact.",
+      "tip": "When you feel sure fast, that is the moment to check."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The people fire the cannon at the fortress",
+      "All the stored sounds pour out at once",
+      "The Soundkeeper admits her plan was a mistake",
+      "The travelers land on the Island of Conclusions"
+     ],
+     "ans": 0,
+     "hint": "The valley's story finishes before the journey goes on.",
+     "steps": [
+      "The cannon fires first.",
+      "The fortress bursts and the sounds pour out.",
+      "Then the Soundkeeper admits her mistake.",
+      "Afterward the travelers move on and land on the island."
+     ],
+     "ex": {
+      "main": "**Cannon, sounds, admission, island.** The chapter finishes one adventure and starts the next.",
+      "tip": "A chapter can hold the end of one problem and the start of another."
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,294 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c14": {
+   "id": "unit-ptb-c14",
+   "type": "unit",
+   "updatedAt": 1796241198051,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 14: The Dodecahedron Leads the Way",
+   "srcName": "The Phantom Tollbooth, chapter 14",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 14",
+   "summary": {
+    "text": "Chapter 14 of The Phantom Tollbooth: the road splits three ways, and the travelers meet the Dodecahedron, a figure with twelve faces that each show a different expression. He answers their question about directions with a tangled word problem, then leads them into a mine where numbers are dug out of the ground. There they meet the Mathemagician, ruler of Digitopolis, and the Humbug is shown a pile of precious stones treated as leftovers.",
+    "from": "added"
+   },
+   "why": {
+    "text": "Digitopolis is the numbers half of the book's big argument about whether words or numbers matter more. This chapter shows how differently a place can value things.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe the Dodecahedron and explain its name.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what is mined in Digitopolis and what is thrown aside.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the idea that what is valuable depends on who is counting.",
+     "from": "added"
+    },
+    {
+     "text": "Retell the chapter's main events in order.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "A short chapter review for chapter 14 of The Phantom Tollbooth, built from the novel itself: there is no class material for this book in Drive. It covers nothing past chapter 14, so approve it once she has read that far. Nothing is quoted from the book; every event is paraphrased, and details whose chapter could not be confirmed were left out. The Dodecahedron's word problem is described rather than reproduced.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards once, then take the quiz.",
+    "minutes": 8,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Three roads",
+     "def": "**The road splits three ways, and a sign gives the distance to Digitopolis in many different units.**\n• The travelers cannot tell which road to take.",
+     "hint": "Lots of numbers, and still no answer.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Dodecahedron",
+     "def": "**A figure with twelve faces, each showing a different expression.**\n• One face for smiling, one for laughing, one for crying, and so on.\n• A dodecahedron is a real solid shape with twelve flat faces.",
+     "hint": "Dodeca means twelve.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Directions as a word problem",
+     "def": "**Asked which road to take, the Dodecahedron answers with a long, tangled word problem about cars, speeds and roads.**\n• Milo and the Humbug cannot make sense of it.",
+     "hint": "In Digitopolis, even directions come as math.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The numbers mine",
+     "def": "**The Dodecahedron leads the travelers into a mine where numbers are dug out of the ground.**\n• He takes them there because Milo does not seem to think much of numbers.",
+     "hint": "Numbers treated like gold.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The Mathemagician",
+     "def": "**The ruler of Digitopolis, in a flowing robe covered with equations.**\n• When the Humbug asks about gems, he is shown a huge pile of precious stones.\n• In this mine, numbers are the treasure and the stones are just what gets dug up along the way.",
+     "hint": "A mathematician who is also a magician.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: what is precious?",
+     "def": "**What counts as precious depends on who is counting.**\n• Why might a mathematician value a number over a diamond?\n• What do you treasure that someone else might throw away?",
+     "hint": "Think of something in your room that matters only to you.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "How many faces does the Dodecahedron have?",
+     "opts": [
+      "Twelve",
+      "Two",
+      "Six",
+      "Twenty"
+     ],
+     "ans": 0,
+     "hint": "Dodeca is the Greek word for this number.",
+     "steps": [
+      "A dodecahedron is a real shape.",
+      "Dodeca means twelve.",
+      "So the Dodecahedron has twelve faces."
+     ],
+     "ex": {
+      "main": "**Twelve.** The character is named after the real twelve-faced solid, and each face shows a different feeling.",
+      "tip": "Shape names often hide a number: a pentagon has five sides, an octagon eight."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does the Dodecahedron have so many faces?",
+     "opts": [
+      "Each one belongs to a different king",
+      "Each one shows a different expression",
+      "Each one can see down a different road",
+      "Each one speaks a different language"
+     ],
+     "ans": 1,
+     "hint": "Think about what a face can do.",
+     "steps": [
+      "Faces show feelings.",
+      "He has one face for smiling, one for laughing, one for crying.",
+      "So each face shows a different expression."
+     ],
+     "ex": {
+      "main": "**Each one shows a different expression.** He turns a face to match the feeling, instead of changing one face the way people do.",
+      "tip": "It is a playful way to picture all the feelings a person can have."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "When the travelers ask which road to take, how does the Dodecahedron answer?",
+     "opts": [
+      "By pointing straight down the middle road",
+      "By drawing a simple map in the dirt",
+      "With a long, tangled word problem",
+      "By refusing to answer them at all"
+     ],
+     "ans": 2,
+     "hint": "Remember what kind of place Digitopolis is.",
+     "steps": [
+      "Digitopolis is the land of numbers.",
+      "The Dodecahedron thinks in math.",
+      "So he answers with a word problem about cars, speeds and roads."
+     ],
+     "ex": {
+      "main": "**With a long, tangled word problem.** In Digitopolis, even a simple question comes back as math.",
+      "tip": "Notice how each land in the book has its own way of talking."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In the mine, what is being dug out of the ground?",
+     "opts": [
+      "Sounds",
+      "Words",
+      "Colors",
+      "Numbers"
+     ],
+     "ans": 3,
+     "hint": "Think about where the mine is.",
+     "steps": [
+      "The mine is in Digitopolis.",
+      "Digitopolis is the land of numbers.",
+      "So the miners dig numbers out of the ground."
+     ],
+     "ex": {
+      "main": "**Numbers.** In Dictionopolis words were sold in a market; here numbers come out of a mine.",
+      "tip": "Compare how the two kingdoms treat the thing they love most."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "When the Humbug asks about gems, what is he shown?",
+     "opts": [
+      "A huge pile of precious stones treated as leftovers",
+      "One tiny diamond kept safe under glass",
+      "An empty room where gems used to be",
+      "A locked chest he is not allowed to open"
+     ],
+     "ans": 0,
+     "hint": "In this mine, numbers are the real treasure.",
+     "steps": [
+      "The Humbug expects gems to be valuable.",
+      "The Mathemagician shows him a huge pile of precious stones.",
+      "Here they are just what gets dug up along the way to the numbers."
+     ],
+     "ex": {
+      "main": "**A huge pile of precious stones treated as leftovers.** What the Humbug thinks is treasure is just rubble to the miners.",
+      "tip": "The joke works because it flips what we usually think is valuable."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "In Digitopolis, numbers are mined like treasure and gems are leftovers. What idea does that suggest?",
+     "opts": [
+      "Gems are worthless everywhere in the world, not just here",
+      "What counts as valuable depends on what a place cares about",
+      "Numbers are very hard to find anywhere outside a mine",
+      "Miners should be allowed to keep the gems for themselves"
+     ],
+     "ans": 1,
+     "hint": "Think about why the two places value different things.",
+     "steps": [
+      "Most people would call gems valuable.",
+      "In Digitopolis, numbers matter most.",
+      "So value depends on what people care about."
+     ],
+     "ex": {
+      "main": "**What counts as valuable depends on what a place cares about.** The book keeps asking whether words or numbers matter more, and this scene shows how much depends on who you ask.",
+      "tip": "Words in one kingdom, numbers in the other: watch for that tug-of-war."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is the most likely reason the Dodecahedron takes Milo into the mine instead of just telling him numbers matter?",
+     "opts": [
+      "He wants Milo to stay behind and work there as a miner",
+      "The mine is the only road that leads anywhere in Digitopolis",
+      "Seeing where numbers come from can change his mind more than being told",
+      "He is lost himself and needs Milo to help him find the way"
+     ],
+     "ans": 2,
+     "hint": "Is it easier to believe something you are told, or something you see?",
+     "steps": [
+      "Milo does not seem to think much of numbers.",
+      "Telling him otherwise might not change his mind.",
+      "Showing him how numbers are treasured might.",
+      "So the mine is a way to show, not just tell."
+     ],
+     "ex": {
+      "main": "**Seeing can change his mind more than being told.** Showing someone something often works better than arguing.",
+      "tip": "Writers use this too: show the reader, do not just tell."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from the chapter in the order they happen.",
+     "opts": [
+      "The road splits three ways",
+      "The Dodecahedron appears to help",
+      "The Dodecahedron leads them into the mine",
+      "The travelers meet the Mathemagician"
+     ],
+     "ans": 0,
+     "hint": "First they need directions.",
+     "steps": [
+      "The travelers reach a fork with three roads.",
+      "The Dodecahedron appears and answers with a word problem.",
+      "He leads them into the numbers mine.",
+      "There they meet the Mathemagician."
+     ],
+     "ex": {
+      "main": "**Fork, Dodecahedron, mine, Mathemagician.** The chapter walks them step by step into Digitopolis.",
+      "tip": "A guide character often leads the hero to someone more important."
+     }
+    }
+   ]
+  }
+ }
+}
