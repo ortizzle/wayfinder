@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v208 · Tollbooth and Colonies';
+const APP_VERSION = 'v209 · Clearer graph labels';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -4902,18 +4902,26 @@ function renderGraph(g){
     add('line',{x1:ay,y1:H-P+6,x2:ay,y2:P-6,stroke:GRAPH_INK,'stroke-width':1.4});
     add('path',{d:`M ${W-P+6} ${ax} l -5 -3 v 6 z`,fill:GRAPH_INK});
     add('path',{d:`M ${ay} ${P-6} l -3 5 h 6 z`,fill:GRAPH_INK});
-    /* numbers along the axes (0 once, at the origin corner) */
+    /* numbers along the axes (0 once, at the origin corner). Drawn AFTER
+       the series, with a paper-coloured halo (v223 / Wayfinder v209), so
+       a sine curve crossing zero no longer strikes through its pi/2 and
+       pi labels. */
+    const tick=(...a)=>{ const n=txt(...a); n.setAttribute('stroke','#fffdf4');
+      n.setAttribute('stroke-width','2.6'); n.setAttribute('paint-order','stroke');
+      n.setAttribute('stroke-linejoin','round'); return n; };
+    const ticks=()=>{
     for(let x=xStart,xi=0; x<=x1+1e-9; x+=gx,xi++){
       if(Math.abs(x)<gx/2&&x0<=0) continue;
       if(xi%lxSteps!==0) continue;
-      txt(sx(x),ax+11,g.xpi?piLabel(x):fmtAxis(x,g.xabs,g.xsuf));
+      tick(sx(x),ax+11,g.xpi?piLabel(x):fmtAxis(x,g.xabs,g.xsuf));
     }
     for(let y=yStart,yi=0; y<=y1+1e-9; y+=gy,yi++){
       if(Math.abs(y)<gy/2&&y0<=0) continue;
       if(yi%lySteps!==0) continue;
-      txt(ay-4,sy(y)+3,fmtAxis(y,g.yabs,g.ysuf),'end');
+      tick(ay-4,sy(y)+3,fmtAxis(y,g.yabs,g.ysuf),'end');
     }
-    if(x0<=0&&y0<=0) txt(ay-4,ax+11,'0','end');
+    if(x0<=0&&y0<=0) tick(ay-4,ax+11,'0','end');
+    };
     /* series, clipped to the window (a segment breaks where it leaves it) */
     (g.series||[]).forEach((ser,si)=>{
       const col=GRAPH_CURVES[si%GRAPH_CURVES.length];
@@ -4927,6 +4935,7 @@ function renderGraph(g){
       }
       flush();
     });
+    ticks();
     /* marked points */
     (g.pts||[]).forEach(p=>{
       add('circle',{cx:sx(p.x),cy:sy(p.y),r:3.4,fill:GRAPH_CURVES[0],stroke:'#fffdf4','stroke-width':1.4});

@@ -2087,6 +2087,13 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Graph labels over the curve (v209 / Ad Astra v223, engine)
+
+`renderGraph()` now draws axis tick labels AFTER the series, with a
+paper-coloured halo, so a curve crossing an axis no longer strikes through
+its labels. Found on Ad Astra's trig graphs; identical engine here. See
+"Pictures for the lesson" in ../ad-astra/CLAUDE.md.
+
 ### Colonial America, Unit 6, and The Phantom Tollbooth (v208)
 
 The rest of Chris's 12/2 batch. Everything except the novel ships **live**
