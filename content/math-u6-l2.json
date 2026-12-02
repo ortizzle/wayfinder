@@ -1,0 +1,527 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m6u2": {
+   "id": "unit-m6u2",
+   "type": "unit",
+   "updatedAt": 1796223228255,
+   "classId": "math",
+   "quarter": 2,
+   "title": "Unit 6 · Lesson 2: Estimate Decimal Quotients",
+   "srcName": "Lesson 6-2 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 6 Student Edition practice pages — dividing decimals (Drive)",
+   "summary": {
+    "text": "Lesson 6-2 practice pages: estimating decimal quotients by rounding and with compatible numbers, deciding whether a quotient is greater or less than 1, critiquing an estimate made in tenths, and estimating in money and comparison word problems.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Estimating first is how she will place the decimal point in every quotient for the rest of the unit.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Estimate a decimal quotient by rounding",
+     "from": "source"
+    },
+    {
+     "text": "Estimate a decimal quotient with compatible numbers",
+     "from": "source"
+    },
+    {
+     "text": "Tell whether a quotient is greater or less than 1 without dividing",
+     "from": "source"
+    },
+    {
+     "text": "Use an estimate to decide or check in a word problem",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 6-2 practice pages in her Unit 6 folder, read for what they ask. The numbers are fresh, not the page's own. Two slips are worth a word: dropping the tenths in an estimate (3.6 ÷ 9 \"about 4\" when it is 0.4), and changing the divisor more than needed (rounding 12 to 10). No 6-1 page was in the folder, so the unit starts at Lesson 2.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Pick friendly numbers, divide in your head, and say whether the answer should be more or less than 1.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Estimating a quotient",
+     "def": "**To estimate a quotient, swap in nearby numbers that are easy to divide, then divide in your head.**\n• \"About how much each\" asks for an estimate.\n• Division finds the size of equal shares.",
+     "hint": "About = close, not exact.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Estimate by rounding",
+     "def": "**Round the dividend and the divisor, then divide.**\n• 62.7 ÷ 9.8 → 60 ÷ 10 = 6.",
+     "hint": "Round to numbers that are easy to divide.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Compatible numbers",
+     "def": "**Pick nearby numbers that divide evenly, using a basic fact.**\n• 41.6 ÷ 7 → 42 ÷ 7 = 6.\n• For a divisor like 12, list its multiples: 12, 24, 36, 48, 60.",
+     "hint": "Find the fact hiding near the numbers.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Greater or less than 1",
+     "def": "**If the dividend is bigger than the divisor, the quotient is greater than 1. If it is smaller, the quotient is less than 1.**\n• 9.1 ÷ 7 is more than 1; 4.8 ÷ 6 is less than 1.",
+     "hint": "Compare the two numbers first.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Greater or less than 1?",
+       "head": [
+        "Division",
+        "Dividend vs divisor",
+        "Quotient"
+       ],
+       "rows": [
+        [
+         "9.1 ÷ 7",
+         "9.1 > 7",
+         "more than 1"
+        ],
+        [
+         "4.8 ÷ 6",
+         "4.8 < 6",
+         "less than 1"
+        ],
+        [
+         "7 ÷ 7",
+         "7 = 7",
+         "exactly 1"
+        ]
+       ],
+       "note": "Compare before you divide."
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Think in tenths",
+     "def": "**When the dividend is small, read it in tenths: 3.6 is 36 tenths, so 3.6 ÷ 9 is 4 tenths, 0.4.**",
+     "hint": "Keep the unit: tenths in, tenths out.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Keep the divisor if you can",
+     "def": "**Changing the divisor a lot moves the estimate a lot. A multiple of the real divisor is usually closer.**\n• $358.20 ÷ 12: $360 ÷ 12 = $30 beats $360 ÷ 10 = $36.",
+     "hint": "Move the numbers as little as possible.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Deciding with an estimate",
+     "def": "**Compare the real dividend with an even one: $37.80 is more than $36, so $37.80 ÷ 6 is more than $6.**",
+     "hint": "More to share means bigger shares.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Times as many",
+     "def": "**\"How many times as\" means divide the bigger amount by the smaller one.**\n• 24.9 kg and 4.2 kg: 24 ÷ 4 = about 6 times.\n• \"How much more\" means subtract instead.",
+     "hint": "Times as many: divide.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A question asks about how much each of 8 friends pays when they split a bill. What does it want?",
+     "opts": [
+      "A division estimate: a close, easy amount per friend",
+      "The exact amount, to the cent, found by multiplying",
+      "The total bill, found by adding the shares",
+      "The number of friends, found by subtracting"
+     ],
+     "ans": 0,
+     "hint": "Splitting into equal shares is one operation. \"About\" tells you how exact to be.",
+     "steps": [
+      "Equal shares means divide.",
+      "\"About how much\" means a close answer is enough.",
+      "So estimate the quotient."
+     ],
+     "ex": {
+      "main": "**A division estimate.** Splitting a bill equally is division, and \"about\" says a rounded answer is fine.",
+      "tip": "Read the question first: it tells you the operation and how exact to be."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "When you estimate a quotient with compatible numbers, what are you looking for?",
+     "opts": [
+      "The exact numbers in the problem, copied again",
+      "Nearby numbers that divide evenly, often from a basic fact",
+      "Numbers rounded up, so the answer always comes out bigger",
+      "Two numbers that add up to exactly 100"
+     ],
+     "ans": 1,
+     "hint": "Think of 41.6 ÷ 7 becoming 42 ÷ 7.",
+     "steps": [
+      "Compatible numbers are close to the real numbers.",
+      "They are chosen so the division comes out even.",
+      "A basic fact like 42 ÷ 7 = 6 does the work in your head."
+     ],
+     "ex": {
+      "main": "**Nearby numbers that divide evenly.** 41.6 ÷ 7 becomes 42 ÷ 7 = 6, a basic fact.",
+      "tip": "Hunt for a multiplication fact close to the real numbers."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Without dividing, is 0.7 ÷ 5 greater than or less than 1?",
+     "opts": [
+      "Equal to 1, because both numbers are small",
+      "Greater than 1, because dividing by 5 is like multiplying by 5",
+      "Less than 1, because 0.7 is smaller than 5",
+      "Greater than 1, because 7 is more than 5"
+     ],
+     "ans": 2,
+     "hint": "Compare the number being shared with the number of shares.",
+     "steps": [
+      "0.7 is being shared into 5 equal parts.",
+      "0.7 is less than 5.",
+      "When the dividend is less than the divisor, each part is less than 1."
+     ],
+     "ex": {
+      "main": "**Less than 1.** A dividend smaller than the divisor always gives a quotient less than 1. (It is 0.14.)",
+      "tip": "Dividend smaller than divisor means quotient smaller than 1."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Without dividing, is 2.45 ÷ 0.7 greater than or less than 1?",
+     "opts": [
+      "Equal to 1, because both numbers have decimals",
+      "Less than 1, because 0.7 is a decimal less than 1",
+      "Less than 1, because dividing always makes a number smaller",
+      "Greater than 1, because 2.45 is bigger than 0.7"
+     ],
+     "ans": 3,
+     "hint": "Which is bigger, the number being divided or the number dividing it?",
+     "steps": [
+      "2.45 is bigger than 0.7.",
+      "More than one 0.7 fits into 2.45.",
+      "So the quotient is greater than 1."
+     ],
+     "ex": {
+      "main": "**Greater than 1.** When the dividend is bigger than the divisor, more than one divisor fits, so the quotient is more than 1. (It is 3.5.)",
+      "tip": "Compare the two numbers before you divide."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best estimate of 41.6 ÷ 7?",
+     "opts": [
+      "6",
+      "60",
+      "0.6",
+      "5"
+     ],
+     "ans": 0,
+     "hint": "Which multiple of 7 is close to 41.6?",
+     "steps": [
+      "41.6 is close to 42, and 42 ÷ 7 is a basic fact.",
+      "42 ÷ 7 = 6.",
+      "The exact quotient is 5.94, close to 6."
+     ],
+     "ex": {
+      "main": "**6.** 42 ÷ 7 = 6 is easy to do in your head and lands close to the exact 5.94. 60 is the point one place too far right; 0.6 is the point one place too far left; 5 is from 35 ÷ 7, which rounds 41.6 the long way down.",
+      "tip": "Look for the nearest multiple of the divisor."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best estimate of 62.7 ÷ 9.8?",
+     "opts": [
+      "600",
+      "6",
+      "0.6",
+      "7"
+     ],
+     "ans": 1,
+     "hint": "Round 62.7 to the nearest ten and 9.8 to the nearest whole number.",
+     "steps": [
+      "Round to the nearest ten and the nearest whole: 62.7 is about 60 and 9.8 is about 10.",
+      "60 ÷ 10 = 6.",
+      "The exact quotient is 6.4, close to 6."
+     ],
+     "ex": {
+      "main": "**6.** 60 ÷ 10 = 6 is easy to do in your head and lands close to the exact 6.4. 600 is multiplying instead of dividing; 0.6 is the point one place too far left; 7 is from 70 ÷ 10, which rounds 62.7 up past the nearest ten.",
+      "tip": "Dividing by 10 is the easiest division there is."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best estimate of 38.4 ÷ 12?",
+     "opts": [
+      "0.3",
+      "30",
+      "3",
+      "4"
+     ],
+     "ans": 2,
+     "hint": "Count by 12s until you get close to 38.4.",
+     "steps": [
+      "Multiples of 12 are 12, 24, 36, 48. 36 is the one closest to 38.4.",
+      "36 ÷ 12 = 3.",
+      "The exact quotient is 3.2, close to 3."
+     ],
+     "ex": {
+      "main": "**3.** 36 ÷ 12 = 3 is easy to do in your head and lands close to the exact 3.2. 30 is the point one place too far right; 0.3 is the point one place too far left; 4 is from 48 ÷ 12, a multiple of 12 that is much farther from 38.4.",
+      "tip": "For a divisor like 12, list its multiples."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best estimate of 3.4 ÷ 6?",
+     "opts": [
+      "20.4",
+      "6",
+      "0.06",
+      "0.6"
+     ],
+     "ans": 3,
+     "hint": "Think of 3.4 as 34 tenths.",
+     "steps": [
+      "3.4 is 34 tenths, close to 36 tenths, and 36 tenths ÷ 6 = 6 tenths.",
+      "3.6 ÷ 6 = 0.6.",
+      "The exact quotient is 0.57, close to 0.6."
+     ],
+     "ex": {
+      "main": "**0.6.** 3.6 ÷ 6 = 0.6 is easy to do in your head and lands close to the exact 0.57. 6 is forgetting that 36 here means 36 tenths; 0.06 is the point one place too far left; 20.4 is multiplying instead of dividing.",
+      "tip": "A small dividend is easier in tenths."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A box of 8 art kits costs $47.70. About how much is each kit?",
+     "opts": [
+      "About $6",
+      "About $60",
+      "About $0.60",
+      "About $5"
+     ],
+     "ans": 0,
+     "hint": "Which multiple of 8 is close to 47.70?",
+     "steps": [
+      "48 is a multiple of 8 close to 47.70.",
+      "48 ÷ 8 = 6.",
+      "So each kit is about $6."
+     ],
+     "ex": {
+      "main": "**About $6.** 47.70 is close to 48, and 48 ÷ 8 = 6. $5 comes from 40 ÷ 8, a multiple much farther from 47.70; $60 and $0.60 put the point in the wrong place.",
+      "tip": "Pick the compatible number nearest the real one."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation is the best way to estimate 34.9 ÷ 6.8?",
+     "opts": [
+      "36 ÷ 6 = 6",
+      "35 ÷ 7 = 5",
+      "32 ÷ 8 = 4",
+      "40 ÷ 5 = 8"
+     ],
+     "ans": 1,
+     "hint": "Find the compatible numbers closest to 34.9 and to 6.8.",
+     "steps": [
+      "34.9 is very close to 35.",
+      "6.8 is very close to 7.",
+      "35 ÷ 7 = 5 is a basic fact.",
+      "So 35 ÷ 7 = 5 is the best estimate."
+     ],
+     "ex": {
+      "main": "**35 ÷ 7 = 5.** Both numbers barely move: 34.9 to 35 and 6.8 to 7. The others change the numbers much more, so their quotients land farther from the exact 5.13.",
+      "tip": "The best compatible numbers move the real numbers the least."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Jon says 3.6 ÷ 9 is about 4, because 36 ÷ 9 = 4. What went wrong?",
+     "opts": [
+      "He should have rounded 9 to 10 to get 3.6",
+      "Nothing; 3.6 ÷ 9 really is about 4",
+      "3.6 is 36 tenths, so the quotient is 0.4",
+      "His fact is wrong: 36 ÷ 9 is 5, not 4"
+     ],
+     "ans": 2,
+     "hint": "Is 3.6 bigger or smaller than 9?",
+     "steps": [
+      "3.6 is less than 9, so the quotient must be less than 1.",
+      "3.6 is 36 tenths.",
+      "36 tenths ÷ 9 = 4 tenths.",
+      "So 3.6 ÷ 9 = 0.4."
+     ],
+     "ex": {
+      "main": "**3.6 is 36 tenths, so the answer is 4 tenths, 0.4.** His fact was right but he dropped the tenths, so his answer is ten times too big.",
+      "tip": "If the dividend is smaller than the divisor, the quotient is less than 1."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Six friends share $37.80 equally. Without finding the exact amount, will each friend get more than $6?",
+     "opts": [
+      "You cannot tell without dividing exactly",
+      "No, because $37.80 rounds to $40 and $40 ÷ 6 is less than 7",
+      "No, because dividing always gives less than the divisor",
+      "Yes, because $36 ÷ 6 = $6 and $37.80 is more than $36"
+     ],
+     "ans": 3,
+     "hint": "What amount shared by 6 would give exactly $6 each?",
+     "steps": [
+      "$6 each for 6 friends is $36.",
+      "$37.80 is more than $36.",
+      "So each share is more than $6."
+     ],
+     "ex": {
+      "main": "**Yes.** $36 ÷ 6 = $6, and there is $1.80 more than $36 to share, so each friend gets more than $6. (Each gets $6.30.)",
+      "tip": "Compare with the amount that gives an even share."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A puppy weighs 4.2 kg and its mother weighs 24.9 kg. About how many times as heavy as the puppy is the mother?",
+     "opts": [
+      "About 6 times",
+      "About 21 times",
+      "About 60 times",
+      "About 0.6 times"
+     ],
+     "ans": 0,
+     "hint": "\"How many times as heavy\" means divide the bigger weight by the smaller one.",
+     "steps": [
+      "24.9 is close to 24, and 4.2 is close to 4.",
+      "24 ÷ 4 = 6.",
+      "So the mother is about 6 times as heavy."
+     ],
+     "ex": {
+      "main": "**About 6 times.** 24 ÷ 4 = 6. About 21 comes from subtracting, which tells how much heavier, not how many times. 60 and 0.6 misplace the point.",
+      "tip": "\"How many times as\" means divide; \"how much more\" means subtract."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "To estimate $358.20 ÷ 12, Ana rounds to $360 ÷ 10 = $36 and Ben uses $360 ÷ 12 = $30. Whose estimate is closer, and why?",
+     "opts": [
+      "Ana's, because rounding both numbers to tens is always closer",
+      "Ben's, because he kept the divisor 12 and did not change it",
+      "Both are equally close, because both of them started from $360",
+      "Neither, because an estimate does not work with money amounts"
+     ],
+     "ans": 1,
+     "hint": "Which estimate changed the divisor more?",
+     "steps": [
+      "Both rounded $358.20 to $360.",
+      "Ana also changed 12 to 10, which shares among fewer groups.",
+      "The exact quotient is $29.85, much closer to $30."
+     ],
+     "ex": {
+      "main": "**Ben's.** He kept 12 and found a multiple of 12 near $358.20, so $30 is very close to the exact $29.85. Rounding 12 down to 10 makes each share too big.",
+      "tip": "Changing the divisor a lot moves the quotient a lot."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which quotient is greater than 1?",
+     "opts": [
+      "0.9 ÷ 3",
+      "4.8 ÷ 6",
+      "9.1 ÷ 7",
+      "7.2 ÷ 8"
+     ],
+     "ans": 2,
+     "hint": "Look for the one where the dividend is bigger than the divisor.",
+     "steps": [
+      "4.8 is less than 6, 0.9 is less than 3, and 7.2 is less than 8.",
+      "9.1 is bigger than 7.",
+      "So only 9.1 ÷ 7 is greater than 1. It is 1.3."
+     ],
+     "ex": {
+      "main": "**9.1 ÷ 7.** It is the only one whose dividend is bigger than its divisor, so it is the only quotient over 1 (1.3).",
+      "tip": "Bigger divided by smaller gives more than 1."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A bike costs $287.40, paid in equal monthly amounts over 2 years. About how much is each payment?",
+     "opts": [
+      "About $1.20",
+      "About $144",
+      "About $120",
+      "About $12"
+     ],
+     "ans": 3,
+     "hint": "How many months are in 2 years?",
+     "steps": [
+      "2 years is 24 months.",
+      "$287.40 is close to $288, a multiple of 24.",
+      "$288 ÷ 24 = $12."
+     ],
+     "ex": {
+      "main": "**About $12.** 2 years is 24 payments, and $288 ÷ 24 = $12. $144 divides by 2, the years, not by the 24 months; $120 and $1.20 misplace the point.",
+      "tip": "Turn years into months before you divide."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 6",
+   "libv": 1
+  }
+ }
+}

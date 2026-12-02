@@ -1,0 +1,537 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m6u4": {
+   "id": "unit-m6u4",
+   "type": "unit",
+   "updatedAt": 1796223228260,
+   "classId": "math",
+   "quarter": 2,
+   "title": "Unit 6 · Lesson 4: Divide Decimals by Two-Digit Numbers",
+   "srcName": "Lesson 6-4 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 6 Student Edition practice pages — dividing decimals (Drive)",
+   "summary": {
+    "text": "Lesson 6-4 practice pages: dividing decimals by two-digit whole numbers with partial quotients and an area model, using estimates to place the decimal point and check, and money, area and perimeter word problems.",
+    "from": "source"
+   },
+   "why": {
+    "text": "This is the full division method for decimals: every later lesson in the unit uses the same steps.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Divide a decimal by a two-digit whole number",
+     "from": "source"
+    },
+    {
+     "text": "Use an area model and partial quotients to divide",
+     "from": "source"
+    },
+    {
+     "text": "Use an estimate to place the decimal point and check a quotient",
+     "from": "source"
+    },
+    {
+     "text": "Solve money and measurement word problems with decimal division",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 6-4 practice pages in her Unit 6 folder, read for what they ask. The numbers are fresh, not the page's own. Every wrong option on a worked quotient comes from a named slip: the point one place off, the point left out, multiplying instead of dividing, skipping a zero inside the quotient (42.7 ÷ 14 as 3.5), or keeping only the whole-number partial quotient and dropping the decimal one (91.2 ÷ 24 as 3).",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Estimate with a multiple of the divisor, divide, place the point above the point, then multiply back to check.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Same steps, bigger divisor",
+     "def": "**Divide a decimal by a two-digit number the way you divide whole numbers, then put the point straight above the dividend's.**\n• 91.2 ÷ 24 = 3.8.",
+     "hint": "Point over point.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Estimate first",
+     "def": "**Use a multiple of the divisor to estimate: 66.3 ÷ 17 is about 68 ÷ 17 = 4.**\n• The estimate tells you where the point goes.",
+     "hint": "Estimate, then divide.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Partial quotients",
+     "def": "**Take away as many groups of the divisor as you can, then the decimal groups. Add the parts.**\n• 62.4 ÷ 12: 5 groups is 60, then 0.2 groups is 2.4. 5 + 0.2 = 5.2.",
+     "hint": "Add every part; drop none.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "The area model",
+     "def": "**The divisor is one side, the dividend is the whole area, and the other side is the quotient.**\n• Each piece's width is a partial quotient.",
+     "hint": "Area ÷ side = other side.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Area model for 62.4 ÷ 12",
+       "head": [
+        "",
+        "5",
+        "0.2"
+       ],
+       "rows": [
+        [
+         "12",
+         "12 × 5 = 60",
+         "12 × 0.2 = 2.4"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         2
+        ]
+       ],
+       "note": "60 + 2.4 = 62.4, so the width is 5 + 0.2 = 5.2."
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Starting after the point",
+     "def": "**If the dividend is smaller than the divisor, the quotient is less than 1 and starts in the tenths.**\n• 7.8 ÷ 26 = 0.3.",
+     "hint": "Smaller divided by bigger: less than 1.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Zeros in the quotient",
+     "def": "**If a place has too little to share, write 0 there and bring down the next digit.**\n• 42.7 ÷ 14 = 3.05, not 3.5.",
+     "hint": "Too little? Write 0.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Check by multiplying",
+     "def": "**Multiply the quotient by the divisor to get the dividend back.**\n• 3.8 × 24 = 91.2.",
+     "hint": "Quotient × divisor = dividend.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Price of one",
+     "def": "**To compare packs of different sizes, divide each price by the number in the pack.**\n• $5.40 ÷ 12 = $0.45; $10.32 ÷ 24 = $0.43.",
+     "hint": "Compare one with one.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "An estimate says 74.4 ÷ 31 is a little more than 2. Long division gives the digits 2 and 4. What is the quotient?",
+     "opts": [
+      "2.4",
+      "24",
+      "0.24",
+      "0.024"
+     ],
+     "ans": 0,
+     "hint": "Which of these is a little more than 2?",
+     "steps": [
+      "31 × 2 = 62 and 31 × 3 = 93, so 74.4 ÷ 31 is between 2 and 3.",
+      "Only 2.4 is between 2 and 3.",
+      "Check: 2.4 × 31 = 74.4."
+     ],
+     "ex": {
+      "main": "**2.4.** The estimate says a little more than 2, and 2.4 × 31 = 74.4 checks. 24, 0.24 and 0.024 are ten or more times off.",
+      "tip": "The estimate tells you where the point goes."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "How can you check that 91.2 ÷ 24 = 3.8?",
+     "opts": [
+      "Add 3.8 + 24 and see that it makes 91.2",
+      "Multiply 3.8 × 24 and see that it makes 91.2",
+      "Divide 3.8 by 24 and see that it makes 91.2",
+      "Subtract 24 from 91.2 and see that it makes 3.8"
+     ],
+     "ans": 1,
+     "hint": "Which operation undoes division?",
+     "steps": [
+      "Multiplication undoes division.",
+      "3.8 × 24 = 91.2.",
+      "So the quotient checks."
+     ],
+     "ex": {
+      "main": "**Multiply 3.8 × 24.** It gives 91.2, the dividend, so 3.8 is right.",
+      "tip": "Quotient times divisor equals dividend."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "An area model for 62.4 ÷ 12 has a side of 12 and two pieces with areas 60 and 2.4. What do the two widths, 5 and 0.2, add up to?",
+     "opts": [
+      "The divisor, 12",
+      "The dividend, 62.4",
+      "The quotient, 5.2",
+      "A remainder of 0.2"
+     ],
+     "ans": 2,
+     "hint": "The total area is 62.4 and one side is 12. What is the other side?",
+     "steps": [
+      "12 × 5 = 60, the first piece.",
+      "12 × 0.2 = 2.4, the second piece.",
+      "60 + 2.4 = 62.4, the whole area.",
+      "So the width 5 + 0.2 = 5.2 is the quotient."
+     ],
+     "ex": {
+      "main": "**The quotient, 5.2.** The widths are partial quotients; added together they are the whole answer, since 12 × 5.2 = 62.4.",
+      "tip": "Partial quotients add up to the quotient."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To find 7.8 ÷ 26, in which place does the first digit of the quotient go?",
+     "opts": [
+      "The hundredths, because 7.8 is much smaller than 26",
+      "The ones, because 7.8 starts with 7 whole ones",
+      "The tens, because the divisor 26 has two digits",
+      "The tenths, because 7 ones are too few for 26 groups"
+     ],
+     "ans": 3,
+     "hint": "Can 7 ones be shared among 26 groups?",
+     "steps": [
+      "7 ones are too few for 26 groups.",
+      "Trade them: 78 tenths.",
+      "78 tenths ÷ 26 = 3 tenths, so 7.8 ÷ 26 = 0.3."
+     ],
+     "ex": {
+      "main": "**The tenths.** 7 ones cannot make 26 groups, so you divide 78 tenths, and the quotient is 0.3.",
+      "tip": "Dividend smaller than divisor means the quotient starts after the point."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 91.2 ÷ 24?",
+     "opts": [
+      "3.8",
+      "38",
+      "0.38",
+      "3"
+     ],
+     "ans": 0,
+     "hint": "How many 24s are in 91? Then share the tenths.",
+     "steps": [
+      "Estimate first: 91.2 is about 96, and 96 ÷ 24 = 4.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 91.2.",
+      "Check by multiplying: 3.8 × 24 = 91.2.",
+      "So 91.2 ÷ 24 = 3.8."
+     ],
+     "ex": {
+      "main": "**3.8.** 3.8 × 24 = 91.2, which checks. The wrong answers come from real slips: 38 is the point one place too far right; 0.38 is the point one place too far left; 3 is only the whole-number part kept, the decimal partial quotient dropped.",
+      "tip": "Keep every partial quotient."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 66.3 ÷ 17?",
+     "opts": [
+      "39",
+      "3.9",
+      "0.39",
+      "3"
+     ],
+     "ans": 1,
+     "hint": "Start with 3 groups of 17. What is left?",
+     "steps": [
+      "Estimate first: 66.3 is about 68, and 68 ÷ 17 = 4.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 66.3.",
+      "Check by multiplying: 3.9 × 17 = 66.3.",
+      "So 66.3 ÷ 17 = 3.9."
+     ],
+     "ex": {
+      "main": "**3.9.** 3.9 × 17 = 66.3, which checks. The wrong answers come from real slips: 39 is the point one place too far right; 0.39 is the point one place too far left; 3 is only the whole-number part kept, the decimal partial quotient dropped.",
+      "tip": "Partial quotients: 3 + 0.9."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 42.7 ÷ 14?",
+     "opts": [
+      "30.5",
+      "3.5",
+      "3.05",
+      "0.305"
+     ],
+     "ans": 2,
+     "hint": "3 groups of 14 is 42. Is 7 tenths enough for 14 groups?",
+     "steps": [
+      "Estimate first: 42.7 is about 42, and 42 ÷ 14 = 3.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 42.7.",
+      "Check by multiplying: 3.05 × 14 = 42.7.",
+      "So 42.7 ÷ 14 = 3.05."
+     ],
+     "ex": {
+      "main": "**3.05.** 3.05 × 14 = 42.7, which checks. The wrong answers come from real slips: 3.5 is the zero inside the quotient skipped; 30.5 is the point one place too far right; 0.305 is the point one place too far left.",
+      "tip": "Too little in a place? Write 0 there."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7.8 ÷ 26?",
+     "opts": [
+      "202.8",
+      "3",
+      "0.03",
+      "0.3"
+     ],
+     "ans": 3,
+     "hint": "78 tenths into 26 groups.",
+     "steps": [
+      "Estimate first: 7.8 is about 7.8, and 26 is about 25; 7.5 ÷ 25 = 0.3.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 7.8.",
+      "Check by multiplying: 0.3 × 26 = 7.8.",
+      "So 7.8 ÷ 26 = 0.3."
+     ],
+     "ex": {
+      "main": "**0.3.** 0.3 × 26 = 7.8, which checks. The wrong answers come from real slips: 3 is the point one place too far right; 0.03 is the point one place too far left; 202.8 is multiplying instead of dividing.",
+      "tip": "Dividend less than divisor: the answer is less than 1."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 218.4 ÷ 35?",
+     "opts": [
+      "6.24",
+      "62.4",
+      "0.624",
+      "6"
+     ],
+     "ans": 0,
+     "hint": "How many 35s are in 218? Then divide what is left.",
+     "steps": [
+      "Estimate first: 218.4 is about 210, and 210 ÷ 35 = 6.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 218.4.",
+      "Check by multiplying: 6.24 × 35 = 218.4.",
+      "So 218.4 ÷ 35 = 6.24."
+     ],
+     "ex": {
+      "main": "**6.24.** 6.24 × 35 = 218.4, which checks. The wrong answers come from real slips: 62.4 is the point one place too far right; 0.624 is the point one place too far left; 6 is only the whole-number part kept, the decimal partial quotient dropped.",
+      "tip": "Estimate with a multiple of 35."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 56.25 ÷ 25?",
+     "opts": [
+      "22.5",
+      "2.25",
+      "225",
+      "1,406.25"
+     ],
+     "ans": 1,
+     "hint": "Think of quarters: 25 goes into 56 twice.",
+     "steps": [
+      "Estimate first: 56.25 is about 50, and 50 ÷ 25 = 2.",
+      "Divide as with whole numbers, putting the decimal point in the quotient straight above the one in 56.25.",
+      "Check by multiplying: 2.25 × 25 = 56.25.",
+      "So 56.25 ÷ 25 = 2.25."
+     ],
+     "ex": {
+      "main": "**2.25.** 2.25 × 25 = 56.25, which checks. The wrong answers come from real slips: 22.5 is the point one place too far right; 225 is the decimal point left out; 1,406.25 is multiplying instead of dividing.",
+      "tip": "Two decimal places in, often two places out."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A rectangle has an area of 31.2 square meters and a width of 12 meters. How many meters of fence go all the way around it?",
+     "opts": [
+      "14.6 meters",
+      "2.6 meters",
+      "29.2 meters",
+      "374.4 meters"
+     ],
+     "ans": 2,
+     "hint": "Find the missing side first, then add all four sides.",
+     "steps": [
+      "Length = 31.2 ÷ 12 = 2.6 meters.",
+      "The sides are 12, 2.6, 12 and 2.6.",
+      "12 + 2.6 + 12 + 2.6 = 29.2 meters."
+     ],
+     "ex": {
+      "main": "**29.2 meters.** The length is 31.2 ÷ 12 = 2.6, and the perimeter is 2 × (12 + 2.6) = 29.2. 2.6 stops at the length, 14.6 adds only two sides, and 374.4 multiplies the area by 12.",
+      "tip": "Area gives the missing side; perimeter walks all four."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A pack of 15 boxes of crackers costs $41.25. How much is one box?",
+     "opts": [
+      "$618.75",
+      "$27.50",
+      "$26.25",
+      "$2.75"
+     ],
+     "ans": 3,
+     "hint": "Find 41.25 ÷ 15.",
+     "steps": [
+      "$41.25 is about $45, and $45 ÷ 15 = $3, so the answer is a bit under $3.",
+      "15 × 2 = 30, leaving 11.25.",
+      "15 × 0.75 = 11.25.",
+      "So $2.75 a box. Check: 2.75 × 15 = 41.25."
+     ],
+     "ex": {
+      "main": "**$2.75.** $2.75 × 15 = $41.25. $27.50 puts the point one place too far right, $26.25 subtracts 15 instead of dividing, and $618.75 multiplies.",
+      "tip": "One of many: divide the total by how many."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A bike is paid off in 18 equal monthly payments that total $345.60. How much is each payment?",
+     "opts": [
+      "$19.20",
+      "$192.00",
+      "$1.92",
+      "$327.60"
+     ],
+     "ans": 0,
+     "hint": "Estimate with a multiple of 18 first.",
+     "steps": [
+      "$345.60 is about $360, and $360 ÷ 18 = $20.",
+      "18 × 19 = 342, leaving 3.6.",
+      "3.6 ÷ 18 = 0.2.",
+      "So each payment is $19.20."
+     ],
+     "ex": {
+      "main": "**$19.20.** It is close to the $20 estimate, and $19.20 × 18 = $345.60. $192 and $1.92 misplace the point, and $327.60 subtracts 18.",
+      "tip": "Estimate, then divide, then compare."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Gus finds 50.4 ÷ 14 = 36. Which estimate shows his mistake?",
+     "opts": [
+      "50 × 14 = 700, so 36 is far too small",
+      "50 ÷ 14 is between 3 and 4, so it is 3.6",
+      "50 + 14 = 64, so 36 is close enough",
+      "5 ÷ 14 is less than 1, so it is 0.36"
+     ],
+     "ans": 1,
+     "hint": "How many 14s fit in 50?",
+     "steps": [
+      "14 × 3 = 42 and 14 × 4 = 56.",
+      "So 50 ÷ 14 is between 3 and 4.",
+      "36 is ten times too big; the quotient is 3.6."
+     ],
+     "ex": {
+      "main": "**The answer is between 3 and 4, so it is 3.6.** His digits were right; the point was left out.",
+      "tip": "An estimate places the point."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is equal to 64.6 divided by 19?",
+     "opts": [
+      "0.34",
+      "34",
+      "3.4",
+      "3.04"
+     ],
+     "ans": 2,
+     "hint": "19 is close to 20. How many 20s are in 64.6?",
+     "steps": [
+      "64.6 is about 60, and 60 ÷ 20 = 3.",
+      "19 × 3 = 57, leaving 7.6.",
+      "7.6 ÷ 19 = 0.4.",
+      "So 64.6 ÷ 19 = 3.4."
+     ],
+     "ex": {
+      "main": "**3.4.** 3.4 × 19 = 64.6. 34 and 0.34 misplace the point, and 3.04 writes a zero that does not belong in the tenths.",
+      "tip": "Multiply back to check."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A 12-pack of water costs $5.40 and a 24-pack costs $10.32. Which is the better buy per bottle, and by how much?",
+     "opts": [
+      "They cost the same per bottle",
+      "The 12-pack, by $0.02 a bottle",
+      "The 12-pack, by $4.92",
+      "The 24-pack, by $0.02 a bottle"
+     ],
+     "ans": 3,
+     "hint": "Find the price of one bottle in each pack.",
+     "steps": [
+      "12-pack: $5.40 ÷ 12 = $0.45 a bottle.",
+      "24-pack: $10.32 ÷ 24 = $0.43 a bottle.",
+      "$0.45 − $0.43 = $0.02.",
+      "So the 24-pack is cheaper by 2 cents a bottle."
+     ],
+     "ex": {
+      "main": "**The 24-pack, by $0.02 a bottle.** $0.43 is less than $0.45. $4.92 compares the pack prices, which hold different numbers of bottles.",
+      "tip": "Compare the price of one, not the price of the pack."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 6",
+   "libv": 1
+  }
+ }
+}

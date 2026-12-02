@@ -1,0 +1,562 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m6u3": {
+   "id": "unit-m6u3",
+   "type": "unit",
+   "updatedAt": 1796223228258,
+   "classId": "math",
+   "quarter": 2,
+   "title": "Unit 6 · Lesson 3: Model Dividing a Decimal by a Whole Number",
+   "srcName": "Lesson 6-3 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 6 Student Edition practice pages — dividing decimals (Drive)",
+   "summary": {
+    "text": "Lesson 6-3 practice pages: using place-value blocks to divide a decimal by a one-digit whole number, regrouping ones into tenths and tenths into hundredths, deciding where the quotient starts, finding a mistake in a model, and comparing hourly earnings.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The model shows why the decimal point in the quotient sits straight above the dividend's: the pieces being shared never change their size.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Model dividing a decimal by a whole number with place-value blocks",
+     "from": "source"
+    },
+    {
+     "text": "Regroup ones as tenths and tenths as hundredths to share them",
+     "from": "source"
+    },
+    {
+     "text": "Tell which place the first digit of a quotient goes in",
+     "from": "source"
+    },
+    {
+     "text": "Find and fix a mistake in a division model",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 6-3 practice pages in her Unit 6 folder, read for what they ask. The numbers are fresh, not the page's own. Every wrong option on a worked quotient comes from a named slip: the point one place off, the point left out, stopping at the tenths, multiplying instead, skipping a zero in the quotient (9.15 ÷ 3 as 3.5), or sharing each place on its own and throwing the leftovers away instead of regrouping (4.68 ÷ 4 as 1.12). That last one is the slip the blocks are built to prevent.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Share each place, trade what is left for the next smaller place, put the point above the point, then multiply back to check.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Place-value blocks",
+     "def": "**If a flat is 1, a rod is one tenth, 0.1, and a small cube is one hundredth, 0.01.**\n• 10 cubes make a rod; 10 rods make a flat.",
+     "hint": "Pick the one, then the rest follow.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Dividing is sharing",
+     "def": "**To divide 2.94 by 7, share 2.94 into 7 equal groups and find what one group holds.**",
+     "hint": "Divide = equal groups.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Regroup to share",
+     "def": "**When there are not enough pieces in a place to share, trade them for 10 of the next smaller place.**\n• 2 ones become 20 tenths.\n• 1 tenth left over becomes 10 hundredths.",
+     "hint": "Trade down, then keep sharing.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "2.94 ÷ 7, place by place",
+       "head": [
+        "Step",
+        "Ones",
+        "Tenths",
+        "Hundredths"
+       ],
+       "rows": [
+        [
+         "Start",
+         "2",
+         "9",
+         "4"
+        ],
+        [
+         "Trade 2 ones",
+         "0",
+         "29",
+         "4"
+        ],
+        [
+         "Share 28 tenths: 4 each",
+         "",
+         "1 left",
+         "4"
+        ],
+        [
+         "Trade 1 tenth",
+         "",
+         "0",
+         "14"
+        ],
+        [
+         "Share 14 hundredths: 2 each",
+         "",
+         "",
+         "0 left"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         2
+        ],
+        [
+         3,
+         3
+        ]
+       ],
+       "note": "Each group gets 4 tenths and 2 hundredths: 0.42."
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Start where you can",
+     "def": "**The quotient's first digit goes in the first place that has enough to share.**\n• 4.92 ÷ 6: 4 ones are too few, so start with 49 tenths. The quotient is 0.82.",
+     "hint": "Too few ones means the answer starts in the tenths.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Place the point",
+     "def": "**Put the decimal point in the quotient straight above the one in the dividend.**\n• Then divide exactly as you would whole numbers.",
+     "hint": "Point over point.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "A zero in the quotient",
+     "def": "**If a place has too little to share, write 0 there and regroup.**\n• 9.15 ÷ 3 = 3.05: 1 tenth cannot make 3 groups.",
+     "hint": "Too little? Write 0, then trade.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Check by multiplying",
+     "def": "**Multiply the quotient by the divisor; you should get the dividend back.**\n• 0.42 × 7 = 2.94.",
+     "hint": "Division and multiplication undo each other.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Estimate to check",
+     "def": "**Round, divide in your head, and compare. If the answer is about 10 times too big or small, the point slipped.**\n• 8.4 ÷ 4 is near 2, so 0.21 is wrong.",
+     "hint": "An estimate catches a slipped point.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a place-value block model, a flat stands for 1. Which block stands for one hundredth?",
+     "opts": [
+      "A small cube, because 100 of them make a flat",
+      "A rod, because 10 rods are needed to make a flat",
+      "A flat, because every one of the blocks stands for 1",
+      "Ten flats, because a hundredth is a big amount"
+     ],
+     "ans": 0,
+     "hint": "How many small cubes fit in one flat?",
+     "steps": [
+      "A flat is 10 rods, and a rod is 10 cubes.",
+      "So a flat is 100 cubes.",
+      "If the flat is 1, a cube is 0.01, one hundredth."
+     ],
+     "ex": {
+      "main": "**A small cube.** 100 cubes make the flat, so each is one hundredth. A rod is one tenth.",
+      "tip": "Decide which block is 1 first."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "You are sharing 3 ones among 4 equal groups. There are not enough ones to give each group one. What do you do?",
+     "opts": [
+      "Throw the 3 ones away and start with the tenths",
+      "Trade the 3 ones for 30 tenths and share those",
+      "Give 3 groups a one and leave the fourth empty",
+      "Stop, because the division cannot be done"
+     ],
+     "ans": 1,
+     "hint": "What can you trade 1 one for?",
+     "steps": [
+      "1 one is 10 tenths.",
+      "3 ones are 30 tenths.",
+      "30 tenths can be shared among 4 groups."
+     ],
+     "ex": {
+      "main": "**Trade them for 30 tenths.** Regrouping keeps the value the same and gives you pieces small enough to share.",
+      "tip": "Not enough to share? Trade for the next smaller place."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "How is dividing a decimal by a whole number like dividing a whole number by a whole number?",
+     "opts": [
+      "You divide only the digits that come after the point",
+      "It is not alike at all; decimals need different steps",
+      "The steps are the same, and the point goes above the point",
+      "You must round the decimal to a whole number first"
+     ],
+     "ans": 2,
+     "hint": "Think of 4.68 ÷ 2 and 468 ÷ 2.",
+     "steps": [
+      "Divide place by place, regrouping as you go.",
+      "The digits come out the same as for whole numbers.",
+      "The decimal point in the quotient goes straight above the one in the dividend."
+     ],
+     "ex": {
+      "main": "**The steps are the same.** Divide each place, regroup what is left, then put the quotient's point straight above the dividend's.",
+      "tip": "Same steps, one extra job: the point."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To find 4.92 ÷ 6, in which place does the first digit of the quotient go?",
+     "opts": [
+      "The tens, because the divisor 6 has only one digit",
+      "The ones, because 4.92 starts with 4 whole ones",
+      "The hundredths, because 4.92 has two decimal places",
+      "The tenths, because 4 ones are too few for 6 groups"
+     ],
+     "ans": 3,
+     "hint": "Can 4 ones be shared into 6 groups?",
+     "steps": [
+      "4 ones are not enough for 6 groups.",
+      "Trade them: 49 tenths.",
+      "49 tenths ÷ 6 = 8 tenths, so the first digit is in the tenths.",
+      "4.92 ÷ 6 = 0.82."
+     ],
+     "ex": {
+      "main": "**The tenths.** 4 ones cannot make 6 groups, so they become 49 tenths, and the first digit of the quotient, 8, is tenths. The quotient is 0.82.",
+      "tip": "If the first place is too small, the quotient starts in the next place."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "You have 10 hundredths cubes left over and need to share them. What else could you trade 10 hundredths for, if you had to?",
+     "opts": [
+      "1 tenth rod",
+      "1 whole flat",
+      "10 tenths rods",
+      "100 ones"
+     ],
+     "ans": 0,
+     "hint": "How many hundredths make a tenth?",
+     "steps": [
+      "10 hundredths = 1 tenth.",
+      "So 10 cubes make one rod.",
+      "Trading either way keeps the value the same."
+     ],
+     "ex": {
+      "main": "**1 tenth rod.** 10 hundredths make 1 tenth, the same way 10 ones make 1 ten.",
+      "tip": "Regroup decimals the way you regroup whole numbers."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 3.42 ÷ 6?",
+     "opts": [
+      "5.7",
+      "0.57",
+      "0.057",
+      "0.5"
+     ],
+     "ans": 1,
+     "hint": "3 ones cannot make 6 groups. Trade them for tenths.",
+     "steps": [
+      "Estimate first: 3.42 is about 3.6, and 3.6 ÷ 6 = 0.6.",
+      "Share place by place: The ones are too few to share, so regroup them: 34 tenths ÷ 6 = 5 tenths, with 4 tenths left to trade for hundredths; 42 hundredths ÷ 6 = 7 hundredths.",
+      "Check by multiplying: 0.57 × 6 = 3.42.",
+      "So 3.42 ÷ 6 = 0.57."
+     ],
+     "ex": {
+      "main": "**0.57.** 0.57 × 6 = 3.42, which checks. The wrong answers come from real slips: 5.7 is the point one place too far right; 0.057 is the point one place too far left; 0.5 is stopping at the tenths and dropping what was left.",
+      "tip": "A quotient less than 1 starts in the tenths."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 4.68 ÷ 4?",
+     "opts": [
+      "1.12",
+      "0.117",
+      "1.17",
+      "18.72"
+     ],
+     "ans": 2,
+     "hint": "Share the 4 ones first, then the tenths, then the hundredths.",
+     "steps": [
+      "Estimate first: 4.68 is about 4, and 4 ÷ 4 = 1.",
+      "Share place by place: 4 ones ÷ 4 = 1 one; 6 tenths ÷ 4 = 1 tenth, with 2 tenths left to trade for hundredths; 28 hundredths ÷ 4 = 7 hundredths.",
+      "Check by multiplying: 1.17 × 4 = 4.68.",
+      "So 4.68 ÷ 4 = 1.17."
+     ],
+     "ex": {
+      "main": "**1.17.** 1.17 × 4 = 4.68, which checks. The wrong answers come from real slips: 0.117 is the point one place too far left; 1.12 is each place shared on its own with the leftovers thrown away, no regrouping; 18.72 is multiplying instead of dividing.",
+      "tip": "Regroup any leftover before moving on."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7.35 ÷ 5?",
+     "opts": [
+      "147",
+      "14.7",
+      "1.01",
+      "1.47"
+     ],
+     "ans": 3,
+     "hint": "7 ones into 5 groups leaves 2 ones to trade.",
+     "steps": [
+      "Estimate first: 7.35 is about 7.5, and 7.5 ÷ 5 = 1.5.",
+      "Share place by place: 7 ones ÷ 5 = 1 one, with 2 ones left to trade for tenths; 23 tenths ÷ 5 = 4 tenths, with 3 tenths left to trade for hundredths; 35 hundredths ÷ 5 = 7 hundredths.",
+      "Check by multiplying: 1.47 × 5 = 7.35.",
+      "So 7.35 ÷ 5 = 1.47."
+     ],
+     "ex": {
+      "main": "**1.47.** 1.47 × 5 = 7.35, which checks. The wrong answers come from real slips: 14.7 is the point one place too far right; 1.01 is each place shared on its own with the leftovers thrown away, no regrouping; 147 is the decimal point left out.",
+      "tip": "Leftover ones become tenths."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 2.94 ÷ 7?",
+     "opts": [
+      "0.42",
+      "4.2",
+      "0.042",
+      "20.58"
+     ],
+     "ans": 0,
+     "hint": "2 ones cannot make 7 groups, so start with 29 tenths.",
+     "steps": [
+      "Estimate first: 2.94 is about 2.8, and 2.8 ÷ 7 = 0.4.",
+      "Share place by place: The ones are too few to share, so regroup them: 29 tenths ÷ 7 = 4 tenths, with 1 tenth left to trade for hundredths; 14 hundredths ÷ 7 = 2 hundredths.",
+      "Check by multiplying: 0.42 × 7 = 2.94.",
+      "So 2.94 ÷ 7 = 0.42."
+     ],
+     "ex": {
+      "main": "**0.42.** 0.42 × 7 = 2.94, which checks. The wrong answers come from real slips: 4.2 is the point one place too far right; 0.042 is the point one place too far left; 20.58 is multiplying instead of dividing.",
+      "tip": "Less to share than groups means less than 1 each."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 6.24 ÷ 8?",
+     "opts": [
+      "7.8",
+      "0.78",
+      "0.078",
+      "78"
+     ],
+     "ans": 1,
+     "hint": "62 tenths into 8 groups.",
+     "steps": [
+      "Estimate first: 6.24 is about 6.4, and 6.4 ÷ 8 = 0.8.",
+      "Share place by place: The ones are too few to share, so regroup them: 62 tenths ÷ 8 = 7 tenths, with 6 tenths left to trade for hundredths; 64 hundredths ÷ 8 = 8 hundredths.",
+      "Check by multiplying: 0.78 × 8 = 6.24.",
+      "So 6.24 ÷ 8 = 0.78."
+     ],
+     "ex": {
+      "main": "**0.78.** 0.78 × 8 = 6.24, which checks. The wrong answers come from real slips: 7.8 is the point one place too far right; 0.078 is the point one place too far left; 78 is the decimal point left out.",
+      "tip": "Estimate first, then place the point."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 9.15 ÷ 3?",
+     "opts": [
+      "30.5",
+      "3.5",
+      "3.05",
+      "27.45"
+     ],
+     "ans": 2,
+     "hint": "1 tenth cannot make 3 groups. What goes in the tenths place?",
+     "steps": [
+      "Estimate first: 9.15 is about 9, and 9 ÷ 3 = 3.",
+      "Share place by place: 9 ones ÷ 3 = 3 ones; 1 tenth ÷ 3 = 0 tenths, with 1 tenth left to trade for hundredths; 15 hundredths ÷ 3 = 5 hundredths.",
+      "Check by multiplying: 3.05 × 3 = 9.15.",
+      "So 9.15 ÷ 3 = 3.05."
+     ],
+     "ex": {
+      "main": "**3.05.** 3.05 × 3 = 9.15, which checks. The wrong answers come from real slips: 3.5 is the zero inside the quotient skipped; 30.5 is the point one place too far right; 27.45 is multiplying instead of dividing.",
+      "tip": "When a place has too little to share, write a 0 there."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Dev models 1.68 ÷ 4. He leaves the flat out because it cannot be split 4 ways, shares the rest, and gets 0.17. What should he have done?",
+     "opts": [
+      "Given the flat to one group whole, giving it 1.17",
+      "Nothing, because 0.17 is already the right answer",
+      "Thrown away the leftover cubes as well, giving 0.1",
+      "Traded the flat for 10 tenths, so each group gets 0.42"
+     ],
+     "ans": 3,
+     "hint": "A whole that cannot be shared is not thrown away. What is it worth in tenths?",
+     "steps": [
+      "1 flat = 10 tenths.",
+      "With the 6 tenths already there, that is 16 tenths.",
+      "16 tenths ÷ 4 = 4 tenths, and 8 hundredths ÷ 4 = 2 hundredths.",
+      "So 1.68 ÷ 4 = 0.42."
+     ],
+     "ex": {
+      "main": "**Trade the flat for 10 tenths.** Leaving it out lost a whole 1, so he only shared 0.68. With the flat traded, 16 tenths and 8 hundredths share out to 0.42 each.",
+      "tip": "Never drop a piece you cannot share. Trade it."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Maya earned $38.40 for 6 hours of dog walking and $29.40 for 4 hours of raking leaves. Which job paid more per hour, and how much more?",
+     "opts": [
+      "Raking, by $0.95 an hour",
+      "Dog walking, by $9.00 an hour",
+      "Raking, by $9.00 an hour",
+      "Dog walking, by $0.95 an hour"
+     ],
+     "ans": 0,
+     "hint": "Find each hourly rate first.",
+     "steps": [
+      "Dog walking: $38.40 ÷ 6 = $6.40 an hour.",
+      "Raking: $29.40 ÷ 4 = $7.35 an hour.",
+      "$7.35 − $6.40 = $0.95.",
+      "So raking paid $0.95 more per hour."
+     ],
+     "ex": {
+      "main": "**Raking, by $0.95 an hour.** $7.35 beats $6.40. Comparing the totals, $38.40 and $29.40, ignores the hours and points to the wrong job.",
+      "tip": "Per hour means divide by the hours before comparing."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Four friends share $9.32 equally. How much does each friend get?",
+     "opts": [
+      "$23.30",
+      "$2.33",
+      "$2.30",
+      "$37.28"
+     ],
+     "ans": 1,
+     "hint": "Find 9.32 ÷ 4.",
+     "steps": [
+      "9.32 is about 8, and 8 ÷ 4 = 2, so the answer is a little more than $2.",
+      "9 ones ÷ 4 = 2 ones, 1 left; 13 tenths ÷ 4 = 3 tenths, 1 left; 12 hundredths ÷ 4 = 3 hundredths.",
+      "Check: $2.33 × 4 = $9.32."
+     ],
+     "ex": {
+      "main": "**$2.33.** $2.33 × 4 = $9.32. $23.30 puts the point one place too far right, $2.30 stops at the tenths and drops the last 12 cents, and $37.28 multiplies.",
+      "tip": "Money keeps two places: dollars and cents."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Lin divides 8.4 by 4 and gets 0.21. Which estimate shows the mistake?",
+     "opts": [
+      "84 ÷ 4 = 21, so 0.21 is right",
+      "8 + 4 = 12, so the answer is near 12",
+      "8 ÷ 4 = 2, so the answer is near 2",
+      "8 × 4 = 32, so the answer is near 32"
+     ],
+     "ans": 2,
+     "hint": "Round 8.4 to a whole number and divide.",
+     "steps": [
+      "8.4 is about 8.",
+      "8 ÷ 4 = 2.",
+      "0.21 is ten times too small.",
+      "The real quotient is 2.1."
+     ],
+     "ex": {
+      "main": "**8 ÷ 4 = 2.** The answer must be near 2, so 0.21 has the point one place too far left. The real quotient is 2.1.",
+      "tip": "An estimate catches a slipped point."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What number makes 6 × n = 4.32 true?",
+     "opts": [
+      "0.072",
+      "7.2",
+      "25.92",
+      "0.72"
+     ],
+     "ans": 3,
+     "hint": "Undo the multiplication: divide 4.32 by 6.",
+     "steps": [
+      "If 6 × n = 4.32, then n = 4.32 ÷ 6.",
+      "43 tenths ÷ 6 = 7 tenths, 1 left; 12 hundredths ÷ 6 = 2 hundredths.",
+      "So n = 0.72. Check: 6 × 0.72 = 4.32."
+     ],
+     "ex": {
+      "main": "**0.72.** 6 × 0.72 = 4.32. 25.92 multiplies 4.32 by 6 instead of dividing, and 7.2 and 0.072 put the point in the wrong place.",
+      "tip": "Division undoes multiplication."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 6",
+   "libv": 1
+  }
+ }
+}
