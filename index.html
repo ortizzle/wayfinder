@@ -1775,7 +1775,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v205 · Science dates';
+const APP_VERSION = 'v206 · Winter spirit days';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -2012,8 +2012,13 @@ const CAL = {
      note:'The Atmosphere test is Thursday 12/3. On a night with no worksheet, review your notes: read them, ask yourself questions, or explain them out loud to someone at home. Anything you cannot explain, read again.'},
     {start:'2026-12-03', name:'School Spelling Bee', icon:'🐝', kind:'celebration',
      note:'The school round of the Scripps bee.'},
-    {start:'2026-12-14', end:'2026-12-18', name:'Spirit Week', icon:'🎉', kind:'dress',
-     note:'The theme for each day is not out yet.'},
+    /* Winter Spirit Days, from the Cub Hub of 11/27: one dress day each, so
+       every morning names its own theme (the September week's shape). */
+    {start:'2026-12-14', name:'Spirit Week · Mistle-toe Monday', icon:'🧦', kind:'dress', note:'Wear your craziest, most festive socks.'},
+    {start:'2026-12-15', name:'Spirit Week · Tree Topper Tuesday', icon:'🎄', kind:'dress', note:'Top off your outfit with a festive hat or headband.'},
+    {start:'2026-12-16', name:'Spirit Week · Stay Warm Wednesday', icon:'🧶', kind:'dress', note:'Show off your wackiest, tackiest holiday sweater.'},
+    {start:'2026-12-17', name:'Spirit Week · Tinsel Thursday', icon:'✨', kind:'dress', note:'Add some sparkle and shine to your outfit.'},
+    {start:'2026-12-18', name:'Spirit Week · Flannel Friday', icon:'🪵', kind:'dress', note:'Break out your favorite flannel gear.'},
     {start:'2026-12-16', name:'SHINE lunch', icon:'🍱', kind:'community'},
     {start:'2026-12-18', name:'Early release — last day before Winter Break', icon:'🕑', kind:'early', early:true,
      note:'No Late Bird.'},

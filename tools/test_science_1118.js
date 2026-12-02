@@ -40,7 +40,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
   ok(r.sg && /12\/3/.test(r.sg.note) && /explain/i.test(r.sg.note) && /notes/i.test(r.sg.note), 'the note names the test date and the update\'s study advice');
   ok(r.coming, 'the study guide reaches Coming up from Monday 11/30');
   ok(!r.dupIds, 'no duplicate suggestion ids');
-  ok(!/Mrs\.|Nellis|@/.test(r.priv), 'no teacher name or address in what was added');
+  ok(!/\b(Mr|Mrs|Ms|Dr)\.|@/.test(r.priv), 'no teacher title, name or address in what was added');
   ok(errs.length === 0, 'no page errors ' + JSON.stringify(errs));
   await b.close();
   console.log(fails ? `${fails} FAILED` : 'ALL PASS');

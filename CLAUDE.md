@@ -2087,6 +2087,38 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Winter Spirit Days (v206)
+
+The Cub Hub of 11/27 gave the daily themes for Spirit Week, 12/14–12/18, so
+the one five-day placeholder ("the theme for each day is not out yet") became
+five one-day `kind:'dress'` events, exactly like September's week (v128).
+Each is named `Spirit Week · <theme>` and carries the newsletter's own
+instruction as its note, without the exclamation marks:
+
+| Day | Theme | Note |
+|---|---|---|
+| Mon 12/14 | Mistle-toe Monday | your craziest, most festive socks |
+| Tue 12/15 | Tree Topper Tuesday | a festive hat or headband |
+| Wed 12/16 | Stay Warm Wednesday | your wackiest, tackiest holiday sweater |
+| Thu 12/17 | Tinsel Thursday | sparkle and shine |
+| Fri 12/18 | Flannel Friday | your favorite flannel gear |
+
+The newsletter's OCR runs the Tuesday–Thursday headers into one line, then
+the three instructions in order; the theme names (Tree Topper, Stay Warm,
+Tinsel) confirm the pairing. The SHINE lunch on 12/16 and the early release on
+12/18 keep their own rows.
+
+`tools/test_winter_spirit.js` (12 assertions) pins the five dates, names,
+notes and weekdays, the placeholder gone, Monday pinning on Today with its
+theme, and Coming up naming it from Friday 12/11. `test_newsletter_1106.js`
+was pinned to the placeholder and now checks the first winter dress day.
+
+> ⚠️ **v205's `test_science_1118.js` swept for the teacher's name by
+> writing that name into the regex**, which put it in this public repo. It now
+> sweeps for a title (`Mr.`, `Mrs.`, `Ms.`, `Dr.`) and `@`, which catches the
+> same leak without naming anyone. **A privacy sweep must never contain the
+> thing it guards against.** The name remains in the v205 commit's history.
+
 ### The Science update of 11/18 (v205)
 
 Chris pasted the 4th-grade Science teacher's update of 11/18. Three dated

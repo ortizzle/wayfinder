@@ -27,7 +27,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
       az: pick(by('sg-hist-2026-11-10')), lc: pick(by('sg-eng-2026-11-12')),
       u4: pick(by('sg-math-2026-11-13')), op: pick(by('sg-wri-2026-11-13')),
       met: ev('Meteorologist for a Day presentations'), rat: ev('Read-a-thon'),
-      fb: ev('Winter FastBridge Testing'), sw: ev('Spirit Week'), bee: ev('School Spelling Bee'),
+      fb: ev('Winter FastBridge Testing'), sw: CAL.events.find(e => /^Spirit Week/.test(e.name) && e.start >= '2026-12-01'), bee: ev('School Spelling Bee'),
       shine: CAL.events.filter(e => /SHINE/.test(e.name)).map(e => e.start),
       dupIds: SUGGESTED_ASSESS.length !== new Set(SUGGESTED_ASSESS.map(s => s.id)).size,
       leftOut: CAL.events.some(e => /pizza|NEHS/i.test(e.name)),
@@ -43,7 +43,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
   ok(r.comingMet, 'the presentations reach Coming up from Monday 11/9');
   ok(r.rat && r.rat.start === '2026-11-16' && r.rat.end === '2026-11-24', 'Read-a-thon 11/16–11/24');
   ok(r.fb && r.fb.kind === 'benchmark' && r.fb.start === '2026-12-01' && r.fb.end === '2026-12-11', 'Winter FastBridge is a benchmark, 12/1–12/11');
-  ok(r.sw && r.sw.kind === 'dress' && r.sw.note && r.sw.start === '2026-12-14', 'Spirit Week is a dress event with a note');
+  ok(r.sw && r.sw.kind === 'dress' && r.sw.note && r.sw.start === '2026-12-14', 'Winter Spirit Week starts 12/14 as a dress event with a note');
   ok(r.bee && r.bee.start === '2026-12-03', 'School Spelling Bee on 12/3');
   ok(r.shine.includes('2026-11-18') && r.shine.includes('2026-12-16'), 'both SHINE lunches');
   ok(!r.leftOut, 'Pizza Friday and NEHS stay out');
