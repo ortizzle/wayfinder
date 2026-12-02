@@ -1,0 +1,264 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c10": {
+   "id": "unit-ptb-c10",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 7,
+   "title": "The Phantom Tollbooth · Ch. 10: A Colorful Symphony",
+   "srcName": "The Phantom Tollbooth, chapter 10",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 10",
+   "summary": {
+    "text": "Chapter 10 of The Phantom Tollbooth: Milo meets Chroma the Great, who conducts an orchestra that plays the colors of the world. Chroma asks to be woken at 5:23 in the morning to conduct the sunrise. Milo wakes first and starts the orchestra himself, and the colors run wild until Chroma takes over again.",
+    "from": "added"
+   },
+   "why": {
+    "text": "Milo gets his first real lesson in doing rather than watching, and the chapter's title is one of the neatest double meanings in the book.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain what Chroma's orchestra does and what his name means.",
+     "from": "added"
+    },
+    {
+     "text": "Retell what happens when Milo conducts, in order.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the lesson of Milo's attempt and the double meaning of the title.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here. Milo causes a mess out of curiosity, and the ponder card asks whether he should own up, which is a good dinner question. The review keeps to the main events and leaves out finer details of the scene.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 10, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Chroma the Great",
+     "def": "**The conductor of a huge orchestra that plays the colors of the world instead of sounds.**\n• Chroma comes from an old Greek word for color.\n• His concerts are how the world gets its colors.",
+     "hint": "Chroma = color.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The color orchestra",
+     "def": "**Each musician plays colors, and together they paint the sky and everything under it.**\n• Without the orchestra, the world would have no color.\n• It is a symphony you see instead of hear.",
+     "hint": "Music for the eyes.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The sunrise",
+     "def": "**Chroma asks to be woken early, at 5:23 in the morning, so he can conduct the sunrise.**\n• Milo wakes before then.\n• He wonders whether he could do it himself.",
+     "hint": "An early alarm and a curious boy.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Milo conducts",
+     "def": "**Milo starts the orchestra on his own, and the colors run wild.**\n• He cannot make them stop.\n• Things go back to normal only once Chroma takes over again.",
+     "hint": "Starting is easy. Stopping is not.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Ponder: should Milo tell?",
+     "def": "**Milo made a mess of the colors, and Chroma never saw him do it.**\n• Should Milo own up?\n• Have you ever tried something you had only watched, and found it harder than it looked?",
+     "hint": "No wrong answers. Think about what you would do.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does Chroma's orchestra play?",
+     "opts": [
+      "Colors",
+      "Thunder",
+      "Numbers",
+      "Bird songs"
+     ],
+     "ans": 0,
+     "hint": "Look at the chapter title.",
+     "steps": [
+      "Chroma conducts a huge orchestra.",
+      "His orchestra does not play ordinary sounds.",
+      "It paints the sky and the world.",
+      "It plays colors."
+     ],
+     "ex": {
+      "main": "**Colors.** The orchestra's music is something you see, which is how the world gets its colors.",
+      "tip": "Chroma's name is itself a word about color."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The name Chroma comes from an old Greek word. What does it mean?",
+     "opts": [
+      "Loud",
+      "Color",
+      "Time",
+      "King"
+     ],
+     "ans": 1,
+     "hint": "Think about what he conducts.",
+     "steps": [
+      "Chroma conducts the colors of the world.",
+      "The author often picks names that describe a character's job.",
+      "Chroma is an old Greek word for color.",
+      "So his name means color."
+     ],
+     "ex": {
+      "main": "**Color.** Like Dictionopolis and the Spelling Bee, his name tells you his job.",
+      "tip": "You may see chroma in words about color, like chromatic."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "When does Chroma ask to be woken up?",
+     "opts": [
+      "At noon",
+      "At midnight",
+      "At 5:23 in the morning",
+      "At 6:00 in the evening"
+     ],
+     "ans": 2,
+     "hint": "He needs to be ready for the start of the day.",
+     "steps": [
+      "Chroma conducts the sunrise.",
+      "The sun rises early in the morning.",
+      "He asks to be woken in time to conduct it.",
+      "He asks to be woken at 5:23 in the morning."
+     ],
+     "ex": {
+      "main": "**At 5:23 in the morning.** He needs to be up for the sunrise, and that early hour is what gives Milo his chance.",
+      "tip": "An exact time in a story often sets something up."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What happens when Milo conducts the orchestra by himself?",
+     "opts": [
+      "Chroma wakes at once and stops him",
+      "The orchestra refuses to play for him",
+      "The sky turns gray and stays that way",
+      "The colors run wild and he cannot stop them"
+     ],
+     "ans": 3,
+     "hint": "Starting turns out to be easier than stopping.",
+     "steps": [
+      "Milo wakes before Chroma and raises his hands.",
+      "The orchestra starts to play for him.",
+      "But the colors go everywhere they should not.",
+      "The colors run wild and he cannot stop them."
+     ],
+     "ex": {
+      "main": "**The colors run wild and he cannot stop them.** Milo learns that doing a job is very different from watching it.",
+      "tip": "Chroma does fix things in the end, but not right away."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is the best lesson from Milo's attempt to conduct?",
+     "opts": [
+      "Doing a job you only watched is harder than it looks",
+      "Orchestras should never play before sunrise",
+      "It is always wrong to be curious about anything",
+      "Colors are less important than music"
+     ],
+     "ans": 0,
+     "hint": "Think about how easy Chroma made it look.",
+     "steps": [
+      "Chroma made conducting look easy.",
+      "Milo had only watched him do it.",
+      "When Milo tried, he could not control the colors.",
+      "Doing a job you only watched is harder than it looks."
+     ],
+     "ex": {
+      "main": "**Doing is harder than watching.** It is a fair lesson, not a scolding: Milo's curiosity is good, but skill takes practice.",
+      "tip": "Curiosity is still a good thing. It just needs patience to go with it."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Colorful usually means bright or lively. Why does the title A Colorful Symphony fit twice over?",
+     "opts": [
+      "The concert hall is painted many colors",
+      "The music is made of colors, and it is lively",
+      "Milo wears a bright shirt to the concert",
+      "The musicians all have colorful names"
+     ],
+     "ans": 1,
+     "hint": "One meaning is literal. The other is the everyday one.",
+     "steps": [
+      "A symphony is a large piece of music for an orchestra.",
+      "This orchestra literally plays colors.",
+      "Colorful also means bright and lively in everyday speech.",
+      "So the music is made of colors, and it is lively too."
+     ],
+     "ex": {
+      "main": "**The music is made of colors, and it is lively.** The title works literally and in the everyday way at once.",
+      "tip": "Almost every chapter title in this book works two ways. Try it on the others."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from chapter 10 in order.",
+     "opts": [
+      "Milo meets Chroma, who conducts the colors of the world",
+      "Chroma goes to sleep and asks to be woken early",
+      "Milo starts the orchestra on his own",
+      "The colors run wild and Milo cannot stop them"
+     ],
+     "ans": 0,
+     "hint": "Meet, sleep, try, trouble.",
+     "steps": [
+      "First Milo meets Chroma and his color orchestra.",
+      "Chroma goes to sleep, asking to be woken for the sunrise.",
+      "Milo wakes early and starts the orchestra himself.",
+      "The colors run wild, and he cannot stop them."
+     ],
+     "ex": {
+      "main": "**Meet Chroma, Chroma sleeps, Milo tries, the colors run wild.** Curiosity, then trouble.",
+      "tip": "Notice that the trouble starts the moment Milo acts alone."
+     }
+    }
+   ]
+  }
+ }
+}

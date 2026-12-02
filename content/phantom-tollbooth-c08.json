@@ -1,0 +1,239 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c08": {
+   "id": "unit-ptb-c08",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 8: The Humbug Volunteers",
+   "srcName": "The Phantom Tollbooth, chapter 8",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 8",
+   "summary": {
+    "text": "Chapter 8 of The Phantom Tollbooth: Milo sets out on a quest to bring the princesses Rhyme and Reason back from the Castle in the Air. Tock comes with him, and the Humbug comes along as their guide, which is what the chapter title calls volunteering.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The story now has a goal. It is also a good moment to notice how far Milo has come from the bored boy of chapter 1.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain what Milo's quest is and why the kingdom needs it.",
+     "from": "added"
+    },
+    {
+     "text": "Define volunteer and quest.",
+     "from": "added"
+    },
+    {
+     "text": "Compare Milo now with Milo in chapter 1.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. A short chapter that sets up the rest of the book. The best thing to talk about is how Milo has changed since chapter 1. The chapter title says the Humbug volunteers; it is worth asking her whether he really did, since that is the joke.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 8, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The quest",
+     "def": "**Milo sets out to bring the princesses Rhyme and Reason back from the Castle in the Air.**\n• It is the reason for the rest of the journey.\n• A quest is a long, hard journey made to achieve something.",
+     "hint": "A quest has a goal at the end.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The travelers",
+     "def": "**Milo goes with Tock, and the Humbug comes along too as their guide.**\n• Tock has been with Milo since the Doldrums.\n• The Humbug is new to helping anyone.",
+     "hint": "A boy, a watchdog and a boastful bug.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Volunteer",
+     "def": "**To volunteer is to offer to do something by your own choice.**\n• The chapter title says the Humbug volunteers.\n• Read closely and decide how eager he really is.",
+     "hint": "Volunteers choose. Do they always?",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "How Milo has changed",
+     "def": "**The boy who was bored by everything is now setting off on a hard journey to help someone.**\n• Only a few chapters ago he thought nothing was worth doing.\n• Watch for more signs of the change.",
+     "hint": "From nothing worth doing to something worth doing.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Ponder: would you go?",
+     "def": "**Milo agrees to a long, hard journey for princesses he has never met.**\n• Why do you think he says yes?\n• Who would you want with you on a quest?",
+     "hint": "No wrong answers. Think about who you would pick and why.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is Milo setting out to do?",
+     "opts": [
+      "Bring Rhyme and Reason back home",
+      "Find his way back to his own room",
+      "Win the fight between the two kings",
+      "Deliver a letter to Digitopolis"
+     ],
+     "ans": 0,
+     "hint": "Think about who was banished to the Castle in the Air.",
+     "steps": [
+      "Two princesses were banished to the Castle in the Air.",
+      "Since then, the kingdom has had no rhyme or reason.",
+      "Milo agrees to go and get them.",
+      "He is setting out to bring Rhyme and Reason back."
+     ],
+     "ex": {
+      "main": "**To bring Rhyme and Reason back.** The journey now has a goal, which gives the rest of the book its direction.",
+      "tip": "A story with a quest usually follows the travelers stop by stop toward the goal."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who travels with Milo as he sets out?",
+     "opts": [
+      "Tock and Officer Shrift",
+      "Tock and the Humbug",
+      "The Spelling Bee and Tock",
+      "Faintly Macabre and the Humbug"
+     ],
+     "ans": 1,
+     "hint": "One has been with him since the Doldrums. The other is named in the chapter title.",
+     "steps": [
+      "Tock has traveled with Milo since the Doldrums.",
+      "The chapter title names another traveler.",
+      "The Humbug comes along as their guide.",
+      "So Milo travels with Tock and the Humbug."
+     ],
+     "ex": {
+      "main": "**Tock and the Humbug.** A loyal watchdog and a boastful bug make an odd pair of companions.",
+      "tip": "Keep an eye on how each one behaves when things get hard."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does it mean to volunteer?",
+     "opts": [
+      "To be ordered to do a hard task",
+      "To be paid well for doing a job",
+      "To offer to do something by choice",
+      "To refuse to help with a job"
+     ],
+     "ans": 2,
+     "hint": "Volunteers are not forced and not paid.",
+     "steps": [
+      "A volunteer helps without being forced.",
+      "Volunteering is not about being paid.",
+      "It is about choosing to do it.",
+      "To volunteer is to offer to do something by your own choice."
+     ],
+     "ex": {
+      "main": "**To offer by your own choice.** The chapter title says the Humbug volunteers, so it is worth asking how much of a choice it really was.",
+      "tip": "Being volunteered by other people is a different thing from volunteering."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A quest is a long, hard journey with a goal. Why is it surprising that Milo of all people takes one on?",
+     "opts": [
+      "He has already met both of the princesses",
+      "He has always loved long trips in his car",
+      "He is the oldest and strongest person there",
+      "At the start he thought nothing was worth doing"
+     ],
+     "ans": 3,
+     "hint": "Remember how Milo felt in chapter 1.",
+     "steps": [
+      "In chapter 1, Milo was bored by everything.",
+      "He thought nothing was worth the effort.",
+      "Now he is agreeing to a long, hard journey to help someone.",
+      "That is a big change from the boy who thought nothing was worth doing."
+     ],
+     "ex": {
+      "main": "**He used to think nothing was worth doing.** Saying yes to a quest shows how much he has already changed.",
+      "tip": "Comparing a character now with the start of the book is a good way to spot change."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Based on how the Humbug has acted so far, what should a reader expect from him as a guide?",
+     "opts": [
+      "Big talk that may not match what he knows",
+      "Quiet, careful advice at every turn",
+      "Perfect spelling of every place they visit",
+      "Refusing to speak for the whole trip"
+     ],
+     "ans": 0,
+     "hint": "Think about what his name means.",
+     "steps": [
+      "A humbug is a fake, or a source of nonsense.",
+      "So far he has boasted and dismissed other people's ideas.",
+      "He has not shown much real knowledge.",
+      "So expect big talk that may not match what he knows."
+     ],
+     "ex": {
+      "main": "**Big talk that may not match what he knows.** A reader can predict a character from what he has already done, and then check if the prediction holds.",
+      "tip": "Making a prediction and checking it later is a good reading habit."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does the kingdom need Rhyme and Reason back?",
+     "opts": [
+      "They are the only ones who can drive a car",
+      "Without them, things have stopped making sense",
+      "They hold the keys to the city's market",
+      "They are needed to cook the royal banquet"
+     ],
+     "ans": 1,
+     "hint": "Think about the phrase without rhyme or reason.",
+     "steps": [
+      "The princesses were the ones who settled arguments fairly.",
+      "Since they were banished, the kingdom has had no rhyme or reason.",
+      "Without rhyme or reason means without sense or order.",
+      "So without them, things have stopped making sense."
+     ],
+     "ex": {
+      "main": "**Without them, nothing makes sense.** That is why the quest matters to the whole kingdom, not just to the princesses.",
+      "tip": "The book's names often tell you exactly why something matters."
+     }
+    }
+   ]
+  }
+ }
+}

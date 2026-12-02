@@ -1,0 +1,246 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c05": {
+   "id": "unit-ptb-c05",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 5: Short Shrift",
+   "srcName": "The Phantom Tollbooth, chapter 5",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 5",
+   "summary": {
+    "text": "Chapter 5 of The Phantom Tollbooth: after the market is wrecked, Officer Shrift, a very short and very wide policeman, blames Milo and Tock. He decides the case himself in almost no time, sentences them to six million years in prison, and takes them down to the dungeon.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The chapter is a lesson in what fairness is not. It also teaches a real phrase, short shrift, through a character built to match it.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Define short shrift and explain the double joke in the title.",
+     "from": "added"
+    },
+    {
+     "text": "Explain why the sentence is unfair.",
+     "from": "added"
+    },
+    {
+     "text": "Describe what a fair hearing would have needed.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. This chapter ends with Milo and Tock in a dungeon, which is played for comedy and is not frightening. The idea worth a word is fairness: Milo is punished for a mess he did not start, after a hearing that does not listen to him. The phrase short shrift is worth learning.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 5, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Officer Shrift",
+     "def": "**A policeman who is very short and very wide, and quick to blame.**\n• He blames Milo and Tock for the mess in the market.\n• He hears the case and decides it himself, in almost no time.",
+     "hint": "Short in height, short in patience.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Short shrift",
+     "def": "**An old phrase meaning quick, careless treatment, with almost no attention paid.**\n• Officer Shrift is short, and the hearing he gives Milo is short too.\n• The chapter title is a pun on both.",
+     "hint": "To give someone short shrift is to brush them off.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Six million years",
+     "def": "**The prison sentence Shrift gives Milo and Tock, far longer than any life.**\n• The number is ridiculous on purpose.\n• It shows how unfair the whole hearing is.",
+     "hint": "A sentence that could never be served.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Blamed for someone else's mess",
+     "def": "**Milo and Tock end up punished for a mess they did not start.**\n• Nobody listens to their side of what happened.\n• Fair treatment means hearing both sides before deciding.",
+     "hint": "Blame without listening is not justice.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The dungeon",
+     "def": "**A dark prison under the city, where Shrift takes Milo and Tock to begin their sentence.**\n• The trip has gone badly wrong for the first time.\n• It is a strange place to find in a city of words.",
+     "hint": "Down the stairs, into the dark.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: was it fair?",
+     "def": "**Milo did not start the fight, but he was the one locked up.**\n• What should Officer Shrift have done before deciding?\n• Have you ever been blamed for something you did not do?",
+     "hint": "No wrong answers. Think about what a fair hearing needs.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who arrests Milo and Tock after the mess in the market?",
+     "opts": [
+      "Officer Shrift",
+      "The Duke of Definition",
+      "The Spelling Bee",
+      "The Whether Man"
+     ],
+     "ans": 0,
+     "hint": "He is a policeman, and the chapter is named after him.",
+     "steps": [
+      "After the stalls are wrecked, a policeman arrives.",
+      "He is very short and very wide.",
+      "He blames Milo and Tock for the mess.",
+      "He is Officer Shrift."
+     ],
+     "ex": {
+      "main": "**Officer Shrift.** He arrives after the fight and pins the blame on the newcomers.",
+      "tip": "The chapter title is built from his name."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Short shrift is an old English phrase. What does it mean?",
+     "opts": [
+      "A long and careful trial",
+      "Quick, careless treatment",
+      "A small, friendly gift",
+      "A short rest after work"
+     ],
+     "ans": 1,
+     "hint": "Think about how much time Shrift spends on the case.",
+     "steps": [
+      "To give someone short shrift is an everyday phrase.",
+      "It describes how someone is treated.",
+      "It means paying them almost no attention.",
+      "It means quick, careless treatment."
+     ],
+     "ex": {
+      "main": "**Quick, careless treatment.** That is exactly what Milo gets from Officer Shrift.",
+      "tip": "You might hear that someone's idea was given short shrift, meaning it was brushed aside."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why is the chapter title Short Shrift a double joke?",
+     "opts": [
+      "Shrift is kind, and he lets Milo go quickly",
+      "Shrift is tall, and the hearing goes on for hours",
+      "Shrift is short, and so is the hearing he gives",
+      "Shrift is new, and he forgets the rules"
+     ],
+     "ans": 2,
+     "hint": "Look at the officer's height and at how long the case takes.",
+     "steps": [
+      "Officer Shrift is very short in height.",
+      "He also decides the case in almost no time.",
+      "Short shrift means quick, careless treatment.",
+      "So the title describes both his size and his hearing."
+     ],
+     "ex": {
+      "main": "**He is short, and so is the hearing.** The author found a phrase that fits the character twice.",
+      "tip": "Look for titles in this book that mean two things at once."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What sentence does Officer Shrift give Milo and Tock?",
+     "opts": [
+      "A week of sweeping the market",
+      "One night in a palace tower",
+      "A fine of six market coins",
+      "Six million years in prison"
+     ],
+     "ans": 3,
+     "hint": "The number is far too big to be real.",
+     "steps": [
+      "Shrift decides the case himself.",
+      "He chooses a prison sentence.",
+      "It is far longer than anyone could ever live.",
+      "It is six million years."
+     ],
+     "ex": {
+      "main": "**Six million years.** The number is absurd on purpose, to show how unfair the hearing is.",
+      "tip": "When a number in a story is impossible, the author is usually making a point."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does a six-million-year sentence for a market mess suggest about Shrift's idea of justice?",
+     "opts": [
+      "It is wildly unfair and does not fit the crime",
+      "It is strict but exactly what the law says",
+      "It is kind, since he could have done worse",
+      "It is fair because Milo admitted everything"
+     ],
+     "ans": 0,
+     "hint": "Compare the size of the punishment with the size of the mess.",
+     "steps": [
+      "The mess was wrecked stalls and spilled words.",
+      "Milo and Tock did not even start the fight.",
+      "Six million years is longer than any life.",
+      "So the punishment does not fit the crime at all."
+     ],
+     "ex": {
+      "main": "**It is wildly unfair.** Justice means a punishment that fits what happened, decided after hearing both sides. Shrift does neither.",
+      "tip": "A fair punishment matches the wrong that was done."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why are Milo and Tock in trouble in this chapter?",
+     "opts": [
+      "They drove into the city with no permission",
+      "They are blamed for the mess in the market",
+      "They took words from a stall without paying",
+      "They were found asleep inside the palace"
+     ],
+     "ans": 1,
+     "hint": "Think back to what happened right before Shrift arrived.",
+     "steps": [
+      "Two characters fought and crashed into the market stalls.",
+      "Words spilled everywhere.",
+      "When Shrift arrives, Milo and Tock are the ones blamed.",
+      "They are in trouble for a mess they did not start."
+     ],
+     "ex": {
+      "main": "**They are blamed for the market mess.** That is what makes it unfair: they did not start it.",
+      "tip": "Keep track of who actually caused a problem and who ends up paying for it."
+     }
+    }
+   ]
+  }
+ }
+}

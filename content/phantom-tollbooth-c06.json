@@ -1,0 +1,278 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c06": {
+   "id": "unit-ptb-c06",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 7,
+   "title": "The Phantom Tollbooth · Ch. 6: Faintly Macabre's Story",
+   "srcName": "The Phantom Tollbooth, chapter 6",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 6",
+   "summary": {
+    "text": "Chapter 6 of The Phantom Tollbooth: in the dungeon, Milo meets Faintly Macabre, the not-so-wicked Which, who once chose which words people could use until she grew too stingy with them. She tells the history of the Kingdom of Wisdom: two brothers ruling Dictionopolis and Digitopolis, their argument over whether words or numbers matter more, and the banishment of the princesses Rhyme and Reason to the Castle in the Air for saying both matter equally.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This is the backstory the rest of the book depends on. It explains why the kingdom feels so muddled and introduces the two princesses everything is about.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain the pun in the name Which.",
+     "from": "added"
+    },
+    {
+     "text": "Retell Faintly's history of the kingdom in order.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the phrases without rhyme or reason and castle in the air, and how the book uses them.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here. This chapter holds the backstory for the whole book, so it is worth making sure she has it straight: two brothers, words against numbers, and two princesses banished for saying both matter equally. The ponder card asks whether she agrees.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 6, then the cards once and the quiz.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Faintly Macabre",
+     "def": "**An old woman in the dungeon who calls herself the not-so-wicked Which.**\n• Not a witch: a Which, spelled W-H-I-C-H.\n• Her job was choosing which words people should use.",
+     "hint": "Which, not witch.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Stingy with words",
+     "def": "**She grew so careful with words that she stopped letting people use enough of them.**\n• Choosing words well is good. Hoarding them is not.\n• Too few words made it hard for anyone to say anything.",
+     "hint": "A good job, done too much.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The Kingdom of Wisdom",
+     "def": "**The land Faintly's story is about, with two great cities: Dictionopolis for words and Digitopolis for numbers.**\n• Long ago it was a wild place that a young prince built into a kingdom.\n• Digit means a single number from 0 to 9.",
+     "hint": "Words in one city, numbers in the other.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Azaz and the Mathemagician",
+     "def": "**The two brothers who rule the two cities: Azaz rules Dictionopolis and the Mathemagician rules Digitopolis.**\n• Azaz believes words matter most.\n• The Mathemagician believes numbers matter most.",
+     "hint": "One brother for words, one for numbers.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Rhyme and Reason",
+     "def": "**Two princesses, adopted by the old king, whom everyone trusted to settle arguments fairly.**\n• Asked whether words or numbers matter more, they said both matter equally.\n• Angry, the brothers banished them to the Castle in the Air.",
+     "hint": "Two wise sisters who refused to pick a side.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Castle in the Air",
+     "def": "**Where Rhyme and Reason were sent; also a real phrase for a daydream with nothing solid under it.**\n• Since the princesses left, the kingdom has had no rhyme or reason.\n• Without rhyme or reason is a real phrase meaning without sense or order.",
+     "hint": "A castle in the air has no ground under it.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: who was right?",
+     "def": "**The princesses said words and numbers are equally important.**\n• Do you agree?\n• Think of one thing you did today that needed both.",
+     "hint": "No wrong answers. Try to find a real example.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the old woman in the dungeon call herself?",
+     "opts": [
+      "The not-so-wicked Which",
+      "The Queen of the Dungeon",
+      "The Keeper of the Keys",
+      "The Last Royal Princess"
+     ],
+     "ans": 0,
+     "hint": "It sounds like a word for someone who casts spells.",
+     "steps": [
+      "Milo and Tock find an old woman in the dungeon.",
+      "Her name is Faintly Macabre.",
+      "She says she is a Which, spelled W-H-I-C-H, not a witch.",
+      "She calls herself the not-so-wicked Which."
+     ],
+     "ex": {
+      "main": "**The not-so-wicked Which.** It sounds like witch, but it is about choosing which words to use.",
+      "tip": "Which and witch sound alike but mean different things, just like whether and weather."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Faintly Macabre is a Which, not a witch. What was her job?",
+     "opts": [
+      "Casting spells on lost travelers",
+      "Choosing words for people to use",
+      "Guarding the gates of the city",
+      "Teaching numbers to the princes"
+     ],
+     "ans": 1,
+     "hint": "Her title is a question word: which one?",
+     "steps": [
+      "A which-person decides which one.",
+      "Faintly worked in the city of words.",
+      "So she decided which words should be used and when.",
+      "Her job was choosing words for people to use."
+     ],
+     "ex": {
+      "main": "**Choosing which words people should use.** Her title is a pun, and it describes her job exactly.",
+      "tip": "She did her job too strictly, which is how things went wrong."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What did the two brothers argue about?",
+     "opts": [
+      "Where to build the Castle in the Air",
+      "Which of them should rule both cities",
+      "Whether words or numbers matter more",
+      "Who should be allowed in the market"
+     ],
+     "ans": 2,
+     "hint": "Think about what each brother's city is built on.",
+     "steps": [
+      "One brother rules Dictionopolis, the city of words.",
+      "The other rules Digitopolis, the city of numbers.",
+      "Each thinks his own subject is the most important.",
+      "They argued about whether words or numbers matter more."
+     ],
+     "ex": {
+      "main": "**Whether words or numbers matter more.** Each brother thinks his own city's subject is the important one.",
+      "tip": "An argument where each side only values its own side rarely ends well."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why were Rhyme and Reason banished?",
+     "opts": [
+      "They wanted to rule both cities",
+      "They took one brother's side",
+      "They broke one of the kingdom's laws",
+      "They said words and numbers are equal"
+     ],
+     "ans": 3,
+     "hint": "Think about what answer neither brother wanted to hear.",
+     "steps": [
+      "The brothers asked the princesses to settle their argument.",
+      "Each brother expected to be told he was right.",
+      "The princesses said words and numbers matter equally.",
+      "Both brothers were angry, so they banished the princesses."
+     ],
+     "ex": {
+      "main": "**They said both matter equally.** It was the fair answer, and neither brother could stand hearing it.",
+      "tip": "Sometimes the fairest answer is the one nobody in the argument wants."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "People say something happened without rhyme or reason. How does the book play with that phrase?",
+     "opts": [
+      "With the princesses gone, the land truly has none",
+      "The princesses' names were made up as a joke",
+      "Nobody in the kingdom is allowed to write poems",
+      "The brothers banned rhyming words in both cities"
+     ],
+     "ans": 0,
+     "hint": "Look at the princesses' names.",
+     "steps": [
+      "Without rhyme or reason means without sense or order.",
+      "The princesses are named Rhyme and Reason.",
+      "Since they were sent away, the kingdom has gone without them.",
+      "So the kingdom now literally has no Rhyme or Reason."
+     ],
+     "ex": {
+      "main": "**With the princesses gone, the land really has no Rhyme or Reason.** The book turns a saying into a real event.",
+      "tip": "This is the same trick as the Spelling Bee: a phrase made literally true."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "A castle in the air is a real phrase. What does it mean?",
+     "opts": [
+      "A tall tower built on a high hill",
+      "A daydream with nothing solid under it",
+      "A safe place to hide during a storm",
+      "A palace that is hard to keep clean"
+     ],
+     "ans": 1,
+     "hint": "What is under a castle that floats in the air?",
+     "steps": [
+      "A real castle stands on solid ground.",
+      "A castle in the air would have nothing underneath it.",
+      "People use the phrase for plans or dreams that have no real support.",
+      "It means a daydream with nothing solid under it."
+     ],
+     "ex": {
+      "main": "**A daydream with nothing solid under it.** The princesses were sent somewhere that sounds like a dream, which fits a kingdom that has lost its sense.",
+      "tip": "If someone says you are building castles in the air, they mean your plan is not realistic."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these parts of Faintly Macabre's story in order.",
+     "opts": [
+      "A young prince builds a wild land into a kingdom",
+      "Two cities grow up, one of words and one of numbers",
+      "The brothers argue over words and numbers",
+      "Rhyme and Reason are sent to the Castle in the Air"
+     ],
+     "ans": 0,
+     "hint": "Start with the founding, end with the banishment.",
+     "steps": [
+      "The story begins with a wild land made into a kingdom.",
+      "Then two great cities grow, one for words and one for numbers.",
+      "The brothers who rule them argue over which matters more.",
+      "When the princesses say both, they are banished."
+     ],
+     "ex": {
+      "main": "**Kingdom, cities, argument, banishment.** Faintly's story explains how the land got into the mess Milo keeps finding.",
+      "tip": "A history like this one often explains everything that seems strange in a story so far."
+     }
+    }
+   ]
+  }
+ }
+}

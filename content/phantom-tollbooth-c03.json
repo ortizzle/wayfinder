@@ -1,0 +1,246 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c03": {
+   "id": "unit-ptb-c03",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 3: Welcome to Dictionopolis",
+   "srcName": "The Phantom Tollbooth, chapter 3",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 3",
+   "summary": {
+    "text": "Chapter 3 of The Phantom Tollbooth: Milo and Tock reach Dictionopolis, the city of words. In its great market, words are sold at stalls like fruit. Five of the king's advisers greet Milo, each with a grand title about meaning, and each saying the same thing with a different word.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter shows you the city at the center of the first half of the book, and it introduces two useful word ideas: synonyms and connotation.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain what the Word Market sells and what that shows about the city.",
+     "from": "added"
+    },
+    {
+     "text": "Define synonym and connotation, with an example of each.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what the advisers' titles have in common.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here. The two word ideas, synonym and connotation, are genuinely useful in school. A quick game at dinner: pick a word and see how many synonyms the family can find, the way the advisers do.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 3, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Dictionopolis",
+     "def": "**The city of words, where Milo and Tock arrive at last.**\n• Its name comes from dictionary, plus polis, an old Greek word for city.\n• Words here are treated like things you can buy.",
+     "hint": "Dictionary + city.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Word Market",
+     "def": "**A busy outdoor market where stalls sell words, the way a farm market sells fruit.**\n• Shoppers pick out the words they want to use.\n• It turns language into something you can hold.",
+     "hint": "A farmers' market, but the crop is words.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The king's five advisers",
+     "def": "**The Duke of Definition, the Minister of Meaning, the Earl of Essence, the Count of Connotation and the Undersecretary of Understanding.**\n• Every title is about what words mean.\n• Each greets Milo with a different word for the same thing.",
+     "hint": "Five fancy titles, one subject: meaning.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Synonyms",
+     "def": "**Words that mean the same thing, or nearly the same thing.**\n• The advisers never say anything once when they can say it five ways.\n• Hello, greetings and welcome are synonyms.",
+     "hint": "Same meaning, different word.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Connotation",
+     "def": "**The feeling or idea a word carries along with its plain meaning.**\n• Thrifty and stingy both mean careful with money, but only one sounds like a compliment.\n• One adviser is the Count of Connotation.",
+     "hint": "The extra flavor a word carries.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: a word worth buying",
+     "def": "**In Dictionopolis you can buy words.**\n• If you could buy one word, which would you choose?\n• What would you use it for?",
+     "hint": "No wrong answers. Pick a word you like the sound of.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In the market in Dictionopolis, what is sold at the stalls?",
+     "opts": [
+      "Words",
+      "Numbers",
+      "Clocks",
+      "Maps"
+     ],
+     "ans": 0,
+     "hint": "Think about where the city's name comes from.",
+     "steps": [
+      "Dictionopolis is named after the dictionary.",
+      "A dictionary is a book of words.",
+      "The city's market sells what the city is about.",
+      "The stalls sell words."
+     ],
+     "ex": {
+      "main": "**Words.** The city treats words like goods at a market, to be picked out with care.",
+      "tip": "Imagine choosing a word the way you choose an apple."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The five advisers greet Milo, and each one uses a different word for hello. What are those words to one another?",
+     "opts": [
+      "Opposites",
+      "Synonyms",
+      "Homophones",
+      "Numbers"
+     ],
+     "ans": 1,
+     "hint": "They all mean the same thing.",
+     "steps": [
+      "Each adviser says hello in a different way.",
+      "The words are different, but the meaning is the same.",
+      "Words that mean the same thing have a name.",
+      "They are synonyms."
+     ],
+     "ex": {
+      "main": "**Synonyms.** The advisers can never say one word when five will do, which is the joke.",
+      "tip": "Opposites are called antonyms. Synonyms are the reverse: same meaning."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Which of these is NOT one of the king's five advisers Milo meets?",
+     "opts": [
+      "The Minister of Meaning",
+      "The Duke of Definition",
+      "The Baron of Numbers",
+      "The Count of Connotation"
+     ],
+     "ans": 2,
+     "hint": "Every real adviser's title is about words.",
+     "steps": [
+      "The five advisers all have titles about words and meaning.",
+      "Definition, meaning and connotation are all about words.",
+      "Numbers are not about words at all.",
+      "So the Baron of Numbers is not one of them."
+     ],
+     "ex": {
+      "main": "**The Baron of Numbers.** In the city of words, every adviser's title is about what words mean, and numbers have no place.",
+      "tip": "With a NOT question, check each option rather than picking the first that looks odd."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What do all five advisers' titles have in common?",
+     "opts": [
+      "Each one is a kind of number",
+      "Each one is a type of soldier",
+      "Each one is named for a far place",
+      "Each one is about what words mean"
+     ],
+     "ans": 3,
+     "hint": "Look at the last word of each title.",
+     "steps": [
+      "The titles end in Definition, Meaning, Essence, Connotation and Understanding.",
+      "A definition explains what a word means.",
+      "Meaning, essence, connotation and understanding are all about meaning too.",
+      "So each title is about what words mean."
+     ],
+     "ex": {
+      "main": "**Each one is about meaning.** The author picked grand titles and filled them with words about words, which suits the city.",
+      "tip": "When a list in this book seems random, look for what the items share."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What is the connotation of a word?",
+     "opts": [
+      "The feeling a word carries with it",
+      "The way a word is spelled aloud",
+      "The number of letters in a word",
+      "The language a word came from"
+     ],
+     "ans": 0,
+     "hint": "Think of thrifty and stingy.",
+     "steps": [
+      "Thrifty and stingy both mean careful with money.",
+      "But thrifty sounds like praise and stingy sounds like an insult.",
+      "That extra feeling is not the plain meaning.",
+      "It is the connotation."
+     ],
+     "ex": {
+      "main": "**The feeling a word carries.** Two words can share a meaning and still feel very different.",
+      "tip": "The plain meaning of a word is called its denotation."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why might a city sell words at a market the way other towns sell fruit?",
+     "opts": [
+      "Because nobody in the city may speak",
+      "To show words have value and need choosing",
+      "Because the city has run out of food",
+      "To show that words are cheap and easy"
+     ],
+     "ans": 1,
+     "hint": "What do you do with fruit before you buy it?",
+     "steps": [
+      "At a fruit market, you look closely and pick the best.",
+      "Selling words the same way means treating them as valuable.",
+      "It suggests you should choose words carefully.",
+      "So the market shows that words have value and need choosing."
+     ],
+     "ex": {
+      "main": "**Words have value and are worth choosing well.** The market turns an idea into a picture you can see.",
+      "tip": "This book often turns an idea into a real place."
+     }
+    }
+   ]
+  }
+ }
+}

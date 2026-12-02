@@ -1,0 +1,239 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c09": {
+   "id": "unit-ptb-c09",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 9: It's All in How You Look at Things",
+   "srcName": "The Phantom Tollbooth, chapter 9",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 9",
+   "summary": {
+    "text": "Chapter 9 of The Phantom Tollbooth: Milo meets Alec Bings, a boy who floats in the air because in his family people grow downward until their feet reach the ground. Alec can see through things but cannot see what is right in front of him, and the chapter is all about point of view.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The chapter's idea, that how things look depends on where you look from, is one of the most useful ideas in the book, and it applies to people as much as to things.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain why Alec floats and what he can and cannot see.",
+     "from": "added"
+    },
+    {
+     "text": "Define point of view, with an example.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the chapter title's idea and apply it to a new example.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here. The chapter's idea, point of view, is worth talking over, especially the ponder card about what seems normal to one person and strange to another. Only Alec and the point-of-view idea are covered, to keep the review to what the chapter is surely about.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 9, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Alec Bings",
+     "def": "**A boy who floats in the air, because in his family people grow downward.**\n• They start life with their heads at grown-up height.\n• Their feet reach the ground only once they are fully grown.",
+     "hint": "Most people grow up. Alec grows down.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Seeing through things",
+     "def": "**Alec can see through things, but he cannot see what is right in front of him.**\n• A gift and a blind spot in the same boy.\n• To see through someone also means to notice what they are really up to.",
+     "hint": "He sees through walls and misses his own nose.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Point of view",
+     "def": "**The place you look at something from, which changes how it looks.**\n• A crumb is a feast to an ant and a speck to you.\n• It also means the way a person thinks about something.",
+     "hint": "Change where you stand, change what you see.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The chapter title",
+     "def": "**It's All in How You Look at Things: the way something seems depends on how you look at it.**\n• Alec's whole family proves it, by growing the opposite way.\n• What seems normal to you may seem strange to someone else.",
+     "hint": "The title is the lesson.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Ponder: upside down",
+     "def": "**In Alec's family, growing down is normal.**\n• What is something you do that might look strange to someone from somewhere else?\n• What might look strange to you but be normal to them?",
+     "hint": "No wrong answers. Try to see it from both sides.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does Alec Bings float in the air?",
+     "opts": [
+      "In his family, people grow downward",
+      "He is standing on a very tall ladder",
+      "He has learned a spell for flying",
+      "He is too light for his feet to stay down"
+     ],
+     "ans": 0,
+     "hint": "Most people grow up. His family does the opposite.",
+     "steps": [
+      "Most people start small and grow up.",
+      "In Alec's family, people start with their heads at grown-up height.",
+      "They grow downward over time.",
+      "Their feet reach the ground only when they are fully grown."
+     ],
+     "ex": {
+      "main": "**His family grows downward.** He is not floating by magic; he simply has not finished growing down yet.",
+      "tip": "This is the chapter's idea in a single picture: the same thing, seen the other way round."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What can Alec do, and what can he not do?",
+     "opts": [
+      "Fly anywhere he likes, but never come down",
+      "See through things, but not what is in front of him",
+      "Hear every whisper, but never speak a word",
+      "Read any book, but never write a line"
+     ],
+     "ans": 1,
+     "hint": "He has a special kind of sight with a blind spot.",
+     "steps": [
+      "Alec has an unusual gift for seeing.",
+      "He can see through things.",
+      "But he misses what is right in front of him.",
+      "So he sees through things, but not what is right in front of him."
+     ],
+     "ex": {
+      "main": "**He sees through things but misses what is in front of him.** Even a great gift can come with a blind spot.",
+      "tip": "People can be very sharp about some things and miss what is obvious."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "How can the same crumb be a feast and a speck at the same time?",
+     "opts": [
+      "It is only a feast on special days",
+      "It changes size when nobody looks",
+      "It depends on the point of view",
+      "One crumb is fresh and one is stale"
+     ],
+     "ans": 2,
+     "hint": "Think about who is looking at it.",
+     "steps": [
+      "To an ant, a crumb is huge.",
+      "To a person, the same crumb is tiny.",
+      "The crumb has not changed. The one looking has.",
+      "It depends on the point of view."
+     ],
+     "ex": {
+      "main": "**It depends on the point of view.** The thing stays the same; where you look from changes everything.",
+      "tip": "Before deciding something is big, small, strange or normal, ask: compared to whom?"
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "People say they can see through someone. What does that phrase mean?",
+     "opts": [
+      "They are standing very far away from them",
+      "They can see a ghost standing right beside them",
+      "They cannot see the person anywhere at all",
+      "They can tell what the person is really up to"
+     ],
+     "ans": 3,
+     "hint": "Alec sees through things in a real way. People use the phrase in a different way.",
+     "steps": [
+      "Alec can literally see through things.",
+      "People also use the phrase about someone's behavior.",
+      "Seeing through someone means not being fooled by them.",
+      "It means you can tell what they are really up to."
+     ],
+     "ex": {
+      "main": "**You can tell what the person is really up to.** The book gives Alec the literal version of the saying.",
+      "tip": "This is the banquet trick again: a saying made literally true."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does Alec's family, which grows downward, suggest about what seems normal?",
+     "opts": [
+      "Normal depends on where you come from",
+      "Everyone everywhere grows the same way",
+      "Floating is always better than walking",
+      "Strange things should be kept secret"
+     ],
+     "ans": 0,
+     "hint": "To Alec, growing down is ordinary.",
+     "steps": [
+      "To Milo, growing up is normal.",
+      "To Alec, growing down is normal.",
+      "Each thinks his own way is the ordinary one.",
+      "So what counts as normal depends on where you come from."
+     ],
+     "ex": {
+      "main": "**Normal depends on where you come from.** That is the chapter title's idea: it is all in how you look at things.",
+      "tip": "This idea helps with people, not only with crumbs and ants."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The chapter is called It's All in How You Look at Things. Which situation best fits that idea?",
+     "opts": [
+      "A clock shows exactly the same time to everyone",
+      "A hill looks steep to a mouse and small to a horse",
+      "A map can be folded so it fits in a coat pocket",
+      "A car needs a coin before it passes a tollbooth"
+     ],
+     "ans": 1,
+     "hint": "Look for the one where two lookers see the same thing differently.",
+     "steps": [
+      "The title says how something seems depends on how you look at it.",
+      "Most options are just facts that do not change with the viewer.",
+      "One option has two creatures seeing the same hill differently.",
+      "The hill that is steep to a mouse and small to a horse fits the idea."
+     ],
+     "ex": {
+      "main": "**The hill that is steep to a mouse and small to a horse.** The hill is the same; the point of view is not.",
+      "tip": "To test an idea, look for an example where it changes the answer."
+     }
+    }
+   ]
+  }
+ }
+}

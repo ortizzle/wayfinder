@@ -1,0 +1,246 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c07": {
+   "id": "unit-ptb-c07",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 7: The Royal Banquet",
+   "srcName": "The Phantom Tollbooth, chapter 7",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 7",
+   "summary": {
+    "text": "Chapter 7 of The Phantom Tollbooth: Milo attends the royal banquet of King Azaz the Unabridged. The food is whatever the guests say, so they literally eat their words: asking for something light brings plates of light, and a square meal arrives as squares.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This chapter is the clearest example of the book's favorite joke, taking everyday sayings literally. Once you can spot it here, you will catch it everywhere.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain what unabridged means and why it suits the king.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the everyday meanings of eat your words and square meal.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what the banquet's jokes have in common.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. A comic chapter with nothing upsetting in it. It is full of everyday sayings (eat your words, a square meal) that she may not know yet, so they are worth checking. The idea to take away is what it means to take words literally.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 7, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "King Azaz the Unabridged",
+     "def": "**The ruler of Dictionopolis, who loves words above everything, and the host of a grand banquet.**\n• An unabridged dictionary is a complete one, with nothing cut out.\n• So his title says he has every word there is.",
+     "hint": "Unabridged = nothing left out.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "Eating your words",
+     "def": "**At the royal banquet the food is whatever the guests say, so everyone literally eats their words.**\n• In everyday speech, to eat your words means to take back something you said.\n• The book makes the saying come true.",
+     "hint": "Careful what you say. You may have to eat it.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "A light meal",
+     "def": "**When Milo suggests something light to eat, the waiters bring platters of actual light.**\n• Light can mean not heavy, and it can mean brightness.\n• Same word, two meanings, and the banquet picks the wrong one.",
+     "hint": "Light as a feather, or light as a lamp.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "A square meal",
+     "def": "**When a guest asks for a square meal, plates of squares arrive.**\n• A square meal usually means a full, healthy one.\n• The banquet takes it exactly as it is said.",
+     "hint": "Square as in shape, or square as in solid and fair.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Taking things literally",
+     "def": "**Taking words literally means reading them exactly as they say, not the way people usually mean them.**\n• Every banquet joke works this way.\n• Spot one and you can usually spot the rest.",
+     "hint": "Literal = word for word.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: what would you eat?",
+     "def": "**At this banquet, you eat whatever you say.**\n• If your words today were served to you as dinner, what would be on the plate?\n• Would you choose your words differently?",
+     "hint": "No wrong answers. Have fun with it.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "Who hosts the royal banquet?",
+     "opts": [
+      "King Azaz the Unabridged",
+      "Officer Shrift the policeman",
+      "The Whether Man of Expectations",
+      "Faintly Macabre the Which"
+     ],
+     "ans": 0,
+     "hint": "He rules the city of words.",
+     "steps": [
+      "The banquet is held in the palace of Dictionopolis.",
+      "Dictionopolis has a king who loves words.",
+      "His title is the Unabridged.",
+      "The host is King Azaz the Unabridged."
+     ],
+     "ex": {
+      "main": "**King Azaz the Unabridged.** The ruler of the city of words hosts a banquet made of words.",
+      "tip": "His title is itself a joke about dictionaries."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "King Azaz is called the Unabridged. What does that word usually describe?",
+     "opts": [
+      "A bridge that nobody has ever crossed",
+      "A complete dictionary with nothing cut",
+      "A king who has never lost a single war",
+      "A book written for very young readers"
+     ],
+     "ans": 1,
+     "hint": "To abridge something is to shorten it.",
+     "steps": [
+      "To abridge means to shorten.",
+      "Un- means not, so unabridged means not shortened.",
+      "The word is most often used for dictionaries.",
+      "It describes a complete dictionary with nothing cut out."
+     ],
+     "ex": {
+      "main": "**A complete dictionary.** For a king of words, being unabridged means he has every word there is.",
+      "tip": "Ask what un- does to a word: it usually means not."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "In everyday speech, what does it mean to eat your words?",
+     "opts": [
+      "To repeat a word over and over",
+      "To talk with your mouth full",
+      "To take back something you said",
+      "To speak very softly at dinner"
+     ],
+     "ans": 2,
+     "hint": "Imagine having to swallow what you said.",
+     "steps": [
+      "To eat your words is an old saying.",
+      "It describes what happens when you said something that turned out wrong.",
+      "You have to take it back, which feels like swallowing it.",
+      "It means to take back something you said."
+     ],
+     "ex": {
+      "main": "**To take back something you said.** At the banquet, the saying becomes real dinner.",
+      "tip": "This book loves turning sayings into things that really happen."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Milo suggests something light to eat, and the waiters bring plates of actual light. Why is that funny?",
+     "opts": [
+      "Milo asked for darkness by mistake",
+      "Light is the only food the king allows",
+      "The palace has no kitchen and no cook",
+      "Light can mean not heavy, or brightness"
+     ],
+     "ans": 3,
+     "hint": "The word light has more than one meaning.",
+     "steps": [
+      "Milo means a small meal, one that is not heavy.",
+      "But light also means brightness, like a lamp gives off.",
+      "The waiters take the word the other way.",
+      "The joke is that light can mean not heavy, or brightness."
+     ],
+     "ex": {
+      "main": "**Light has two meanings.** Milo meant one, the banquet served the other, and nobody there thinks it is odd.",
+      "tip": "This kind of joke is called a pun: one word, two meanings."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does a square meal usually mean?",
+     "opts": [
+      "A full, satisfying meal",
+      "A meal of only bread",
+      "A small snack between meals",
+      "A meal eaten very fast"
+     ],
+     "ans": 0,
+     "hint": "Square can mean solid and fair, not only a shape.",
+     "steps": [
+      "Square can mean a shape with four equal sides.",
+      "It can also mean solid, proper or fair.",
+      "A square meal is a proper, filling one.",
+      "So it means a full, satisfying meal."
+     ],
+     "ex": {
+      "main": "**A full, satisfying meal.** The banquet serves squares instead, taking the words exactly as they are said.",
+      "tip": "You may hear grown-ups say they need a square meal after a long day."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "What do the jokes at the royal banquet have in common?",
+     "opts": [
+      "They are all about numbers and sums",
+      "They take everyday sayings literally",
+      "They all make fun of Milo's car",
+      "They are all built from rhymes"
+     ],
+     "ans": 1,
+     "hint": "Think about the light meal, the square meal and eating your words.",
+     "steps": [
+      "A light meal arrives as real light.",
+      "A square meal arrives as real squares.",
+      "Guests literally eat their words.",
+      "Each joke takes an everyday saying literally."
+     ],
+     "ex": {
+      "main": "**They take sayings literally.** Once you see the pattern, you can spot the next joke before it lands.",
+      "tip": "Literally means exactly as the words say."
+     }
+    }
+   ]
+  }
+ }
+}

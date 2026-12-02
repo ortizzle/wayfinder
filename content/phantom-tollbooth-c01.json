@@ -1,0 +1,271 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c01": {
+   "id": "unit-ptb-c01",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 7,
+   "title": "The Phantom Tollbooth · Ch. 1: Milo",
+   "srcName": "The Phantom Tollbooth, chapter 1",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 1",
+   "summary": {
+    "text": "Chapter 1 of The Phantom Tollbooth: Milo is bored by everything and sees no point in learning. One afternoon he finds an enormous package in his room holding a tollbooth to put together, with a map, coins and a rule book. He picks Dictionopolis on the map, drives his toy car through the booth, and finds himself on a road in a strange country.",
+    "from": "added"
+   },
+   "why": {
+    "text": "The first chapter sets up the problem the whole book works on: a boy who is bored because he has stopped paying attention. It also shows you how this author writes, with jokes hidden in names.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Describe Milo's mood at the start and explain what causes it.",
+     "from": "added"
+    },
+    {
+     "text": "Retell how Milo gets from his room to the new road, in order.",
+     "from": "added"
+    },
+    {
+     "text": "Take apart the name Dictionopolis and explain what it hints at.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. This chapter is gentle and has nothing upsetting in it. The idea worth a word at dinner is Milo's boredom: he is bored everywhere, which suggests the problem is how he looks at things, not the things themselves. The ponder card is worth coming back to later in the book.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 1, then go through the cards once and take the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Milo",
+     "def": "**A boy who is bored by almost everything and cannot see the point of any of it.**\n• At school he wishes he were out, and once out he wishes he were back in.\n• He thinks trying to learn things is a waste of time.",
+     "hint": "He is not lazy so much as not paying attention to anything.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The package",
+     "def": "**An enormous box that turns up in Milo's room one afternoon, holding a tollbooth he has to put together himself.**\n• It comes with a map, coins for paying tolls, warning signs and a book of rules.\n• Nobody explains who sent it.",
+     "hint": "A present nobody admits to sending.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Tollbooth",
+     "def": "**A booth on a road where drivers pay a small fee, called a toll, before they may go on.**\n• Milo has to drop in a coin before he can drive through his.\n• The title calls it a phantom, a word for something ghostly or not quite real.",
+     "hint": "Pay first, then the road opens.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The map and Dictionopolis",
+     "def": "**The map shows places Milo has never heard of, and he picks Dictionopolis without much of a reason.**\n• Look inside the name and you find the word dictionary.\n• Polis is an old Greek word for city.",
+     "hint": "Dictionary + city.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Through the tollbooth",
+     "def": "**Milo drives through the tollbooth in his own small toy car, and his room disappears behind him.**\n• He finds himself on a road in a strange country.\n• The trip begins only because, for once, he does something.",
+     "hint": "One coin, one small car, one new road.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: what will the trip cost?",
+     "def": "**A tollbooth is a gate you pay to go through.**\n• What might Milo have to 'pay' on this trip, besides a coin?\n• Have you ever been bored somewhere that later turned out to be interesting?",
+     "hint": "No wrong answers. Come back to this one after a few more chapters.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "At the start of the book, how does Milo feel about most things?",
+     "opts": [
+      "Bored, and unable to see the point of them",
+      "Excited, but too busy to try them all",
+      "Scared of anything he has never tried",
+      "Angry that nobody lets him choose"
+     ],
+     "ans": 0,
+     "hint": "Think about what he does when school ends.",
+     "steps": [
+      "The book opens by describing Milo's mood, not his adventures.",
+      "Nothing seems worth doing to him, inside school or out.",
+      "He even thinks learning is a waste of time.",
+      "So the answer is that he is bored and cannot see the point."
+     ],
+     "ex": {
+      "main": "**He is bored and sees no point in anything.** That is the problem the whole trip is set up to work on.",
+      "tip": "A character's problem in chapter 1 is often what the story will try to change."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does Milo find waiting in his room one afternoon?",
+     "opts": [
+      "A letter inviting him to a palace",
+      "A tollbooth he has to put together",
+      "A new bicycle with a note attached",
+      "A box of books from his school"
+     ],
+     "ans": 1,
+     "hint": "It comes in a very large package.",
+     "steps": [
+      "Milo comes home and finds an enormous package in his room.",
+      "Inside are pieces to build, plus a map, coins, signs and a rule book.",
+      "The pieces make a booth where drivers pay to go through.",
+      "It is a tollbooth he has to put together himself."
+     ],
+     "ex": {
+      "main": "**A tollbooth, in pieces.** It arrives with a map and coins, which is everything he needs to set off somewhere.",
+      "tip": "Notice that nothing happens until Milo decides to build it."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does Milo choose Dictionopolis as the place to go?",
+     "opts": [
+      "It is the only city drawn on the map",
+      "His teacher told him he had to visit it",
+      "He has no strong reason, so he picks it",
+      "The rule book says to go there first"
+     ],
+     "ans": 2,
+     "hint": "Remember how much Milo cares about anything at this point.",
+     "steps": [
+      "The map shows many places Milo has never heard of.",
+      "He is not excited about any of them.",
+      "So he picks one without much thought.",
+      "He chooses Dictionopolis for no strong reason at all."
+     ],
+     "ex": {
+      "main": "**He has no real reason.** Even his choice of where to go shows how little he cares, which makes it worth watching whether that changes.",
+      "tip": "Small choices can show a character's mood as clearly as big ones."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The city name Dictionopolis hides a familiar word. Which word, and what does it suggest the city is about?",
+     "opts": [
+      "Dice, so it is probably about playing games",
+      "Dictator, so it is probably ruled harshly",
+      "Direction, so it is probably about maps",
+      "Dictionary, so it is probably about words"
+     ],
+     "ans": 3,
+     "hint": "Cover up the ending and look at the first part of the name.",
+     "steps": [
+      "Split the name: Diction and opolis.",
+      "Polis is an old Greek word for city.",
+      "Diction, the start of the name, is also the start of dictionary.",
+      "A dictionary is full of words, so the city is probably about words."
+     ],
+     "ex": {
+      "main": "**Dictionary, so it is probably a city of words.** The author builds jokes into names, and reading them closely tells you where the story is headed.",
+      "tip": "When a name in this book looks odd, take it apart. It is usually a clue."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "At school Milo wishes he were out, and once out he wishes he were back in. What does that pattern show about him?",
+     "opts": [
+      "Wherever he is, he is not paying attention",
+      "He secretly likes school more than home",
+      "He is worried about missing his friends",
+      "He is trying hard to upset his parents"
+     ],
+     "ans": 0,
+     "hint": "If no place satisfies him, is the problem the place?",
+     "steps": [
+      "Milo is unhappy in school and unhappy out of it.",
+      "If every place bores him, the places are not really the problem.",
+      "The problem is how he looks at wherever he is.",
+      "He is not paying attention to where he is."
+     ],
+     "ex": {
+      "main": "**Wherever he is, he is not really there.** His boredom comes from not noticing, which is something a person can change.",
+      "tip": "When someone is unhappy everywhere, look at the person, not the places."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How does Milo get from his room to the strange new road?",
+     "opts": [
+      "He walks through after reading the rules aloud",
+      "He drives his toy car through after paying a coin",
+      "He falls asleep and wakes up on the road",
+      "He climbs out a window behind the booth"
+     ],
+     "ans": 1,
+     "hint": "He uses one of the coins that came in the box.",
+     "steps": [
+      "Milo builds the tollbooth and chooses a place on the map.",
+      "He gets into his own small toy car.",
+      "He drops a coin in and drives through the booth.",
+      "On the other side, he is on a road in a strange country."
+     ],
+     "ex": {
+      "main": "**He drives his toy car through and pays a coin.** The trip starts with one small action, which is more than Milo has bothered to do in a long time.",
+      "tip": "A toy car that suddenly works is the first hint that this is no ordinary road."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from chapter 1 in order.",
+     "opts": [
+      "Milo comes home from school with nothing he wants to do",
+      "He finds an enormous package waiting in his room",
+      "He builds the tollbooth and picks a place on the map",
+      "He drives through the tollbooth and the room disappears"
+     ],
+     "ans": 0,
+     "hint": "Bored first, then the box, then the building, then the trip.",
+     "steps": [
+      "The chapter starts with Milo coming home bored.",
+      "Then he finds the package in his room.",
+      "He puts the tollbooth together and chooses Dictionopolis.",
+      "Last, he drives through and finds himself somewhere new."
+     ],
+     "ex": {
+      "main": "**Bored, package, building, drive.** The chapter moves from doing nothing to doing something, one step at a time.",
+      "tip": "Putting events in order is a quick way to check you followed the chapter."
+     }
+    }
+   ]
+  }
+ }
+}

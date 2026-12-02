@@ -1,0 +1,246 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c04": {
+   "id": "unit-ptb-c04",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 6,
+   "title": "The Phantom Tollbooth · Ch. 4: Confusion in the Market Place",
+   "srcName": "The Phantom Tollbooth, chapter 4",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 4",
+   "summary": {
+    "text": "Chapter 4 of The Phantom Tollbooth: in the Word Market, Milo meets the Spelling Bee, a bee who can spell any word, and the Humbug, a boastful beetle-like bug. The two take an instant dislike to each other, start to fight, and crash into the stalls, spilling words everywhere.",
+    "from": "added"
+   },
+   "why": {
+    "text": "Two new characters arrive who will matter a great deal, and both of their names are jokes with real meanings. The chapter also asks a good question: what is the difference between knowing something and showing off?",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain the joke in the name Spelling Bee.",
+     "from": "added"
+    },
+    {
+     "text": "Define humbug and balderdash, and explain why the Humbug's name suits him.",
+     "from": "added"
+    },
+    {
+     "text": "Explain what causes the confusion in the market.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here; the fight is slapstick. The thing to know is that humbug and balderdash are real old English words, both meaning nonsense, and they tell you what to expect from the Humbug. The ponder card, about knowing versus showing off, is a good one to talk over.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 4, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "The Spelling Bee",
+     "def": "**A large bee who can spell any word, and who spells many of the words he says.**\n• His name is a pun, since a spelling bee is also a spelling contest.\n• He is very proud of his spelling.",
+     "hint": "A bee that spells, at a spelling bee.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Humbug",
+     "def": "**A large, beetle-like bug who boasts and talks big but knows much less than he claims.**\n• He likes to brush off other people's ideas as nonsense.\n• He and the Spelling Bee take an instant dislike to each other.",
+     "hint": "All buzz, very little honey.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "Humbug, the word",
+     "def": "**An old English word for nonsense, or for someone who is a fake.**\n• It was a real word long before this book.\n• The character's name tells you what to expect from him.",
+     "hint": "A name that warns you.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "Balderdash",
+     "def": "**Nonsense.**\n• The Humbug's favorite way to dismiss what someone else says.\n• Using it is a way to sound clever without giving a reason.",
+     "hint": "Balderdash is a fancy way to say rubbish.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "The confusion",
+     "def": "**The Humbug and the Spelling Bee quarrel, fight, and crash into the market stalls.**\n• Words spill everywhere and get mixed up.\n• That mess is the confusion in the chapter title.",
+     "hint": "Two show-offs, one wrecked market.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Ponder: knowing or showing off?",
+     "def": "**The Spelling Bee knows a lot and says so. The Humbug knows little and says even more.**\n• How can you tell when someone really knows something?\n• Is it possible to know a lot and still be annoying about it?",
+     "hint": "No wrong answers. Think of what each one does, not just what they say.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What can the Spelling Bee do?",
+     "opts": [
+      "Spell any word",
+      "Count any number",
+      "Sing any song",
+      "Fly to any city"
+     ],
+     "ans": 0,
+     "hint": "The answer is in his name.",
+     "steps": [
+      "His name is the Spelling Bee.",
+      "He is proud of one skill above all.",
+      "He spells words out as he talks.",
+      "He can spell any word."
+     ],
+     "ex": {
+      "main": "**He can spell any word.** It is the one thing he is proudest of.",
+      "tip": "His name tells you his talent, which is often true of names in this book."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "The Spelling Bee is an actual bee. Why is that a joke?",
+     "opts": [
+      "Bees make honey and he talks very sweetly",
+      "A spelling bee is also a spelling contest",
+      "Bees sting, and he is mean to everyone",
+      "Bees live in hives, and he lives in a library"
+     ],
+     "ans": 1,
+     "hint": "Think of a school event where students spell words aloud.",
+     "steps": [
+      "At many schools, students compete in a spelling bee.",
+      "In that phrase, bee means a contest, not an insect.",
+      "The book makes the bee a real insect who spells.",
+      "So the joke is that a spelling bee is also a spelling contest."
+     ],
+     "ex": {
+      "main": "**A spelling bee is also a contest.** The book takes a phrase and makes it literally true, a trick it uses again and again.",
+      "tip": "When a character is named after a phrase, ask what the phrase usually means."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Long before this book, humbug was a real English word. What does it mean?",
+     "opts": [
+      "A shy and very quiet kind of beetle",
+      "A small insect that hums as it flies",
+      "Nonsense, or a person who is a fake",
+      "A loyal friend who never lets you down"
+     ],
+     "ans": 2,
+     "hint": "Think about how the Humbug talks.",
+     "steps": [
+      "The Humbug boasts and talks big.",
+      "Much of what he says turns out to be empty.",
+      "The old word humbug fits that exactly.",
+      "It means nonsense, or a person who is a fake."
+     ],
+     "ex": {
+      "main": "**Nonsense, or a fake.** His name is a warning about him, if you know the word.",
+      "tip": "Authors often choose character names that hint at what the character is like."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does the name Humbug suit the character?",
+     "opts": [
+      "He is the best speller in Dictionopolis",
+      "He hums to himself when he gets nervous",
+      "He is the smallest creature in the market",
+      "He acts important but says little of value"
+     ],
+     "ans": 3,
+     "hint": "Compare what he says with what he knows.",
+     "steps": [
+      "A humbug is a fake, or a source of nonsense.",
+      "The Humbug talks big and boasts.",
+      "But his words carry little real knowledge.",
+      "So he acts important but says little of value."
+     ],
+     "ex": {
+      "main": "**He acts important but says little of value.** His name and his behavior match, which makes him easy to read.",
+      "tip": "Keep an eye on whether the Humbug's actions ever match his talk."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "What causes the confusion in the market?",
+     "opts": [
+      "The Humbug and the Spelling Bee fight",
+      "A sudden storm blows the stalls over",
+      "The king closes the market without warning",
+      "Milo crashes his car into a cart"
+     ],
+     "ans": 0,
+     "hint": "Two characters cannot stand each other.",
+     "steps": [
+      "The Spelling Bee and the Humbug take an instant dislike to each other.",
+      "Their argument turns into a real fight.",
+      "They crash into the stalls, and words spill everywhere.",
+      "The fight between them causes the confusion."
+     ],
+     "ex": {
+      "main": "**The Humbug and the Spelling Bee fight.** Two show-offs trying to beat each other wreck the market for everyone.",
+      "tip": "Arguments in this book tend to make a mess for people who had nothing to do with them."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "The Humbug likes to call things balderdash. What does balderdash mean?",
+     "opts": [
+      "Wonderful",
+      "Nonsense",
+      "Dangerous",
+      "Delicious"
+     ],
+     "ans": 1,
+     "hint": "It is how he dismisses other people's ideas.",
+     "steps": [
+      "The Humbug says balderdash when he disagrees.",
+      "He uses it to brush an idea aside.",
+      "To brush something aside, you call it silly or untrue.",
+      "Balderdash means nonsense."
+     ],
+     "ex": {
+      "main": "**Nonsense.** It sounds clever, but it is just a way of dismissing someone without a reason.",
+      "tip": "Calling something nonsense is not the same as showing it is wrong."
+     }
+    }
+   ]
+  }
+ }
+}

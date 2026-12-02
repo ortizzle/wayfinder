@@ -1,0 +1,303 @@
+{
+ "v": 4,
+ "records": {
+  "unit-ptb-c02": {
+   "id": "unit-ptb-c02",
+   "type": "unit",
+   "updatedAt": 1796223316811,
+   "classId": "english",
+   "quarter": 2,
+   "status": "draft",
+   "book": true,
+   "libv": 1,
+   "round": 8,
+   "title": "The Phantom Tollbooth · Ch. 2: Beyond Expectations",
+   "srcName": "The Phantom Tollbooth, chapter 2",
+   "source": "The Phantom Tollbooth (Norton Juster), chapter review — chapter 2",
+   "summary": {
+    "text": "Chapter 2 of The Phantom Tollbooth: Milo reaches Expectations and meets the Whether Man, who talks in circles. Driving on without paying attention, Milo drifts into the Doldrums, a gray place where the Lethargarians do nothing and thinking is against the law. Tock, a watchdog with a clock in his body, arrives and shows him the way out: start thinking.",
+    "from": "added"
+   },
+   "why": {
+    "text": "This is where the book's main joke starts working: words that sound alike or carry two meanings. It also gives Milo his first real lesson, that not thinking gets you stuck.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Explain the jokes in the names Whether Man and watchdog.",
+     "from": "added"
+    },
+    {
+     "text": "Explain how Milo gets into the Doldrums and how he gets out.",
+     "from": "added"
+    },
+    {
+     "text": "Explain the two meanings of the chapter title.",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the novel itself: there is no class material for The Phantom Tollbooth in Drive, so every card and question is a study suggestion, written in plain words and paraphrased rather than quoted. It stops at the end of this chapter and gives away nothing later, so it is safe to approve once she has read this far. Nothing upsetting here. The idea most worth talking about is the Doldrums: Milo gets stuck by not thinking and gets out by thinking. The puns (whether and weather, watchdog, killing time) are the main thing to get used to, since the rest of the book is built from them.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read chapter 2, then the cards once and the quiz.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Expectations",
+     "def": "**The first place Milo reaches: the place you always pass through before you get where you are going.**\n• It is a pun, because you always have expectations before anything happens.\n• Some people, he is told, never get beyond it.",
+     "hint": "You expect things before they happen.",
+     "from": "added"
+    },
+    {
+     "id": "c1",
+     "term": "The Whether Man",
+     "def": "**A chatty man who cares more about WHETHER there will be weather than about what the weather will be.**\n• Whether and weather sound alike but mean different things.\n• He talks in circles and is no real help with directions.",
+     "hint": "Not the weather man. The whether man.",
+     "from": "added"
+    },
+    {
+     "id": "c2",
+     "term": "The Doldrums",
+     "def": "**A gray, dull place where nothing ever happens and thinking is against the law.**\n• Milo drifts in because he stops paying attention.\n• In everyday speech, being in the doldrums means feeling stuck and low.",
+     "hint": "Dull, slow, stuck.",
+     "from": "added"
+    },
+    {
+     "id": "c3",
+     "term": "The Lethargarians",
+     "def": "**Small creatures who live in the Doldrums and spend every day doing nothing, on a careful schedule.**\n• They nap, daydream and put things off.\n• Their name comes from lethargy, which means having no energy.",
+     "hint": "Lethargy + -arian: people of no energy.",
+     "from": "added"
+    },
+    {
+     "id": "c4",
+     "term": "Tock the watchdog",
+     "def": "**A dog with a large alarm clock built into his body, who comes to get Milo out of the Doldrums.**\n• Most watchdogs guard a house. Tock guards time, like a watch.\n• He is upset to hear Milo say he is killing time.",
+     "hint": "A watch + a dog.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "The way out",
+     "def": "**Milo gets out of the Doldrums by starting to think again.**\n• He got in by not thinking, so thinking is the way out.\n• As soon as he thinks, the car starts to move.",
+     "hint": "Stop thinking, get stuck. Start thinking, get going.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Ponder: your own Doldrums",
+     "def": "**Everyone drifts into the Doldrums sometimes.**\n• When does your mind go gray and stop noticing things?\n• What gets you thinking again?",
+     "hint": "No wrong answers. Think of a real afternoon.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "What does the Whether Man care about most?",
+     "opts": [
+      "If there will be any weather at all",
+      "Exactly how hot tomorrow will be",
+      "Which road leads to the nearest city",
+      "Who is allowed to enter the town"
+     ],
+     "ans": 0,
+     "hint": "His name sounds like weather, but it is spelled differently.",
+     "steps": [
+      "Say his title out loud: it sounds like weather man.",
+      "But it is spelled whether, as in whether or not.",
+      "So he is less interested in rain or sun than in whether there will be weather.",
+      "He cares most about if there will be any weather at all."
+     ],
+     "ex": {
+      "main": "**If there will be weather at all.** The joke is two words that sound the same with different meanings, which is called a homophone.",
+      "tip": "Whether and weather are homophones. Watch for more of them in this book."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Why does Milo end up in the Doldrums?",
+     "opts": [
+      "He follows a sign promising a shortcut",
+      "He stops paying attention and drifts off",
+      "The Whether Man sends him there on purpose",
+      "His car runs out of fuel at the border"
+     ],
+     "ans": 1,
+     "hint": "Think about what is against the law there.",
+     "steps": [
+      "After leaving the Whether Man, Milo keeps driving.",
+      "His mind wanders and he stops noticing where he is going.",
+      "That is how he ends up somewhere gray and dull.",
+      "He got there by not paying attention."
+     ],
+     "ex": {
+      "main": "**He stops paying attention.** The Doldrums are what happens when you stop thinking, so drifting in that way fits the place exactly.",
+      "tip": "The way a character gets into trouble often tells you how they will get out of it."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "added",
+     "kind": "mc",
+     "q": "In the Doldrums, which of these is against the law?",
+     "opts": [
+      "Singing",
+      "Running",
+      "Thinking",
+      "Sleeping"
+     ],
+     "ans": 2,
+     "hint": "It is exactly what Milo needs to do to leave.",
+     "steps": [
+      "The Doldrums are a place where nothing ever happens.",
+      "The Lethargarians spend their days doing nothing.",
+      "Doing nothing is easiest if nobody uses their mind.",
+      "So thinking is against the law."
+     ],
+     "ex": {
+      "main": "**Thinking.** A place built on doing nothing has to forbid the one thing that gets you moving.",
+      "tip": "Sleeping is not banned at all. Napping is part of the Lethargarians' day."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "Tock is called a watchdog. What makes that name a joke?",
+     "opts": [
+      "He watches the sky and warns of storms",
+      "He guards a gate and barks at visitors",
+      "He watches over a farmer's sheep",
+      "He has a clock in him and guards time"
+     ],
+     "ans": 3,
+     "hint": "What do you wear on your wrist to tell the time?",
+     "steps": [
+      "A watchdog is usually a dog that guards a house.",
+      "A watch is also something that tells the time.",
+      "Tock has a large clock built into his body.",
+      "So he is a watch-dog in both senses: he guards time."
+     ],
+     "ex": {
+      "main": "**He has a clock and guards time.** One word, two meanings, and the author uses both at once.",
+      "tip": "This book is full of words with two meanings at the same time."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "When Milo says he is 'killing time,' Tock is upset. Why does that phrase bother him?",
+     "opts": [
+      "To him, time is precious and wasting it is bad",
+      "He thinks Milo is planning to hurt somebody",
+      "He is late and has no time to talk",
+      "He does not understand the words Milo used"
+     ],
+     "ans": 0,
+     "hint": "Tock's whole job is guarding something.",
+     "steps": [
+      "Killing time is an everyday phrase for passing time with nothing to do.",
+      "Tock is a watchdog whose job is looking after time.",
+      "To him, time is valuable, so wasting it is bad enough.",
+      "Killing it sounds even worse to a dog who guards it."
+     ],
+     "ex": {
+      "main": "**Time matters to him, and wasting it is bad enough.** The book takes an everyday phrase at its word, and suddenly it sounds terrible.",
+      "tip": "Try saying other time phrases, like 'spending time,' and notice what they suggest."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "added",
+     "kind": "mc",
+     "q": "How do Milo and Tock get out of the Doldrums?",
+     "opts": [
+      "Tock pulls the car out with a long rope",
+      "Milo starts to think, and the car moves",
+      "The Lethargarians push them out of town",
+      "They wait until the gray fog lifts"
+     ],
+     "ans": 1,
+     "hint": "He got in by doing the opposite.",
+     "steps": [
+      "Milo drifted into the Doldrums by not thinking.",
+      "Tock tells him the way out must be the opposite.",
+      "Milo starts to think about all sorts of things.",
+      "As he does, the car begins to move again."
+     ],
+     "ex": {
+      "main": "**Milo starts thinking, and the car moves.** If not thinking got him stuck, thinking is what gets him unstuck.",
+      "tip": "This idea will be useful far outside this book."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "The chapter is called Beyond Expectations. What two meanings can that title have?",
+     "opts": [
+      "A road sign, and the name of a song",
+      "Past the town, and far behind schedule",
+      "Past the town, and better than anyone hoped",
+      "A place on the map, and a type of weather"
+     ],
+     "ans": 2,
+     "hint": "One meaning is about a place. The other is an everyday saying.",
+     "steps": [
+      "Expectations is the name of the first place Milo visits.",
+      "Going beyond it means driving past it.",
+      "In everyday speech, beyond expectations means better than anyone hoped.",
+      "So the title means both at once."
+     ],
+     "ex": {
+      "main": "**Past the town, and better than hoped.** The title is a pun, the same kind of joke as Whether and watchdog.",
+      "tip": "Read every chapter title in this book twice. Most of them are puns."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "added",
+     "kind": "order",
+     "q": "Put these events from chapter 2 in order.",
+     "opts": [
+      "Milo meets the Whether Man in Expectations",
+      "Milo drifts into a gray, dull place",
+      "Tock arrives and tells Milo off",
+      "Milo starts thinking and the car moves"
+     ],
+     "ans": 0,
+     "hint": "Town, then the gray place, then the dog, then the way out.",
+     "steps": [
+      "First Milo reaches Expectations and meets the Whether Man.",
+      "Then his mind drifts and he ends up in the Doldrums.",
+      "Tock arrives, upset that Milo is killing time.",
+      "Milo starts to think, and they get moving again."
+     ],
+     "ex": {
+      "main": "**Whether Man, Doldrums, Tock, thinking.** Milo gets stuck by not thinking and unstuck by thinking.",
+      "tip": "Notice that Milo needs help from Tock, but does the thinking himself."
+     }
+    }
+   ]
+  }
+ }
+}
