@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v209 · Clearer graph labels';
+const APP_VERSION = 'v210 · Paced past the holidays';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -12884,7 +12884,9 @@ function releaseDates(n, pace){
     if(pace==='now'){ out.push(null); continue; }
     out.push(d);
     if(pace==='week') d = AZ.shift(d,7);
-    else { let g=0; do { d = AZ.shift(d,1); g++; } while(!schoolDay(d) && g<14); }
+    /* The guard is a runaway stop, not a horizon: Winter Break plus its two
+       weekends is 17 days, and a 14-day cap released a lesson on New Year's Day. */
+    else { let g=0; do { d = AZ.shift(d,1); g++; } while(!schoolDay(d) && g<60); }
   }
   return out;
 }

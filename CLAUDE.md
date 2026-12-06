@@ -2087,6 +2087,15 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Paced releases skip the whole of Winter Break (v210 / Ad Astra v224, engine)
+
+`releaseDates()` walks forward to the next school day for the "one a school
+day" pace, with a guard against a runaway loop. The guard was 14 days, and
+Winter Break plus its two weekends is 17, so a lesson paced across the break
+was released on New Year's Day, a closed day. The guard is now 60 days: a
+runaway stop, not a horizon. `test_bulkapprove.js`'s "no paced release lands
+on a day off" check caught it once the calendar reached December.
+
 ### Graph labels over the curve (v209 / Ad Astra v223, engine)
 
 `renderGraph()` now draws axis tick labels AFTER the series, with a
