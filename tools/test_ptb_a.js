@@ -67,7 +67,7 @@ const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
      raw.every(u => u.book === true && u.libv === 1 && u.quarter === 2 && u.order === undefined
        && u.round === u.questions.length), raw.map(u => [u.book, u.libv, u.quarter, u.order, u.round]));
   ck('updatedAt stamped in the past, never ahead',
-     raw.every(u => u.updatedAt < now - 3600e3 && u.updatedAt > now - 24*3600e3), raw.map(u => u.updatedAt));
+     raw.every(u => u.updatedAt < now - 3600e3), raw.map(u => u.updatedAt));
   ck('short: 5–7 cards and 6–8 questions per chapter',
      raw.every(u => u.cards.length >= 5 && u.cards.length <= 7 && u.questions.length >= 6 && u.questions.length <= 8),
      raw.map(u => [u.cards.length, u.questions.length]));

@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v210 · Paced past the holidays';
+const APP_VERSION = 'v211 · The week of 12/7';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -2035,10 +2035,21 @@ const CAL = {
     {start:'2026-12-17', name:'Spirit Week · Tinsel Thursday', icon:'✨', kind:'dress', note:'Add some sparkle and shine to your outfit.'},
     {start:'2026-12-18', name:'Spirit Week · Flannel Friday', icon:'🪵', kind:'dress', note:'Break out your favorite flannel gear.'},
     {start:'2026-12-16', name:'SHINE lunch', icon:'🍱', kind:'community'},
+    /* 4th Grade Newsletter and Cub Hub of 12/4: the Hydrosphere study guide
+       comes home 12/11; lost and found is donated 12/17; 12/18's 3rd/4th
+       dismissal is 11:40 with the class holiday party; report cards 1/8; and
+       Spotlight Spectacular is a daytime show, fourth grade at 1:15 PM,
+       holding both the semester awards and the Musical Theatre concert. */
+    {start:'2026-12-11', name:'Hydrosphere study guide handed out', icon:'💧', kind:'note', classId:'science',
+     note:'For the Hydrosphere test: Earth\u2019s water, water use and fresh water, and the water cycle.'},
+    {start:'2026-12-17', name:'Lost and found donated', icon:'🧥', kind:'note',
+     note:'Anything still in the lost and found after today is given away. Missing a jacket or a bottle? Check before then.'},
     {start:'2026-12-18', name:'Early release — last day before Winter Break', icon:'🕑', kind:'early', early:true,
-     note:'No Late Bird.'},
-    {start:'2027-01-15', name:'Spotlight Spectacular', icon:'🎭', kind:'celebration', note:'Performance night.'},
-    {start:'2027-01-15', name:'Semester 1 Award Assembly', icon:'🏅', kind:'celebration', note:'Kindergarten through 4th.'},
+     dismiss:'11:40 AM', note:'No Late Bird. Class holiday party today.'},
+    {start:'2027-01-08', name:'Quarter 2 report cards', icon:'📊', kind:'note'},
+    {start:'2027-01-15', name:'Spotlight Spectacular', icon:'🎭', kind:'celebration',
+     note:'Fourth grade at 1:15 PM in the MPR: the semester awards and your Musical Theatre concert, together.'},
+    {start:'2027-01-15', name:'Semester 1 Award Assembly', icon:'🏅', kind:'celebration', note:'Part of Spotlight Spectacular.'},
     {start:'2027-01-22', name:'Multi-Cultural Festival', icon:'🌍', kind:'community', note:'6:00–7:30 PM.'},
     {start:'2027-02-03', name:'Early release — Professional Development', icon:'🕑', kind:'early', early:true},
     {start:'2027-02-19', name:'Night Under the Big Top', icon:'🎪', kind:'community', note:'6:00–7:30 PM.'},
@@ -3587,7 +3598,20 @@ const SUGGESTED_ASSESS = [
   {id:'sg-sci-2026-12-03', classId:'science', kind:'test',
    title:'Science test · Atmosphere', date:'2026-12-03'},
   {id:'sg-sci-2026-12-15', classId:'science', kind:'test',
-   title:'Science test · Hydrosphere (water on Earth and the water cycle)', date:'2026-12-15'}
+   title:'Science test · Hydrosphere (water on Earth and the water cycle)', date:'2026-12-15'},
+  /* 4th Grade Newsletter of 12/4, Upcoming Assessments box, all dated
+     outright. Scope from the same issue's class news: the math test is
+     Unit 6 (dividing decimals, lessons 6-1 to 6-5); Writing's grammar quiz
+     is predicate adjectives, predicate nouns and degrees of adjectives; the
+     How To essay's final draft counts as a test grade. */
+  {id:'sg-eng-2026-12-08', classId:'english', kind:'quiz',
+   title:'English quiz · Figurative language', date:'2026-12-08'},
+  {id:'sg-math-2026-12-11', classId:'math', kind:'test',
+   title:'Math test · Unit 6, dividing decimals', date:'2026-12-11'},
+  {id:'sg-wri-2026-12-11-gram', classId:'writing', kind:'quiz',
+   title:'Grammar quiz · Predicate adjectives, predicate nouns and degrees of adjectives', date:'2026-12-11'},
+  {id:'sg-wri-2026-12-11-essay', classId:'writing', kind:'test',
+   title:'How To essay · final draft (a test grade)', date:'2026-12-11'}
 ];
 
 /* Mission Control reads the sibling app's gist, read-only — never merged,

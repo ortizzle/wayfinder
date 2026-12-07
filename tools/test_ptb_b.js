@@ -58,7 +58,7 @@ const FIRST_EVENT = {
       && u.round === u.questions.length
       && u.cards.length >= 5 && u.cards.length <= 7
       && u.questions.length >= 6 && u.questions.length <= 8
-      && u.updatedAt < Date.now() - 2 * 3600e3 && u.updatedAt > Date.now() - 48 * 3600e3;
+      && u.updatedAt < Date.now() - 2 * 3600e3;
     if (!ok) shapeBad.push(n);
   }
   ck('all ten: id, title, english, draft, book, libv 1, quarter 2, no order, round = questions, 5–7 cards, 6–8 questions, stamped in the past', !shapeBad.length, shapeBad);

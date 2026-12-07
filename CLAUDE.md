@@ -2087,6 +2087,52 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### The newsletter and Cub Hub of 12/4 (v211)
+
+Chris: *"I updated newsletters for River."* Both files read through text
+layers.
+
+**`SUGGESTED_ASSESS`**, all dated outright in the issue's Upcoming
+Assessments box, with scope from its class news:
+
+| id | title |
+|---|---|
+| `sg-eng-2026-12-08` | English quiz · Figurative language |
+| `sg-math-2026-12-11` | Math test · Unit 6, dividing decimals |
+| `sg-wri-2026-12-11-gram` | Grammar quiz · Predicate adjectives, predicate nouns and degrees of adjectives |
+| `sg-wri-2026-12-11-essay` | How To essay · final draft (a test grade) |
+
+The Hydrosphere test keeps its 12/15 date from the 11/18 science update;
+this issue says only that its study guide comes home Friday 12/11.
+
+**`CAL.events`:**
+
+- Hydrosphere study guide handed out, 12/11, a Science note
+- Lost and found donated, 12/17
+- 12/18's early release now carries `dismiss:'11:40 AM'` (the 3rd/4th grade
+  time) and the class holiday party, so the day card stops saying the time is
+  not published
+- Quarter 2 report cards, 1/8
+- Spotlight Spectacular is a daytime show, not a "performance night": fourth
+  grade at 1:15 PM in the MPR, holding both the semester awards and the
+  Musical Theatre concert. The award-assembly row now says it is part of it.
+
+Student hours are unchanged. The Winter Spirit Days were already in from
+v206. Left out: the Boosters holiday cash drive and the teacher-fund donor
+list.
+
+**Content gaps, reported rather than built:** nothing for figurative language
+(the quiz is 12/8) or for predicate adjectives and nouns; Unit 6 has Lessons
+2–4 but no 6-1 or 6-5 pages; the new `Unit 4 - Hydrosphere` Drive folder is
+empty.
+
+`tools/test_newsletter_1204.js` (15 assertions) points the clock at Monday
+12/7 and pins each row by id, the study guide reaching Coming up, the 11:40
+dismissal, one 12/18 row, report cards, and the 1:15 PM show. Three older
+tests (`test_ptb_a`, `test_ptb_b`, `test_unit6_shelf`) had an upper bound on
+`updatedAt` that rotted with the calendar, the `test_eng_grammar` trap; the
+bound is gone.
+
 ### Paced releases skip the whole of Winter Break (v210 / Ad Astra v224, engine)
 
 `releaseDates()` walks forward to the next school day for the "one a school

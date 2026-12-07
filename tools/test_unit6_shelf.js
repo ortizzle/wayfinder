@@ -26,7 +26,7 @@ const PORT = process.argv[2] || 8412;
     for (const n of N) {
       const j = await (await fetch(`./content/math-u6-l${n}.json`, {cache:'no-store'})).json();
       const u = j.records['unit-m6u'+n];
-      r.push({n, hasStatus: 'status' in u, libv: u.libv, past: u.updatedAt < Date.now() - 3600e3 && u.updatedAt > Date.now() - 86400e3});
+      r.push({n, hasStatus: 'status' in u, libv: u.libv, past: u.updatedAt < Date.now() - 3600e3});
     }
     return r;
   }, NEW);
