@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v211 · The week of 12/7';
+const APP_VERSION = 'v212 · Vocab and fixers';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -2044,6 +2044,9 @@ const CAL = {
      note:'For the Hydrosphere test: Earth\u2019s water, water use and fresh water, and the water cycle.'},
     {start:'2026-12-17', name:'Lost and found donated', icon:'🧥', kind:'note',
      note:'Anything still in the lost and found after today is given away. Missing a jacket or a bottle? Check before then.'},
+    /* English & Writing teacher's note of 12/10. */
+    {start:'2026-12-17', name:'Grammar quiz fixers due', icon:'✏️', kind:'note', classId:'writing',
+     note:'Last day to turn in a fixer for any Quarter 2 grammar quiz.'},
     {start:'2026-12-18', name:'Early release — last day before Winter Break', icon:'🕑', kind:'early', early:true,
      dismiss:'11:40 AM', note:'No Late Bird. Class holiday party today.'},
     {start:'2027-01-08', name:'Quarter 2 report cards', icon:'📊', kind:'note'},
@@ -3611,7 +3614,13 @@ const SUGGESTED_ASSESS = [
   {id:'sg-wri-2026-12-11-gram', classId:'writing', kind:'quiz',
    title:'Grammar quiz · Predicate adjectives, predicate nouns and degrees of adjectives', date:'2026-12-11'},
   {id:'sg-wri-2026-12-11-essay', classId:'writing', kind:'test',
-   title:'How To essay · final draft (a test grade)', date:'2026-12-11'}
+   title:'How To essay · final draft (a test grade)', date:'2026-12-11'},
+  /* English & Writing teacher's note of 12/10: the 12/11 essay and grammar
+     quiz confirmed as Writing's last Quarter 2 assessments; a Unit 6
+     vocabulary QUIZ on 12/16 is English's last. The Unit 6 vocabulary TEST
+     comes after Winter Break, with no date yet, so it has no row. */
+  {id:'sg-eng-2026-12-16', classId:'english', kind:'quiz',
+   title:'Vocabulary quiz · Wordly Wise Unit 6', date:'2026-12-16'}
 ];
 
 /* Mission Control reads the sibling app's gist, read-only — never merged,

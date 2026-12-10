@@ -2087,6 +2087,38 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### The English & Writing note of 12/10 (v212)
+
+Chris forwarded the English & Writing teacher's note of 12/10: *"Let's update
+with this information."*
+
+- **12/11 is confirmed** as Writing's last Quarter 2 assessments: the How To
+  essay's final draft and the grammar quiz. Both rows were already in
+  `SUGGESTED_ASSESS` from the 12/4 newsletter, so they were not changed. The
+  note names only predicate adjectives and nouns; the newsletter also listed
+  degrees of adjectives, so that title still includes them.
+- **New `SUGGESTED_ASSESS` row:** `sg-eng-2026-12-16`, Vocabulary quiz ·
+  Wordly Wise Unit 6, Wednesday 12/16. This is English's last Quarter 2
+  assessment.
+- **No row for the Unit 6 vocabulary TEST.** The note says only "following
+  Winter Break", so there is no date to put on it.
+- **New `CAL.events` row:** "Grammar quiz fixers due", Thursday 12/17, a
+  Writing note. It is the last day to turn in a fixer for any Quarter 2 grammar
+  quiz.
+- **Left out:** the late-essay penalty (a grade fact) and the teacher's name.
+- **Content gap:** the app has Wordly Wise Lessons 1–5 only. No Lesson 6 word
+  list was found in Drive (a search for "Lesson 6"/"Unit 6" since 11/15 found
+  only the math folder).
+
+`tools/test_teacher_1210.js` (11 assertions) points the clock at Monday 12/14.
+It pins:
+
+- the 12/16 quiz and its weekday
+- the 12/11 rows still listed
+- the fixer deadline as a one-day Writing note that reaches Coming up
+- no row for the undated test
+- a sweep for a name, a percentage or the late penalty
+
 ### The newsletter and Cub Hub of 12/4 (v211)
 
 Chris: *"I updated newsletters for River."* Both files read through text
