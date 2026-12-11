@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v215 · Live means live';
+const APP_VERSION = 'v216 · Study Menu';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -2044,6 +2044,12 @@ const CAL = {
      note:'For the Hydrosphere test: Earth\u2019s water, water use and fresh water, and the water cycle.'},
     {start:'2026-12-17', name:'Lost and found donated', icon:'🧥', kind:'note',
      note:'Anything still in the lost and found after today is given away. Missing a jacket or a bottle? Check before then.'},
+    /* History teacher's note of 12/11. A Study Menu replaces a study guide
+       for this quiz: homework that pairs a topic she feels unsure about with a
+       study strategy, signed by a grown-up, due the day of the quiz. The class
+       works a review sheet together on Monday and has two review days. */
+    {start:'2026-12-16', name:'Colonial America Study Menu due', icon:'📜', kind:'note', classId:'history',
+     note:'Due the day of the Colonial America quiz. Pick a topic you feel unsure about, pair it with a study strategy, and get a grown-up to sign it. Class works a review sheet together on Monday, with two review days before the quiz.'},
     /* English & Writing teacher's note of 12/10. */
     {start:'2026-12-17', name:'Grammar quiz fixers due', icon:'✏️', kind:'note', classId:'writing',
      note:'Last day to turn in a fixer for any Quarter 2 grammar quiz.'},
@@ -3620,7 +3626,12 @@ const SUGGESTED_ASSESS = [
      vocabulary QUIZ on 12/16 is English's last. The Unit 6 vocabulary TEST
      comes after Winter Break, with no date yet, so it has no row. */
   {id:'sg-eng-2026-12-16', classId:'english', kind:'quiz',
-   title:'Vocabulary quiz · Wordly Wise Unit 6', date:'2026-12-16'}
+   title:'Vocabulary quiz · Wordly Wise Unit 6', date:'2026-12-16'},
+  /* History teacher's note of 12/11: the Colonial America quiz is Wednesday
+     12/16. Its Study Menu (homework, a grown-up signs it) is due the same
+     day; that lives in CAL.events. The Unit 8 shelf covers the material. */
+  {id:'sg-hist-2026-12-16', classId:'history', kind:'quiz',
+   title:'History quiz · Colonial America', date:'2026-12-16'}
 ];
 
 /* Mission Control reads the sibling app's gist, read-only — never merged,

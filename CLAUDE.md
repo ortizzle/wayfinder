@@ -2087,6 +2087,31 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### The History teacher's note of 12/11: the Study Menu (v216)
+
+Chris pasted the History teacher's note of 12/11. The Colonial America quiz is
+**Wednesday 12/16**, and in place of a study guide the class gets a **Study
+Menu**: homework where she picks a topic she feels unsure about, pairs it with
+a study strategy, and gets a grown-up's signature. It is due the day of the
+quiz. The class also works a review sheet together on Monday 12/14 and has two
+review days before the quiz.
+
+- **New `SUGGESTED_ASSESS` row:** `sg-hist-2026-12-16`, History quiz ·
+  Colonial America. The Unit 8 shelf (v208) covers the material.
+- **New `CAL.events` row:** "Colonial America Study Menu due", 12/16, a
+  History note naming the signature, the strategy and Monday's review sheet.
+  The review sheet and review days ride in that note rather than getting rows
+  of their own, since they happen in class.
+- **Left out:** the teacher's name.
+
+Wednesday 12/16 now carries both the vocabulary quiz and this one, plus the
+SHINE lunch and a dress day.
+
+`tools/test_history_1211.js` (10 assertions) points the clock at Monday 12/14
+and pins the quiz row and its weekday, the Study Menu note and its contents,
+the note reaching Coming up, the four Unit 8 parts in the library, unique ids,
+and a sweep for a name.
+
 ### "Live now" or "in the review queue" (Wayfinder v215 / Ad Astra v227, both apps)
 
 Chris, after the 12/11 units shipped: *"I don't see it after a few minutes and
