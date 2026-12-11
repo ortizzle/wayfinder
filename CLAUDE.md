@@ -2087,6 +2087,52 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Unit 6 · Test Review: Extra Study (v214)
+
+Chris: *"Let's update everything."* The other new file of 12/10 was
+**`River_Topic_6_Extra_Study.pdf`** in her `Unit 6 - Math` folder. It has a
+20-item practice sheet, strategy reminders and an answer key, with a clean text
+layer. A Drive sweep since 12/10 found nothing else new.
+
+`math-u6-review.json` (`unit-m6-review`), titled
+`Unit 6 · Test Review: Extra Study`, built by
+`tools/builders/build_math_unit6_review.py`:
+
+- **10 cards, 22 questions, `round:10`.** It has `series:'Unit 6'`,
+  `prep:true`, `quarter:2`, `libv:1` and no `status`, so it ships live.
+  "Test" sorts after "Lesson", so it trails Lessons 2–4.
+- **Fresh numbers.** `FORBID` refuses the sheet's own numbers in any stem or
+  option; it caught one (1.44).
+- **Every quotient and product is computed with `Decimal` and asserted.** Every
+  wrong option is a named slip:
+  - the point one place off, or moved the wrong way
+  - only one number's point moved
+  - a skipped zero in the quotient
+  - a missing placeholder zero
+  - multiplying or adding instead of dividing
+- **It covers dividing by a decimal** (move both points), which Lessons 2–4 do
+  not.
+
+**All 20 key answers were re-derived and are right.** Two notes are in the
+`parentNote`, and neither item is graded:
+
+- Item 5's key mentions both 60 ÷ 9 and 59 ÷ 9. 59 ÷ 9 is the one that follows
+  "round each to the nearest whole".
+- Item 11's key picks 48 ÷ 8 = 6 for 52.8 ÷ 8. 56 ÷ 8 = 7 is closer (the exact
+  answer is 6.6). The unit teaches the closer compatible number and says so on
+  a card flagged `added`.
+
+`tools/test_unit6_review.js` (13 assertions) pins:
+
+- the live flags, and the shelf order 2, 3, 4, then the review
+- every `Divide:`/`Multiply:` answer, re-derived with exact scaled-integer
+  arithmetic, with no distractor equal to it
+- answers in all four slots
+- no reused sheet numbers
+- the closer-estimate question
+- the divide-by-a-decimal coverage
+- a 10-question round, the deck, and a mark sweep
+
 ### Grammar · Predicate Nouns and Adjectives, the first Writing unit (v213)
 
 Chris: *"River has a new folder for grammar."* Her Writing subject gained a

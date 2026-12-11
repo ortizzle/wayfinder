@@ -1,0 +1,672 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m6-review": {
+   "id": "unit-m6-review",
+   "type": "unit",
+   "updatedAt": 1796940352730,
+   "classId": "math",
+   "quarter": 2,
+   "title": "Unit 6 · Test Review: Extra Study",
+   "srcName": "River_Topic_6_Extra_Study.pdf (Unit 6 - Math, Drive)",
+   "source": "source",
+   "summary": {
+    "text": "The Topic 6 extra study sheet in your Unit 6 folder: dividing decimals by whole numbers and by decimals, powers of 10, estimating quotients, rounding to the hundredth, a hundredths grid, and whole-number long division and multiplication.",
+    "from": "source"
+   },
+   "why": {
+    "text": "This is the whole unit in one place, mixed the way a test mixes it, so the job is deciding which move each problem needs.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Divide a decimal by a whole number, placing the point and writing zeros where needed",
+     "from": "source"
+    },
+    {
+     "text": "Divide by a decimal by moving both points until the divisor is whole",
+     "from": "source"
+    },
+    {
+     "text": "Multiply and divide by 10, 100 and powers of 10 mentally",
+     "from": "source"
+    },
+    {
+     "text": "Estimate a quotient with compatible numbers, and check by multiplying",
+     "from": "source"
+    },
+    {
+     "text": "Round to the nearest hundredth and read a hundredths-grid product",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from River_Topic_6_Extra_Study.pdf in her Unit 6 - Math folder: a 20-item practice sheet, its strategy reminders and an answer key. The numbers here are fresh; the sheet stays her own practice. Every quotient and product is computed and checked in the builder, and every wrong option is a named slip (the point one place off, the point moved the wrong way, only one number's point moved, a skipped zero, a missing placeholder zero, multiplying instead of dividing).\n\nAll 20 key answers were re-derived and are right, with two small notes. Item 5 asks to round each number to the nearest whole, and its key mentions both 60 ÷ 9 and 59 ÷ 9; 59 ÷ 9 is the one that follows the instruction. Item 11's key picks 48 ÷ 8 = 6 as the best estimate for 52.8 ÷ 8, but 56 ÷ 8 = 7 is closer (the exact answer is 6.6). The unit teaches the closer compatible number and grades neither item.\n\nDividing by a decimal (items 10, 12, 14 and 15) is new to the shelf: Lessons 2 to 4 cover dividing by whole numbers only.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards, then take a round of 10. Estimate first on every problem.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Divide by 10 or 100",
+     "def": "**Move the decimal point left: 1 place for 10, 2 places for 100.**\n• 56.4 ÷ 10 = 5.64\n• 36.8 ÷ 100 = 0.368",
+     "hint": "Dividing makes it smaller, so the point moves left.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Multiply by 10",
+     "def": "**Move the decimal point 1 place right.**\n• 4.38 × 10 = 43.8",
+     "hint": "Multiplying by 10 makes it bigger: right.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Powers of 10",
+     "def": "**The exponent on 10 is how many places the point moves.**\n• 10² = 100, so 860 ÷ 10² = 8.6: two places left.",
+     "hint": "Exponent = number of zeros = number of places.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Divide by a decimal",
+     "def": "**Move the point in BOTH numbers the same number of places until the divisor is a whole number.**\n• 3.15 ÷ 0.05 → 315 ÷ 5 = 63\n• 0.48 ÷ 0.08 → 48 ÷ 8 = 6",
+     "hint": "Same move to both numbers keeps the answer the same.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Estimate a quotient",
+     "def": "**Round both numbers to friendly whole numbers, then divide.**\n• For a single divisor, pick the multiple of it closest to the dividend.\n• 52.8 ÷ 8: 56 ÷ 8 = 7 is closer than 48 ÷ 8 = 6 (the exact answer is 6.6).",
+     "hint": "Closest friendly number, closest estimate.",
+     "from": "added"
+    },
+    {
+     "id": "c5",
+     "term": "Long division",
+     "def": "**Divide, multiply, subtract, bring down, and repeat.**\n• With a decimal dividend, put the point in the quotient straight above the point in the dividend.",
+     "hint": "Does McDonald's Sell Burgers? Divide, Multiply, Subtract, Bring down.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Zeros in the quotient",
+     "def": "**If a place has too little to share, write 0 there and bring down the next digit.**\n• 18.72 ÷ 4 = 4.68, but 24.36 ÷ 6 = 4.06, with a 0 in the tenths.",
+     "hint": "Too little to share? Write 0, keep going.",
+     "from": "added"
+    },
+    {
+     "id": "c7",
+     "term": "Check by multiplying",
+     "def": "**Quotient × divisor should give back the dividend.**\n• 7.56 ÷ 18 = 0.42, and 0.42 × 18 = 7.56.",
+     "hint": "Undo division with multiplication.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Hundredths grid",
+     "def": "**A 10 by 10 grid has 100 squares, and each square is 0.01.**\n• Shade 0.3 one way and 0.6 the other: the overlap is 18 squares, so 0.3 × 0.6 = 0.18.",
+     "hint": "The overlap is the product.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Rounding",
+     "def": "**Look one place to the right of the place you are rounding to: 5 to 9 rounds up, 0 to 4 stays.**\n• 86.247 to the nearest hundredth: the thousandths digit is 7, so 86.25.",
+     "hint": "Look one place right.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 8.4 ÷ 7",
+     "opts": [
+      "1.2",
+      "12",
+      "0.12",
+      "58.8"
+     ],
+     "ans": 0,
+     "hint": "Estimate first: 8.4 is a bit more than 7.",
+     "steps": [
+      "8 ÷ 7 = 1 with 1 left over.",
+      "Bring down the 4: 14 ÷ 7 = 2.",
+      "The point goes straight above the point: 1.2.",
+      "Check: 1.2 × 7 = 8.4."
+     ],
+     "ex": {
+      "main": "**1.2.** 8.4 is a little more than 7, so the answer is a little more than 1. 12 leaves the point out, 0.12 puts it one place too far left, and 58.8 multiplies instead.",
+      "tip": "Estimate first, then place the point."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A hiker walked 24.36 miles over 6 days, the same distance each day. How far did she walk each day?",
+     "opts": [
+      "4.6 miles",
+      "4.06 miles",
+      "40.6 miles",
+      "0.406 miles"
+     ],
+     "ans": 1,
+     "hint": "Watch the tenths place: is there enough to share?",
+     "steps": [
+      "24 ÷ 6 = 4.",
+      "Tenths: 3 ÷ 6 is too little, so write 0.",
+      "Bring down: 36 hundredths ÷ 6 = 6 hundredths.",
+      "4.06 miles each day.",
+      "Check: 4.06 × 6 = 24.36."
+     ],
+     "ex": {
+      "main": "**4.06 miles.** 3 tenths cannot be shared among 6, so a 0 holds the tenths place. Writing 4.6 skips that zero; 40.6 and 0.406 put the point in the wrong place.",
+      "tip": "Too little to share? Write 0."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Mentally divide: 73.5 ÷ 10",
+     "opts": [
+      "0.735",
+      "735",
+      "7.35",
+      "0.0735"
+     ],
+     "ans": 2,
+     "hint": "Dividing by 10: which way does the point move?",
+     "steps": [
+      "Dividing by 10 makes the number smaller.",
+      "Move the point 1 place left.",
+      "73.5 becomes 7.35."
+     ],
+     "ex": {
+      "main": "**7.35.** Dividing by 10 moves the point one place left. 735 moves it the wrong way; 0.735 and 0.0735 move it too far.",
+      "tip": "Divide: left. Multiply: right."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the missing exponent? 4,700 ÷ 10^? = 4.7",
+     "opts": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "ans": 3,
+     "hint": "Count how many places the point moved.",
+     "steps": [
+      "4,700 is 4700.0.",
+      "To reach 4.7, the point moves 3 places left.",
+      "Three places means 10³ = 1,000.",
+      "The exponent is 3."
+     ],
+     "ex": {
+      "main": "**3.** 4,700 ÷ 1,000 = 4.7, and 1,000 is 10³. An exponent of 2 gives 47, 4 gives 0.47, and 1 gives 470.",
+      "tip": "Exponent = places moved."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 47.8 ÷ 6.1 by rounding each number to the nearest whole number.",
+     "opts": [
+      "8",
+      "7",
+      "9",
+      "80"
+     ],
+     "ans": 0,
+     "hint": "Round 47.8 and 6.1 first.",
+     "steps": [
+      "47.8 rounds to 48.",
+      "6.1 rounds to 6.",
+      "48 ÷ 6 = 8."
+     ],
+     "ex": {
+      "main": "**8.** 47.8 rounds to 48 and 6.1 rounds to 6, and 48 ÷ 6 = 8. The exact answer is about 7.8, so 8 is a good estimate. 80 would mean the point slipped.",
+      "tip": "Round both, then divide."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A club spent $135 on 15 identical folders. What did each folder cost?",
+     "opts": [
+      "$90.00",
+      "$9.00",
+      "$0.90",
+      "$1.11"
+     ],
+     "ans": 1,
+     "hint": "Total cost divided by the number of folders.",
+     "steps": [
+      "Divide 135 by 15.",
+      "15 × 9 = 135.",
+      "Each folder cost $9.00."
+     ],
+     "ex": {
+      "main": "**$9.00.** 135 ÷ 15 = 9. $90.00 and $0.90 put the point in the wrong place, and $1.11 divides 15 by 135, the wrong way round.",
+      "tip": "Check: 15 folders × $9 = $135."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation is true?",
+     "opts": [
+      "52.6 ÷ 1 = 5.26",
+      "52.6 ÷ 10 = 526",
+      "52.6 ÷ 100 = 0.526",
+      "52.6 ÷ 100 = 5.26"
+     ],
+     "ans": 2,
+     "hint": "Check each one by counting places.",
+     "steps": [
+      "÷ 10 moves the point 1 place left: 5.26, not 526.",
+      "÷ 1 changes nothing: 52.6.",
+      "÷ 100 moves the point 2 places left: 0.526.",
+      "So 52.6 ÷ 100 = 0.526 is the true one."
+     ],
+     "ex": {
+      "main": "**52.6 ÷ 100 = 0.526.** Dividing by 100 moves the point two places left. 526 moves it the wrong way, dividing by 1 changes nothing, and 5.26 moves it only one place.",
+      "tip": "Count the zeros, count the places."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A model shows 2.56 split equally into 4 groups. How much is in each group?",
+     "opts": [
+      "10.24",
+      "6.4",
+      "0.064",
+      "0.64"
+     ],
+     "ans": 3,
+     "hint": "Is each group more or less than 1?",
+     "steps": [
+      "2.56 ÷ 4.",
+      "2 ÷ 4 is too little: write 0 in the ones.",
+      "25 tenths ÷ 4 = 6 tenths, 1 left.",
+      "16 hundredths ÷ 4 = 4 hundredths: 0.64."
+     ],
+     "ex": {
+      "main": "**0.64.** 2.56 is less than 4, so each group is less than 1. 6.4 and 0.064 put the point in the wrong place; 10.24 multiplies instead.",
+      "tip": "Smaller divided by bigger: less than 1."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 8.64 ÷ 16",
+     "opts": [
+      "0.54",
+      "5.4",
+      "0.054",
+      "138.24"
+     ],
+     "ans": 0,
+     "hint": "Is the answer more or less than 1?",
+     "steps": [
+      "8.64 is less than 16, so the answer is less than 1.",
+      "86 tenths ÷ 16 = 5 tenths, 6 left.",
+      "64 hundredths ÷ 16 = 4 hundredths.",
+      "So 0.54. Check: 0.54 × 16 = 8.64."
+     ],
+     "ex": {
+      "main": "**0.54.** 0.54 × 16 = 8.64. 5.4 and 0.054 put the point one place off, and 138.24 multiplies instead of dividing.",
+      "tip": "Multiply back to check."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 2.45 ÷ 0.05",
+     "opts": [
+      "0.49",
+      "49",
+      "4.9",
+      "490"
+     ],
+     "ans": 1,
+     "hint": "Make the divisor a whole number first.",
+     "steps": [
+      "Move the point 2 places right in 0.05: 5.",
+      "Move it 2 places right in 2.45 too: 245.",
+      "245 ÷ 5 = 49.",
+      "Check: 49 × 0.05 = 2.45."
+     ],
+     "ex": {
+      "main": "**49.** Both numbers move two places: 245 ÷ 5 = 49. 0.49 moves only the divisor (2.45 ÷ 5), 4.9 moves the dividend only one place, and 490 moves it three.",
+      "tip": "Same number of places, both numbers."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "added",
+     "kind": "mc",
+     "q": "A cook has 61.6 ounces of soup to share equally among 9 bowls. Which estimate is best?",
+     "opts": [
+      "60 ÷ 10 = 6, because both of those numbers are round",
+      "54 ÷ 9 = 6, because 54 is a multiple of 9 that is easy",
+      "63 ÷ 9 = 7, because 63 is the multiple of 9 closest to 61.6",
+      "61 ÷ 9 = 61, because the point can be left out"
+     ],
+     "ans": 2,
+     "hint": "Which multiple of 9 is closest to 61.6?",
+     "steps": [
+      "Multiples of 9 near 61.6: 54 and 63.",
+      "61.6 is 1.4 from 63 and 7.6 from 54.",
+      "63 ÷ 9 = 7.",
+      "The exact answer is about 6.8, so 7 is closest."
+     ],
+     "ex": {
+      "main": "**63 ÷ 9 = 7.** 63 is the multiple of 9 nearest 61.6, so it gives the closest estimate; the exact answer is about 6.8. 54 is a multiple too, but it is much farther away.",
+      "tip": "Pick the compatible number closest to the real one."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 0.56 ÷ 0.07",
+     "opts": [
+      "0.08",
+      "0.8",
+      "80",
+      "8"
+     ],
+     "ans": 3,
+     "hint": "Move both points the same number of places.",
+     "steps": [
+      "Move both points 2 places right.",
+      "0.56 becomes 56; 0.07 becomes 7.",
+      "56 ÷ 7 = 8."
+     ],
+     "ex": {
+      "main": "**8.** 56 ÷ 7 = 8. 0.8, 80 and 0.08 come from moving the two points different numbers of places.",
+      "tip": "Make the divisor whole."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Mentally divide: 0.74 ÷ 10",
+     "opts": [
+      "0.074",
+      "7.4",
+      "0.0074",
+      "74"
+     ],
+     "ans": 0,
+     "hint": "Dividing by 10: one place left.",
+     "steps": [
+      "Dividing by 10 moves the point 1 place left.",
+      "0.74 becomes 0.074.",
+      "A 0 fills the tenths place."
+     ],
+     "ex": {
+      "main": "**0.074.** One place left, with a 0 holding the tenths. 7.4 and 74 move the point the wrong way; 0.0074 moves it two places.",
+      "tip": "Fill empty places with 0."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 45.6 ÷ 0.8",
+     "opts": [
+      "5.7",
+      "57",
+      "570",
+      "0.57"
+     ],
+     "ans": 1,
+     "hint": "Make 0.8 a whole number.",
+     "steps": [
+      "Move both points 1 place right.",
+      "45.6 becomes 456; 0.8 becomes 8.",
+      "456 ÷ 8 = 57.",
+      "Check: 57 × 0.8 = 45.6."
+     ],
+     "ex": {
+      "main": "**57.** 456 ÷ 8 = 57. 5.7 forgets to move the dividend's point; 570 moves it two places; 0.57 moves it the wrong way.",
+      "tip": "Dividing by a number less than 1 gives a bigger answer."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 3.6 ÷ 0.4",
+     "opts": [
+      "90",
+      "0.9",
+      "9",
+      "4"
+     ],
+     "ans": 2,
+     "hint": "Move both points 1 place.",
+     "steps": [
+      "Move both points 1 place right.",
+      "36 ÷ 4 = 9.",
+      "Check: 9 × 0.4 = 3.6."
+     ],
+     "ex": {
+      "main": "**9.** 36 ÷ 4 = 9. 0.9 and 90 move the points by different amounts, and 4 adds 3.6 and 0.4.",
+      "tip": "How many 0.4s fit in 3.6? Nine."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Mentally multiply: 6.25 × 10",
+     "opts": [
+      "16.25",
+      "0.625",
+      "625",
+      "62.5"
+     ],
+     "ans": 3,
+     "hint": "Multiplying by 10: which way?",
+     "steps": [
+      "Multiplying by 10 makes the number bigger.",
+      "Move the point 1 place right.",
+      "6.25 becomes 62.5."
+     ],
+     "ex": {
+      "main": "**62.5.** One place right. 0.625 moves it the wrong way, 625 moves it two places, and 16.25 adds 10 instead.",
+      "tip": "Multiply: right."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Round 53.684 to the nearest hundredth.",
+     "opts": [
+      "53.68",
+      "53.69",
+      "53.7",
+      "54"
+     ],
+     "ans": 0,
+     "hint": "Look at the thousandths digit.",
+     "steps": [
+      "The hundredths digit is 8.",
+      "The digit to its right is 4.",
+      "0 to 4 stays: 53.68."
+     ],
+     "ex": {
+      "main": "**53.68.** The thousandths digit is 4, so the hundredths digit stays 8. 53.69 rounds up when it should not; 53.7 and 54 round to the wrong place.",
+      "tip": "Look one place to the right."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a 10 by 10 hundredths grid, 0.4 is shaded one way and 0.7 the other. What does the overlap show?",
+     "opts": [
+      "0.4 + 0.7 = 1.1",
+      "0.4 × 0.7 = 0.28",
+      "0.4 × 0.7 = 2.8",
+      "0.4 × 0.7 = 0.028"
+     ],
+     "ans": 1,
+     "hint": "Count the squares where both shadings meet.",
+     "steps": [
+      "4 columns and 7 rows overlap.",
+      "4 × 7 = 28 squares.",
+      "Each square is 0.01, so 28 squares is 0.28."
+     ],
+     "ex": {
+      "main": "**0.4 × 0.7 = 0.28.** The overlap is 28 of the 100 squares. Adding gives 1.1, which the overlap cannot show; 2.8 and 0.028 put the point in the wrong place.",
+      "tip": "Tenths times tenths makes hundredths."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Divide: 5,676 ÷ 12",
+     "opts": [
+      "4,730",
+      "47",
+      "473",
+      "483"
+     ],
+     "ans": 2,
+     "hint": "Estimate: 12 × 500 = 6,000.",
+     "steps": [
+      "56 ÷ 12 = 4, 8 left.",
+      "87 ÷ 12 = 7, 3 left.",
+      "36 ÷ 12 = 3.",
+      "So 473. Check: 473 × 12 = 5,676."
+     ],
+     "ex": {
+      "main": "**473.** 473 × 12 = 5,676. 47 drops a digit, 4,730 adds one, and 483 slips in the tens step.",
+      "tip": "The estimate says about 500."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Multiply: 158 × 46",
+     "opts": [
+      "948",
+      "1,580",
+      "6,320",
+      "7,268"
+     ],
+     "ans": 3,
+     "hint": "Two rows: 158 × 6, then 158 × 40.",
+     "steps": [
+      "158 × 6 = 948.",
+      "158 × 40 = 6,320.",
+      "948 + 6,320 = 7,268."
+     ],
+     "ex": {
+      "main": "**7,268.** 948 + 6,320. 1,580 forgets the zero in the second row (158 × 4 instead of × 40); 6,320 and 948 are only one row each.",
+      "tip": "The tens row needs its placeholder zero."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation is NOT true?",
+     "opts": [
+      "5.6 ÷ 7 = 8",
+      "5.6 ÷ 0.7 = 8",
+      "56 ÷ 7 = 8",
+      "0.56 ÷ 0.07 = 8"
+     ],
+     "ans": 0,
+     "hint": "Which one did not move both points the same way?",
+     "steps": [
+      "5.6 ÷ 0.7: move both 1 place, 56 ÷ 7 = 8. True.",
+      "56 ÷ 7 = 8. True.",
+      "0.56 ÷ 0.07: move both 2 places, 56 ÷ 7 = 8. True.",
+      "5.6 ÷ 7 = 0.8, not 8. Not true."
+     ],
+     "ex": {
+      "main": "**5.6 ÷ 7 = 8.** 5.6 ÷ 7 is 0.8. The other three are the same division, 56 ÷ 7, with both points moved the same number of places.",
+      "tip": "Moving only one point changes the answer."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Lena says 9.36 ÷ 12 = 0.78. Which check proves it?",
+     "opts": [
+      "0.78 + 12 = 12.78",
+      "0.78 × 12 = 9.36",
+      "9.36 × 12 = 112.32",
+      "12 ÷ 0.78 = 15.38"
+     ],
+     "ans": 1,
+     "hint": "Undo division with multiplication.",
+     "steps": [
+      "Multiply the quotient by the divisor.",
+      "0.78 × 12 = 9.36.",
+      "That is the dividend, so 0.78 is right."
+     ],
+     "ex": {
+      "main": "**0.78 × 12 = 9.36.** Multiplying the quotient by the divisor gives back the dividend. Adding, multiplying the dividend, or dividing the other way round proves nothing.",
+      "tip": "Quotient times divisor equals dividend."
+     }
+    }
+   ],
+   "round": 10,
+   "libv": 1,
+   "prep": true,
+   "series": "Unit 6"
+  }
+ }
+}
