@@ -4,8 +4,8 @@
   "unit-wri-pnpa": {
    "id": "unit-wri-pnpa",
    "type": "unit",
-   "updatedAt": 1796939983998,
-   "classId": "writing",
+   "updatedAt": 1796941236761,
+   "classId": "english",
    "quarter": 2,
    "title": "Grammar · Predicate Nouns and Adjectives",
    "srcName": "Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf (Writing · Grammar, Drive)",
@@ -37,7 +37,7 @@
     }
    ],
    "parentNote": {
-    "text": "Built from Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf, the one file in River's new Writing \"Grammar\" folder: a study guide, a practice worksheet and its answer key. The guide's examples are on the cards; every graded question and sort card uses a fresh sentence, so the worksheet stays her own practice.\n\nThe key was checked item by item and agrees. One thing worth knowing: in Activity 3, blanks 3 and 6 (the children are ___, the puppy seems ___) can each take either happy or friendly, so a swapped pair is not wrong, only different from the key. Nothing here grades it.\n\nTwo cards are ours rather than the guide's, and say so: a/an/the as a clue that a predicate noun is coming, and how to tell a linking verb from the same verb used as an action (\"The bread smells warm\" against \"The dog smells the bread\").\n\nThe 12/4 newsletter also listed degrees of adjectives for this quiz; the guide does not cover them, so neither does this unit. Grammar quiz fixers are due Thursday 12/17.",
+    "text": "Built from Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf, the one file in River's new Writing \"Grammar\" folder: a study guide, a practice worksheet and its answer key. The guide's examples are on the cards; every graded question and sort card uses a fresh sentence, so the worksheet stays her own practice.\n\nThe key was checked item by item and agrees. One thing worth knowing: in Activity 3, blanks 3 and 6 (the children are ___, the puppy seems ___) can each take either happy or friendly, so a swapped pair is not wrong, only different from the key. Nothing here grades it.\n\nTwo cards are ours rather than the guide's, and say so: a/an/the as a clue that a predicate noun is coming, and how to tell a linking verb from the same verb used as an action (\"The bread smells warm\" against \"The dog smells the bread\").\n\nThe 12/4 newsletter also listed degrees of adjectives for this quiz; the guide does not cover them, so neither does this unit. Grammar quiz fixers are due Thursday 12/17.\n\nIt shelves under English, where you look for grammar, even though the newsletters list the grammar quizzes as Writing grades. The quiz dates stay under Writing for that reason.",
     "from": "added"
    },
    "nextUp": {
@@ -624,7 +624,7 @@
     }
    ],
    "round": 10,
-   "libv": 1,
+   "libv": 2,
    "prep": true,
    "sorts": [
     {

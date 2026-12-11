@@ -2163,7 +2163,20 @@ layer. A Drive sweep since 12/10 found nothing else new.
 - the divide-by-a-decimal coverage
 - a 10-question round, the deck, and a mark sweep
 
-### Grammar · Predicate Nouns and Adjectives, the first Writing unit (v213)
+### Grammar · Predicate Nouns and Adjectives (v213, moved to English 12/11)
+
+> **Moved from Writing to English on 12/11** (Chris: the problem was it was
+> in Writing and not English, and he looked for it under English). The Grammar
+> shelf lives under English now. The id keeps its `unit-wri-` prefix and the
+> file keeps its name, so her progress stays attached. `libv` is 2. Because the
+> shipped file has no `status`, a device that already holds the Writing copy
+> takes the move on its next library check and the unit stays live, with no
+> re-approval. `test_grammar_pnpa.js` pins that. The quiz rows and the fixer
+> deadline stay under Writing, because the newsletters list those as Writing
+> grades. **Future grammar topics go under English as `Grammar · …`.**
+>
+> The original text below still describes it as a Writing unit; that was true
+> when it shipped.
 
 Chris: *"River has a new folder for grammar."* Her Writing subject gained a
 `Grammar` folder (12/10) holding one file,

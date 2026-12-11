@@ -1,6 +1,7 @@
 /* Grammar · Predicate Nouns and Adjectives (unit-wri-pnpa), from the study
    guide in River's Writing "Grammar" folder. Ships LIVE (no status). Pins:
-   the shipped flags, the Writing shelf, every guide section by its teaching,
+   the shipped flags, the English shelf (moved from Writing on 12/11, staying
+   live on a device that already had the Writing copy), every guide section by its teaching,
    the two added traps (a/an/the, action vs linking), no graded stem or option
    reusing the guide's own sentences, answers in all four slots, the sort set
    (12 items, no own-bucket giveaway, a clean pass logging 36 XP), a full quiz
@@ -21,14 +22,15 @@ const PORT = process.argv[2] || 8427;
     return {u, inLib: CONTENT_LIBRARY.includes('content/writing-predicate-nouns-adjs.json'),
             live: units().some(x => x.id === u.id) && !drafts().some(x => x.id === u.id),
             past: u.updatedAt < Date.now() - 3600e3, cls: !!CLASS_BY_ID[u.classId],
-            shelf: shelvesFor('writing').shelves.map(s => ({name: s.name, parts: s.lessons.map(x => x.id)}))};
+            wri: shelvesFor('writing').shelves.some(x => x.name === 'Grammar'),
+            shelf: shelvesFor('english').shelves.map(s => ({name: s.name, parts: s.lessons.map(x => x.id)}))};
   });
   const u = f.u;
   ck('listed in CONTENT_LIBRARY, no status, live and not in the review queue', f.inLib && !('status' in u) && f.live, f);
-  ck('Writing classId, prep, quarter 2, libv 1, round 10, stamped in the past',
-     u.classId === 'writing' && f.cls && u.prep === true && u.quarter === 2 && u.libv === 1 && u.round === 10 && f.past,
+  ck('English classId (moved from Writing), prep, quarter 2, libv 2+, round 10, stamped in the past',
+     u.classId === 'english' && !f.wri && f.cls && u.prep === true && u.quarter === 2 && u.libv >= 2 && u.round === 10 && f.past,
      {c: u.classId, prep: u.prep, q: u.quarter, libv: u.libv, round: u.round});
-  ck('shelves as its own Grammar book under Writing',
+  ck('shelves as its own Grammar book under English, none left under Writing',
      f.shelf.some(s => s.name === 'Grammar' && s.parts.includes('unit-wri-pnpa')), f.shelf);
   ck('at least 10 cards and 18 questions, all three levels',
      u.cards.length >= 10 && u.questions.length >= 18 && [1,2,3].every(l => u.questions.some(q => q.lv === l)),
@@ -62,7 +64,7 @@ const PORT = process.argv[2] || 8427;
      s && s.items.length === 12 && s.items.some(i => i.k === 'a') && s.items.some(i => i.k === 'b') && s.items.every(i => i.why));
   ck('no sort item names its own bucket', s && s.items.every(i => !/predicate|noun|adjective/i.test(i.t)));
   const sorted = await p.evaluate((sid) => {
-    sortState = null; go('sort', {unitId:'unit-wri-pnpa', classId:'writing', sortId:sid});
+    sortState = null; go('sort', {unitId:'unit-wri-pnpa', classId:'english', sortId:sid});
     const s = DATA.records['unit-wri-pnpa'].sorts.find(x => x.id === sid);
     const dealt = sortState.queue.length; let guard = 0;
     while (sortState.queue.length && guard++ < 40) {
@@ -78,7 +80,7 @@ const PORT = process.argv[2] || 8427;
      sorted.dealt === 12 && sorted.left === 0 && sorted.correct === 12 && sorted.xp === 36, sorted);
 
   const quiz = await p.evaluate(async () => {
-    quizState = null; go('quiz', {unitId:'unit-wri-pnpa', classId:'writing'});
+    quizState = null; go('quiz', {unitId:'unit-wri-pnpa', classId:'english'});
     let guard = 0;
     while (view === 'quiz' && guard++ < 80) {
       const opts = [...document.querySelectorAll('#screen .opt:not([disabled])')];
@@ -94,7 +96,7 @@ const PORT = process.argv[2] || 8427;
   ck('a full quiz round of 10 completes and logs', quiz.logged && quiz.total === 10, quiz);
 
   const deck = await p.evaluate(async () => {
-    go('cards', {unitId:'unit-wri-pnpa', classId:'writing'});
+    go('cards', {unitId:'unit-wri-pnpa', classId:'english'});
     const total = cardState.order.length; let seen = 0;
     while (cardState && cardState.unitId === 'unit-wri-pnpa' && seen < 40) {
       const knew = [...document.querySelectorAll('button')].find(b => /Knew it/.test(b.textContent));
@@ -103,6 +105,19 @@ const PORT = process.argv[2] || 8427;
     return {seen, total};
   });
   ck('the whole deck walks to the end', deck.total >= 10 && deck.seen === deck.total, deck);
+
+  const mv = await p.evaluate(async () => {
+    const old = JSON.parse(JSON.stringify(DATA.records['unit-wri-pnpa']));
+    old.classId = 'writing'; old.libv = 1; old.updatedAt = Date.now() - 86400e3;
+    DATA.records[old.id] = old; saveLocal();
+    await fetchLibrary(document.createElement('button'));
+    const r = DATA.records['unit-wri-pnpa'];
+    return {cls: r.classId, live: liveUnit(r), queued: drafts().some(x => x.id === r.id),
+            eng: shelvesFor('english').shelves.some(x => x.name === 'Grammar'),
+            wri: shelvesFor('writing').shelves.some(x => x.name === 'Grammar')};
+  });
+  ck('a device holding the old Writing copy moves it to English on the next library check, still live',
+     mv.cls === 'english' && mv.live && !mv.queued && mv.eng && !mv.wri, mv);
 
   const whole = JSON.stringify(u);
   ck('no mark, score, email or title-and-name in the shipped record',

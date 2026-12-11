@@ -1,4 +1,5 @@
-"""Grammar · Predicate Nouns and Adjectives (unit-wri-pnpa), Writing.
+"""Grammar · Predicate Nouns and Adjectives (unit-wri-pnpa), shelved under English
+(moved from Writing on 12/11 at Chris's request; the id keeps its old prefix).
 
 Built from Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf in River's new
 Writing "Grammar" folder (12/10): a four-page study guide with a practice
@@ -262,7 +263,7 @@ for t, k, w in SORT_ITEMS:
     assert 'predicate' not in t.lower()
 
 PATH = 'content/writing-predicate-nouns-adjs.json'
-build('wayfinder', C, Q, 'unit-wri-pnpa', 'Grammar · Predicate Nouns and Adjectives', 'writing',
+build('wayfinder', C, Q, 'unit-wri-pnpa', 'Grammar · Predicate Nouns and Adjectives', 'english',
       'The predicate nouns and adjectives study guide in your Grammar folder: what a linking verb does, '
       'how a predicate noun renames the subject, how a predicate adjective describes it, the linking '
       'verbs to know, and the two questions that tell them apart.',
@@ -283,7 +284,9 @@ build('wayfinder', C, Q, 'unit-wri-pnpa', 'Grammar · Predicate Nouns and Adject
       'coming, and how to tell a linking verb from the same verb used as an action ("The bread smells warm" '
       'against "The dog smells the bread").\n\n'
       'The 12/4 newsletter also listed degrees of adjectives for this quiz; the guide does not cover them, '
-      'so neither does this unit. Grammar quiz fixers are due Thursday 12/17.',
+      'so neither does this unit. Grammar quiz fixers are due Thursday 12/17.\n\n'
+      'It shelves under English, where you look for grammar, even though the newsletters list the '
+      'grammar quizzes as Writing grades. The quiz dates stay under Writing for that reason.',
       ('Read the cards, then sort the twelve sentences: renames, or describes?', 10),
       PATH, 'Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf (Writing · Grammar, Drive)', 'source',
       offset_hours=3, round_=10)
@@ -294,7 +297,7 @@ d = json.load(open(p, encoding='utf-8'))
 u = d['records']['unit-wri-pnpa']
 u.pop('status', None)
 u['quarter'] = 2
-u['libv'] = 1
+u['libv'] = 2   # 2: moved from Writing to English (12/11)
 u['prep'] = True
 u['sorts'] = [{'id': 's1', 'title': 'Renames the subject, or describes it?',
                'a': 'Predicate noun', 'b': 'Predicate adjective',
