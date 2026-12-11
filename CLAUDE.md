@@ -2087,6 +2087,49 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Grammar · Predicate Nouns and Adjectives, the first Writing unit (v213)
+
+Chris: *"River has a new folder for grammar."* Her Writing subject gained a
+`Grammar` folder (12/10) holding one file,
+**`Predicate_Nouns_and_Adjectives_Grade_4_Guide.pdf`**: a study guide, a
+practice worksheet and its answer key, with a clean text layer.
+`writing-predicate-nouns-adjs.json` (`unit-wri-pnpa`), titled
+`Grammar · Predicate Nouns and Adjectives`, built by
+`tools/builders/build_grammar_pnpa.py`.
+
+- **The app's first Writing unit.** It shelves as its own `Grammar` book, so
+  later grammar topics join it as `Grammar · …`.
+- **10 cards, 20 questions (6/7/7), `round:10`, and a 12-item sort set:**
+  "Renames the subject, or describes it?"
+- **Ships live** (no `status`, the v207 rule), with `prep:true` (the 12/11
+  grammar quiz; fixers are due 12/17), `quarter:2` and `libv:1`.
+- **The guide's examples are on the cards only.** Every graded question and
+  sort card uses a fresh sentence. `FORBID` refuses the guide's own words in
+  any stem or option; it caught two clashes on the first build.
+- **Two cards are flagged `added`:**
+  - a/an/the after the linking verb as a clue that a predicate noun is coming
+  - telling a linking verb from the same verb used as an action ("The bread
+    smells warm" against "The dog smells the bread")
+- **Traps with real wrong options:**
+  - an adjective in front of the noun is not the predicate ("The old bridge
+    feels shaky", "Our van is an old car")
+  - position cannot decide it, because both kinds come after the linking verb
+  - an action verb has no predicate noun ("Dad tasted the salsa")
+- **The key was checked and agrees.** In Activity 3, blanks 3 and 6 can each
+  take happy or friendly; the `parentNote` says so. Nothing grades it.
+- **Not covered:** degrees of adjectives. The 12/4 newsletter listed them for
+  this quiz, but the guide does not.
+
+`tools/test_grammar_pnpa.js` (20 assertions) pins:
+
+- the library entry, the live flags and the Grammar shelf
+- each guide section by its teaching, and the two added cards
+- no graded reuse of the guide's words
+- answers in all four slots, and the standalone rules
+- the smells and old-adjective traps
+- the sort set, with a clean 36 XP pass
+- a 10-question round, the deck, and a mark and name sweep
+
 ### The English & Writing note of 12/10 (v212)
 
 Chris forwarded the English & Writing teacher's note of 12/10: *"Let's update
