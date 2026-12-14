@@ -2087,6 +2087,46 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Unit 4 · Hydrosphere Study Test (v217)
+
+Chris: *"Please update these is new material in the drive."* One new file since
+12/11: **`Study guide.pdf`** in River's `Unit 4 - Hydrosphere` folder (12/13),
+the teacher's Hydrosphere Study Guide for the Unit Test, 27 practice problems,
+for the test on Tuesday 12/15. The app had no Hydrosphere content at all.
+
+- **Read through Drive's text layer only.** The file is 16 MB, over the
+  download cap, so it could not be rendered. Its three picture questions
+  (which processes a row of pictures shows) were not seen, and the option
+  order could not be confirmed on every item. So this is **not** a
+  `guide:true` transcription: it is a study test asking the same skills fresh.
+- **The Drive copy is her filled-in one**, read for what it asks, never for
+  her marks (the v198 rule).
+- `science-hydrosphere.json` (`unit-sci-hydro`), built by
+  `tools/builders/build_sci_hydro.py`: 15 cards, 27 questions (one
+  `kind:'order'`, the lake-to-stream path), `round:12`, `prep:true`,
+  `quarter:2`, `libv:1`, no `status` (live), and a 12-item sort, "Up into the
+  air, or down to the ground?". It shelves as its own `Unit 4` science book,
+  matching the Drive folder.
+- **`FORBID` keeps the guide's own scenarios out of graded stems and options**
+  (glacier meltwater, Mt. Everest, the cloud moving to colder air, comet
+  tails, showering). It caught one clash on the first build.
+- **Two cards are ours, flagged `added`:** aquifers, and saturated ground (the
+  guide offers "Saturated" as an option without defining it).
+- **One item for a grown-up's eye, in the `parentNote`:** which store holds
+  the LEAST fresh water. The unit teaches soil and the atmosphere, which
+  matches the guide's own option wording and the current USGS chart; an older
+  chart lumps those into "other" and makes lakes and rivers smaller.
+
+`tools/test_sci_hydro.js` (17 assertions) pins the library entry and flags,
+the Unit 4 shelf, every guide topic on a card, the two added cards, no reused
+scenario, option shape and answer spread, the fresh-water and
+deposition/sublimation answers, the order question stored in order, a clean
+sort pass, a 12-question round, the deck, and a mark and name sweep.
+
+> `test_ux2.js` fails on 12/14 on the v216 build too: Spirit Week's five dress
+> days fill Coming up and push its seeded test row off the end. Calendar rot,
+> not a regression.
+
 ### The History teacher's note of 12/11: the Study Menu (v216)
 
 Chris pasted the History teacher's note of 12/11. The Colonial America quiz is

@@ -1,0 +1,907 @@
+{
+ "v": 4,
+ "records": {
+  "unit-sci-hydro": {
+   "id": "unit-sci-hydro",
+   "type": "unit",
+   "updatedAt": 1797196625757,
+   "classId": "science",
+   "quarter": 2,
+   "title": "Unit 4 · Hydrosphere Study Test",
+   "srcName": "Study guide.pdf (Science · Unit 4 - Hydrosphere, Drive)",
+   "source": "source",
+   "summary": {
+    "text": "The Hydrosphere study guide: what the hydrosphere is, salt and fresh water, where Earth’s fresh water is and which of it people use, watersheds, direct and indirect water use, saving water, and every process in the water cycle.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The Hydrosphere test on Tuesday asks all of this, and the water cycle is the bridge into weather and climate.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Say what the hydrosphere includes and how salt water differs from fresh water",
+     "from": "source"
+    },
+    {
+     "text": "Rank where Earth’s fresh water is stored, and say where people get theirs",
+     "from": "source"
+    },
+    {
+     "text": "Explain watersheds, direct and indirect use, and simple ways to save water",
+     "from": "source"
+    },
+    {
+     "text": "Name each water cycle process from a description of what the water does",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from \"Study guide.pdf\" in River's Science \"Unit 4 - Hydrosphere\" folder (12/13), the teacher's Hydrosphere Study Guide for the Unit Test. The copy in Drive is a filled-in one; it was read for what it asks, not for marks. It is 16 MB, too large to download, so it was read through Drive's text layer, and its three picture questions (which processes a row of pictures shows) could not be seen. Every question here uses a fresh scenario; the guide's own examples are not graded.\n\nOne item worth a look: which store holds the LEAST fresh water. The unit teaches soil and the atmosphere, which matches the guide's own option wording and the current USGS chart. An older, common chart lumps soil and air into \"other\" and shows lakes and rivers as smaller. If her class used that chart, the teacher's answer may differ.\n\nTwo cards are ours, and say so: aquifers, and saturated ground (the guide offers \"Saturated\" as an option without defining it). The test is Tuesday 12/15.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Read the cards, sort the twelve, then take the test. It runs about twelve questions a sitting.",
+    "minutes": 15,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Hydrosphere",
+     "def": "**All of Earth’s water: in the ground, on the surface, and in the air above it.**\n• Oceans, lakes, rivers, glaciers, groundwater, clouds and water vapor all count.\n• Salt water and fresh water, liquid, ice and gas.",
+     "hint": "Hydro means water. If it is water and it is on Earth, it belongs.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Salt water and fresh water",
+     "def": "**Salt water holds far more dissolved salts and minerals than fresh water.**\n• Salt water: the oceans.\n• Fresh water: glaciers, groundwater, lakes, rivers, rain.",
+     "hint": "Fresh water is not \"salt free\", it just has very little salt.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Water and land by the numbers",
+     "def": "**About 71% of Earth’s surface is water and about 29% is land.**\n• About 97.5% of all Earth’s water is salt water.\n• Only about 2.5% is fresh water.",
+     "hint": "71 and 29 add to 100. So do 97.5 and 2.5.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Where the fresh water is",
+     "def": "**Most fresh water is frozen in glaciers and ice caps; groundwater comes next.**\n• Glaciers and ice caps hold the most, about two thirds.\n• Groundwater holds most of the rest.\n• Lakes, rivers and wetlands hold a little; soil and the atmosphere hold the least.",
+     "hint": "Biggest to smallest: ice, ground, lakes and rivers, then soil and air.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "The fresh water people use",
+     "def": "**Mostly from lakes, rivers and some groundwater.**\n• Most fresh water is frozen or deep underground, so it is not easy to use.\n• Groundwater is pumped up from aquifers through wells.",
+     "hint": "Plenty of water on Earth; very little of it is ready to use.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Aquifer",
+     "def": "**An underground layer of rock, sand or gravel that holds groundwater.**\n• Wells reach down into aquifers.",
+     "hint": "A buried sponge of rock.",
+     "from": "added"
+    },
+    {
+     "id": "c6",
+     "term": "Watershed",
+     "def": "**All the land where water drains into the same river, lake or ocean.**\n• Every person on Earth lives in a watershed.\n• It includes towns, roads, farms and people, not just natural land.",
+     "hint": "Wherever you stand, the rain there drains somewhere. That somewhere names your watershed.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Direct and indirect water use",
+     "def": "**Direct use is water you use yourself; indirect use is water used to make things you use.**\n• Direct: drinking, cooking, washing, watering a garden.\n• Indirect: water used to grow food, make clothes, paper or electricity.",
+     "hint": "Did the water touch your hands? Direct. Was it used in a factory or field far away? Indirect.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Saving water",
+     "def": "**Simple changes in how people use water can help save it for everyone.**\n• Turn off the tap while brushing, take shorter showers, fix leaks.\n• Water plants in the cool morning so less evaporates.",
+     "hint": "Small changes, made by many people, add up.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "The water cycle",
+     "def": "**Where water is on Earth and how it moves from place to place.**\n• It is more complex than a simple circle: water can take many different paths.\n• Earth keeps about the same amount of water; the same water is used over and over.",
+     "hint": "Not a circle, a web of paths.",
+     "from": "source"
+    },
+    {
+     "id": "c10",
+     "term": "What makes water move",
+     "def": "**Heat energy from the Sun and Earth’s gravity.**\n• The Sun’s heat lifts water up as vapor.\n• Gravity pulls it back down and downhill.",
+     "hint": "Sun lifts, gravity drops.",
+     "from": "source"
+    },
+    {
+     "id": "c11",
+     "term": "Going up into the air",
+     "def": "**Evaporation, transpiration and sublimation all turn water into vapor.**\n• Evaporation: liquid water on the surface becomes gas.\n• Transpiration: water leaves plant leaves as gas.\n• Sublimation: ice turns straight into gas, with no melting.",
+     "hint": "TRANSpiration is plants; SUBlimation skips the liquid.",
+     "from": "source"
+    },
+    {
+     "id": "c12",
+     "term": "Changes up in the sky",
+     "def": "**Condensation, freezing and deposition happen as water vapor and clouds cool.**\n• Condensation: vapor becomes liquid droplets, forming clouds.\n• Freezing: liquid droplets turn to ice.\n• Deposition: vapor turns straight into ice, with no liquid in between.",
+     "hint": "Deposition is the reverse of sublimation.",
+     "from": "source"
+    },
+    {
+     "id": "c13",
+     "term": "Coming back down",
+     "def": "**Precipitation, runoff, infiltration and stream flow bring water down and across the land.**\n• Precipitation: rain, snow, sleet or hail falling from clouds.\n• Runoff: water flowing downhill over the ground.\n• Infiltration: water soaking down into the ground.\n• Stream flow: water moving along in streams and rivers.",
+     "hint": "Over the ground is runoff; into the ground is infiltration.",
+     "from": "source"
+    },
+    {
+     "id": "c14",
+     "term": "Saturated ground",
+     "def": "**Soil that is so full of water it cannot soak up any more.**\n• Once the ground is saturated, new rain becomes runoff.",
+     "hint": "A soaked sponge cannot take another drop.",
+     "from": "added"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which of these is NOT part of the hydrosphere?",
+     "opts": [
+      "Sand in a desert dune",
+      "Water vapor in a cloud",
+      "Ice on a mountain top",
+      "Water in an underground aquifer"
+     ],
+     "ans": 0,
+     "hint": "The hydrosphere is water, wherever it is.",
+     "steps": [
+      "The hydrosphere is all of Earth’s water, in, on and above the surface.",
+      "A cloud, mountain ice and an aquifer all hold water.",
+      "Dry sand is rock, not water.",
+      "So sand in a desert dune is not part of it."
+     ],
+     "ex": {
+      "main": "**Water vapor, ice and groundwater are all water, so they are all part of the hydrosphere.** Sand is broken rock.",
+      "tip": "Water in any form, anywhere on Earth, counts."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What makes ocean water different from the water in a river?",
+     "opts": [
+      "It is always much colder than river water",
+      "It holds far more dissolved salts and minerals",
+      "It has no living things in it at all",
+      "It never evaporates into the air"
+     ],
+     "ans": 1,
+     "hint": "Think about the taste of seawater.",
+     "steps": [
+      "Ocean water is salt water.",
+      "River water is fresh water.",
+      "The difference is how much dissolved salt and minerals each holds.",
+      "Ocean water holds far more."
+     ],
+     "ex": {
+      "main": "**Salt water holds far more dissolved salts and minerals than fresh water.** That is the difference, not temperature or life.",
+      "tip": "Fresh water still has a little salt, just much less."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Water covers about 71% of Earth’s surface. About how much of the surface is land?",
+     "opts": [
+      "50%",
+      "71%",
+      "29%",
+      "97.5%"
+     ],
+     "ans": 2,
+     "hint": "The two parts make the whole surface.",
+     "steps": [
+      "Water and land together make 100% of the surface.",
+      "Water is about 71%.",
+      "100 − 71 = 29.",
+      "So land is about 29%."
+     ],
+     "ex": {
+      "main": "**Land and water together cover the whole surface, so land is 100% minus 71%, about 29%.**",
+      "tip": "97.5% is a different fact: how much of the water is salty."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Of all the water on Earth, about how much is salt water?",
+     "opts": [
+      "50%",
+      "71%",
+      "2.5%",
+      "97.5%"
+     ],
+     "ans": 3,
+     "hint": "Almost all of it.",
+     "steps": [
+      "Most of Earth’s water is in the oceans.",
+      "Ocean water is salt water.",
+      "Only about 2.5% is fresh.",
+      "So about 97.5% is salt water."
+     ],
+     "ex": {
+      "main": "**The oceans hold nearly all Earth’s water, so about 97.5% is salt water and only about 2.5% is fresh.**",
+      "tip": "71% is how much of the SURFACE is covered by water, a different number."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Where is most of Earth’s salt water found?",
+     "opts": [
+      "In the oceans",
+      "In lakes",
+      "In glaciers",
+      "In groundwater"
+     ],
+     "ans": 0,
+     "hint": "Where is the water salty?",
+     "steps": [
+      "Salt water has lots of dissolved salt.",
+      "Lakes, glaciers and most groundwater are fresh.",
+      "The oceans are salty.",
+      "So most salt water is in the oceans."
+     ],
+     "ex": {
+      "main": "**Nearly all salt water is in the oceans.** Most lakes are fresh water.",
+      "tip": "A few lakes are salty, but they are tiny next to the oceans."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which place holds the MOST of Earth’s fresh water?",
+     "opts": [
+      "Groundwater",
+      "Glaciers and ice caps",
+      "Lakes, rivers and wetlands",
+      "Soil and the atmosphere"
+     ],
+     "ans": 1,
+     "hint": "Most fresh water is frozen.",
+     "steps": [
+      "Fresh water is about 2.5% of all water.",
+      "About two thirds of that is frozen in glaciers and ice caps.",
+      "Groundwater is next.",
+      "So glaciers and ice caps hold the most."
+     ],
+     "ex": {
+      "main": "**Glaciers and ice caps hold the largest share of fresh water, about two thirds.** Groundwater is second.",
+      "tip": "Biggest to smallest: ice, ground, lakes and rivers, soil and air."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which place holds the LEAST of Earth’s fresh water?",
+     "opts": [
+      "Groundwater",
+      "Glaciers and ice caps",
+      "Soil and the atmosphere",
+      "Lakes, rivers and wetlands"
+     ],
+     "ans": 2,
+     "hint": "Think about the bottom of the list.",
+     "steps": [
+      "Glaciers and ice caps hold the most.",
+      "Groundwater comes next.",
+      "Lakes, rivers and wetlands hold a little.",
+      "Soil and the atmosphere hold the least."
+     ],
+     "ex": {
+      "main": "**Soil moisture and water vapor in the atmosphere are the smallest stores of fresh water.**",
+      "tip": "A cloud looks huge, but the water in all the air is a tiny share."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "There is plenty of fresh water on Earth. Why can people use only a small part of it?",
+     "opts": [
+      "Fresh water is only found near the oceans",
+      "Most of it is floating in clouds",
+      "Fresh water turns salty after a few days",
+      "Most of it is frozen in ice or deep underground"
+     ],
+     "ans": 3,
+     "hint": "Where is most fresh water stored?",
+     "steps": [
+      "Most fresh water is in glaciers and ice caps.",
+      "Much of the rest is deep groundwater.",
+      "Frozen or deep water is hard to reach and use.",
+      "So only a small part is easy to use."
+     ],
+     "ex": {
+      "main": "**Most fresh water is locked in ice or deep underground, so only a small share is readily available.**",
+      "tip": "Lots of water on Earth does not mean lots of water ready to use."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Where does most of the fresh water that people use come from?",
+     "opts": [
+      "Lakes, rivers and some groundwater",
+      "Glaciers and polar ice caps",
+      "Ocean water straight from the sea",
+      "Clouds, fog and morning dew"
+     ],
+     "ans": 0,
+     "hint": "Where can people actually reach it?",
+     "steps": [
+      "People need water they can reach.",
+      "Ice caps are frozen and far away.",
+      "Ocean water is salty.",
+      "So people mostly use lakes, rivers and some groundwater."
+     ],
+     "ex": {
+      "main": "**Lakes and rivers are easy to reach, and wells pump up some groundwater.** That is where most of the water people use comes from.",
+      "tip": "Wells reach groundwater in aquifers."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Rain falling anywhere in a town drains into the same creek, and the creek flows into one river. What is all that land called?",
+     "opts": [
+      "An aquifer",
+      "A watershed",
+      "A glacier",
+      "A reservoir"
+     ],
+     "ans": 1,
+     "hint": "It is the land that sheds water into the same place.",
+     "steps": [
+      "The land drains into one creek and one river.",
+      "Land that drains to the same body of water is a watershed.",
+      "An aquifer is underground rock holding water.",
+      "So it is a watershed."
+     ],
+     "ex": {
+      "main": "**A watershed is all the land that drains into the same river, lake or ocean.**",
+      "tip": "An aquifer is underground; a watershed is the land on top."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which statement about watersheds is true?",
+     "opts": [
+      "Only people who live near a river live in a watershed",
+      "A watershed includes only forests and other natural land",
+      "A watershed includes towns, roads and farms as well as natural land",
+      "A watershed is the water stored inside an aquifer"
+     ],
+     "ans": 2,
+     "hint": "Does a city stop rain from draining somewhere?",
+     "steps": [
+      "Rain drains somewhere wherever it falls.",
+      "That includes towns, roads and farms.",
+      "So every place, and every person, is in a watershed.",
+      "A watershed includes people and what they build."
+     ],
+     "ex": {
+      "main": "**Every place on land drains somewhere, so a watershed includes people and everything they build, and every person lives in one.**",
+      "tip": "Pollution on a street can travel through the watershed to a river."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is an example of DIRECT water use?",
+     "opts": [
+      "Producing electricity at a power plant",
+      "Growing cotton to make jeans",
+      "Making the paper in a notebook",
+      "Brushing your teeth"
+     ],
+     "ans": 3,
+     "hint": "Direct means you use the water yourself.",
+     "steps": [
+      "Direct use is water you use yourself.",
+      "Indirect use is water used to make things.",
+      "Brushing your teeth uses water right in your hands.",
+      "So brushing your teeth is direct."
+     ],
+     "ex": {
+      "main": "**Brushing your teeth uses water yourself.** Jeans, paper and electricity all took water to make, which is indirect use.",
+      "tip": "Ask: did the water touch my hands?"
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is an example of INDIRECT water use?",
+     "opts": [
+      "The water used on a farm to grow the apples you eat",
+      "Filling a glass of water to drink with lunch",
+      "Washing your hands with soap before dinner",
+      "Rinsing carrots in the kitchen sink at home"
+     ],
+     "ans": 0,
+     "hint": "Indirect use happens somewhere else, to make something.",
+     "steps": [
+      "Indirect use is water used to make or grow things you use.",
+      "A farm used water to grow the apples.",
+      "Drinking, washing and rinsing use water yourself.",
+      "So the farm water is indirect."
+     ],
+     "ex": {
+      "main": "**The farm used water to grow the apples you eat, so that is indirect use.** The other three are direct.",
+      "tip": "Food, clothes and electricity all carry hidden water."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which simple change helps save water?",
+     "opts": [
+      "Running the dishwasher half full",
+      "Turning off the tap while you brush",
+      "Leaving the hose running",
+      "Watering the lawn at noon"
+     ],
+     "ans": 1,
+     "hint": "Which one uses less water?",
+     "steps": [
+      "Saving water means using less.",
+      "Half-full loads and a running hose use more.",
+      "Watering at noon loses more to evaporation.",
+      "Turning off the tap saves water."
+     ],
+     "ex": {
+      "main": "**Turning off the tap while brushing saves water.** Simple changes like this, made by many people, help everyone.",
+      "tip": "Water plants in the cool morning so less evaporates."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What two things keep water moving through the water cycle?",
+     "opts": [
+      "Wind, earthquakes and erupting volcanoes",
+      "The Moon’s gravity and the salt in the ocean",
+      "Heat energy from the Sun and Earth’s gravity",
+      "Clouds, thunder and flashes of lightning"
+     ],
+     "ans": 2,
+     "hint": "One lifts water up, one pulls it down.",
+     "steps": [
+      "The Sun’s heat turns water into vapor that rises.",
+      "Gravity pulls precipitation down.",
+      "Gravity also pulls water downhill.",
+      "So the Sun and gravity drive the cycle."
+     ],
+     "ex": {
+      "main": "**Heat from the Sun lifts water up as vapor, and Earth’s gravity pulls it back down and downhill.**",
+      "tip": "Sun lifts, gravity drops."
+     }
+    },
+    {
+     "id": "q15",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A puddle on the playground is gone by the end of a hot, sunny afternoon. What happened to the water?",
+     "opts": [
+      "Precipitation",
+      "Infiltration",
+      "Condensation",
+      "Evaporation"
+     ],
+     "ans": 3,
+     "hint": "It went up into the air.",
+     "steps": [
+      "The puddle was liquid water on the surface.",
+      "The Sun’s heat warmed it.",
+      "Liquid water turned into water vapor.",
+      "That is evaporation."
+     ],
+     "ex": {
+      "main": "**Liquid water on the surface turned into water vapor in the air.** That is evaporation.",
+      "tip": "On a sunny paved playground, little soaks in."
+     }
+    },
+    {
+     "id": "q16",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a hot day, a cornfield gives off water vapor from the leaves of its plants. What process is this?",
+     "opts": [
+      "Transpiration",
+      "Evaporation",
+      "Sublimation",
+      "Condensation"
+     ],
+     "ans": 0,
+     "hint": "Plants have their own word.",
+     "steps": [
+      "The water comes out of plant leaves.",
+      "It leaves as a gas.",
+      "Water leaving plants as gas is transpiration.",
+      "So the answer is transpiration."
+     ],
+     "ex": {
+      "main": "**Water leaving the leaves of plants as vapor is transpiration.** Evaporation is from water on the ground or a surface.",
+      "tip": "TRANSpiration: water TRAveling out of plaNtS."
+     }
+    },
+    {
+     "id": "q17",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a cold, dry, windy day, snow on a rooftop slowly disappears without ever melting into a puddle. What process is this?",
+     "opts": [
+      "Evaporation",
+      "Sublimation",
+      "Deposition",
+      "Runoff"
+     ],
+     "ans": 1,
+     "hint": "It went from ice to gas and skipped the liquid.",
+     "steps": [
+      "The snow is solid ice.",
+      "It never became liquid water.",
+      "Ice turning straight into gas is sublimation.",
+      "So the answer is sublimation."
+     ],
+     "ex": {
+      "main": "**Solid ice turning straight into vapor, with no liquid in between, is sublimation.**",
+      "tip": "Deposition is the reverse: vapor straight to ice."
+     }
+    },
+    {
+     "id": "q18",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a freezing night, water vapor in the air turns straight into feathery ice crystals on a car window, with no liquid in between. What process is this?",
+     "opts": [
+      "Condensation",
+      "Sublimation",
+      "Deposition",
+      "Freezing"
+     ],
+     "ans": 2,
+     "hint": "Gas to solid, skipping the liquid.",
+     "steps": [
+      "The water started as vapor, a gas.",
+      "It ended as ice, a solid.",
+      "It never became liquid.",
+      "Gas straight to solid is deposition."
+     ],
+     "ex": {
+      "main": "**Water vapor becoming ice with no liquid stage is deposition, the reverse of sublimation.**",
+      "tip": "Freezing starts from a liquid."
+     }
+    },
+    {
+     "id": "q19",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "As warm, moist air rises over a mountain and cools, tiny water droplets form a cloud. What process is this?",
+     "opts": [
+      "Transpiration",
+      "Evaporation",
+      "Infiltration",
+      "Condensation"
+     ],
+     "ans": 3,
+     "hint": "Gas is turning back into liquid.",
+     "steps": [
+      "The air holds water vapor, a gas.",
+      "As it cools, the vapor turns into tiny liquid droplets.",
+      "Gas becoming liquid is condensation.",
+      "So the cloud forms by condensation."
+     ],
+     "ex": {
+      "main": "**Water vapor cooling into liquid droplets is condensation.** That is how clouds form.",
+      "tip": "The same thing makes drops on a cold glass."
+     }
+    },
+    {
+     "id": "q20",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "After a storm, rainwater soaks down into a garden’s soil. What process is this?",
+     "opts": [
+      "Infiltration",
+      "Runoff",
+      "Transpiration",
+      "Stream flow"
+     ],
+     "ans": 0,
+     "hint": "The water went INTO the ground.",
+     "steps": [
+      "The water is moving down into the soil.",
+      "Moving into the ground is infiltration.",
+      "Runoff flows over the ground instead.",
+      "So this is infiltration."
+     ],
+     "ex": {
+      "main": "**Water soaking down into the ground is infiltration.** Water flowing across the top is runoff.",
+      "tip": "INfiltration goes IN."
+     }
+    },
+    {
+     "id": "q21",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "During a storm, rain flows across a parking lot and down the street into a drain. What process is this?",
+     "opts": [
+      "Infiltration",
+      "Runoff",
+      "Evaporation",
+      "Precipitation"
+     ],
+     "ans": 1,
+     "hint": "It is flowing over the surface.",
+     "steps": [
+      "The pavement does not let water soak in.",
+      "Gravity pulls the water downhill.",
+      "Water flowing over the land is runoff.",
+      "So this is runoff."
+     ],
+     "ex": {
+      "main": "**Water flowing over the surface, pulled downhill by gravity, is runoff.**",
+      "tip": "Pavement turns most rain into runoff."
+     }
+    },
+    {
+     "id": "q22",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Hail drops out of a thunderstorm cloud onto a roof. What part of the water cycle is this?",
+     "opts": [
+      "Deposition",
+      "Condensation",
+      "Precipitation",
+      "Runoff"
+     ],
+     "ans": 2,
+     "hint": "Anything that falls from a cloud.",
+     "steps": [
+      "Water is falling from a cloud.",
+      "Rain, snow, sleet and hail are all falling water.",
+      "Falling water is precipitation.",
+      "So hail is precipitation."
+     ],
+     "ex": {
+      "main": "**Hail is water falling from a cloud, so it is precipitation, just like rain and snow.**",
+      "tip": "Precipitation comes in four main kinds: rain, snow, sleet and hail."
+     }
+    },
+    {
+     "id": "q23",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "After three days of rain, the soil in a field cannot soak up any more water. What happens to the next rain that falls there?",
+     "opts": [
+      "It becomes salt water",
+      "More of it soaks into the ground",
+      "It all turns into water vapor at once",
+      "More of it becomes runoff"
+     ],
+     "ans": 3,
+     "hint": "The ground is full.",
+     "steps": [
+      "Soil that cannot hold more water is saturated.",
+      "Saturated ground cannot take in more water.",
+      "So less infiltrates.",
+      "More of the rain flows over the surface as runoff."
+     ],
+     "ex": {
+      "main": "**Saturated ground cannot soak up more water, so new rain flows over the surface as runoff.**",
+      "tip": "That is why long rains can cause floods."
+     }
+    },
+    {
+     "id": "q24",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which statement about the water cycle is true?",
+     "opts": [
+      "Water can take many different paths, not just one circle",
+      "Water always goes from ocean to cloud to rain and straight back to the ocean",
+      "Every drop of water goes through every step in the same order",
+      "Water only moves during rainstorms"
+     ],
+     "ans": 0,
+     "hint": "Think about all the places one raindrop could go.",
+     "steps": [
+      "A raindrop can soak in, run off, or be taken up by a plant.",
+      "It can sit in a glacier for years.",
+      "So there is no single path.",
+      "The water cycle is more complex than a simple circle."
+     ],
+     "ex": {
+      "main": "**Water can move in many ways: soak in, run off, freeze, be used by plants.** The cycle is more complex than one simple circle.",
+      "tip": "The water cycle is a web of paths."
+     }
+    },
+    {
+     "id": "q25",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Does Earth get a lot of brand-new water every year?",
+     "opts": [
+      "Yes, every rainstorm makes brand-new water in the sky",
+      "No, the same water keeps moving through the water cycle",
+      "Yes, the oceans make new water every single night",
+      "No, Earth loses about half its water every year"
+     ],
+     "ans": 1,
+     "hint": "Think about where rain comes from.",
+     "steps": [
+      "Rain comes from water that evaporated earlier.",
+      "It falls, flows and evaporates again.",
+      "The water is recycled, not made new.",
+      "Earth keeps about the same amount of water."
+     ],
+     "ex": {
+      "main": "**Earth keeps about the same amount of water.** The same water is used over and over as it moves through the cycle.",
+      "tip": "The water you drink may once have been in a glacier."
+     }
+    },
+    {
+     "id": "q26",
+     "lv": 2,
+     "from": "source",
+     "kind": "order",
+     "q": "Put these in the order they happen, starting with water in a lake.",
+     "opts": [
+      "The lake water evaporates into vapor",
+      "The vapor condenses into a cloud",
+      "Rain falls as precipitation",
+      "The rain runs off downhill into a stream"
+     ],
+     "ans": 0,
+     "hint": "Up, cool, fall, flow.",
+     "steps": [
+      "The Sun warms the lake and water evaporates.",
+      "The vapor rises, cools and condenses into a cloud.",
+      "The cloud drops rain: precipitation.",
+      "The rain flows downhill as runoff into a stream."
+     ],
+     "ex": {
+      "main": "**Evaporation lifts the water, condensation makes the cloud, precipitation brings it down, and runoff carries it downhill.**",
+      "tip": "Sun lifts, gravity drops."
+     }
+    }
+   ],
+   "round": 12,
+   "libv": 1,
+   "prep": true,
+   "sorts": [
+    {
+     "id": "s1",
+     "title": "Up into the air, or down to the ground?",
+     "a": "Up into the air",
+     "b": "Down to the ground",
+     "items": [
+      {
+       "t": "A puddle shrinks on a hot afternoon",
+       "k": "a",
+       "why": "Liquid water becoming vapor: evaporation."
+      },
+      {
+       "t": "Tree leaves give off water vapor",
+       "k": "a",
+       "why": "Water leaving plants as gas: transpiration."
+      },
+      {
+       "t": "Snow turns straight into vapor",
+       "k": "a",
+       "why": "Ice to gas with no liquid: sublimation."
+      },
+      {
+       "t": "A wet sidewalk dries in the sun",
+       "k": "a",
+       "why": "The water on it evaporates."
+      },
+      {
+       "t": "Wet laundry dries on a line",
+       "k": "a",
+       "why": "The water evaporates into the air."
+      },
+      {
+       "t": "Sweat dries off your arm",
+       "k": "a",
+       "why": "The sweat evaporates."
+      },
+      {
+       "t": "Rain drops from a cloud",
+       "k": "b",
+       "why": "Precipitation brings water down."
+      },
+      {
+       "t": "Hail bounces off a roof",
+       "k": "b",
+       "why": "Hail is precipitation."
+      },
+      {
+       "t": "Rain soaks into a garden",
+       "k": "b",
+       "why": "Infiltration moves water down into the ground."
+      },
+      {
+       "t": "Meltwater flows downhill over rocks",
+       "k": "b",
+       "why": "Runoff, pulled downhill by gravity."
+      },
+      {
+       "t": "Water trickles into an aquifer",
+       "k": "b",
+       "why": "Infiltration down to groundwater."
+      },
+      {
+       "t": "A river carries water to the sea",
+       "k": "b",
+       "why": "Stream flow moves water downhill."
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
