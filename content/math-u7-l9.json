@@ -1,0 +1,551 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u9": {
+   "id": "unit-m7u9",
+   "type": "unit",
+   "updatedAt": 1797526438433,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 9: Model Subtracting Mixed Numbers",
+   "srcName": "Lesson 7-9 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting mixed numbers (Drive)",
+   "summary": {
+    "text": "Lesson 7-9 practice pages: modeling the difference of two mixed numbers with fraction strips, deciding when 1 whole must be renamed as fraction pieces, crossing out the amount subtracted, and word problems comparing distances and lengths.",
+    "from": "source"
+   },
+   "why": {
+    "text": "The model shows what renaming a whole really means, which is the step most subtraction mistakes skip.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Model subtraction of mixed numbers with fraction strips",
+     "from": "source"
+    },
+    {
+     "text": "Decide when to rename 1 whole as fraction pieces",
+     "from": "source"
+    },
+    {
+     "text": "Subtract mixed numbers with unlike denominators",
+     "from": "source"
+    },
+    {
+     "text": "Solve comparison word problems by subtracting",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-9 practice pages in the Unit 7 folder, read for what they ask, not for the answers written on them. The numbers are fresh, not the pages' own. Every wrong option on a worked difference comes from a named slip: subtracting the smaller fraction from the larger instead of renaming, renaming a whole but never taking 1 from the whole number, renaming the whole as 10 pieces, or adding instead of subtracting.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Build the first number, rename a whole if you run short, cross out, and count what is left.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Model the starting number",
+     "def": "**Model only the number you subtract from, then cross out the amount you take away.**\n• What is left is the difference.",
+     "hint": "Build one number, take part away.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Same-size pieces",
+     "def": "**Rename both fractions with a common denominator first: 3 1/2 − 1 1/6 becomes 3 3/6 − 1 1/6.**",
+     "hint": "Match the strips before you cross out.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "No renaming needed",
+     "def": "**If the first fraction is the bigger one, subtract the fractions, then the wholes.**\n• 4 5/8 − 1 3/8 = 3 2/8, which is 3 1/4.",
+     "hint": "Enough pieces? Just take them.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Rename 1 whole",
+     "def": "**If you need to take away more of a fraction than you have, break 1 whole into fraction pieces.**\n• 3 1/4 becomes 2 5/4.\n• The value stays the same.",
+     "hint": "One whole is a full set of pieces.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Renaming 1 whole in 5 1/4 − 2 5/6",
+       "head": [
+        "",
+        "Wholes",
+        "Twelfths"
+       ],
+       "rows": [
+        [
+         "5 1/4",
+         "5",
+         "3"
+        ],
+        [
+         "Rename 1 whole",
+         "4",
+         "3 + 12 = 15"
+        ],
+        [
+         "Take away 2 5/6",
+         "2",
+         "10"
+        ],
+        [
+         "Left",
+         "2",
+         "5"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         3,
+         1
+        ],
+        [
+         3,
+         2
+        ]
+       ],
+       "note": "So the difference is 2 5/12."
+      }
+     }
+    },
+    {
+     "id": "c4",
+     "term": "Never swap the fractions",
+     "def": "**Always subtract the fraction you take away from the fraction you have, even when it is smaller.**\n• Swapping them makes the answer too big.",
+     "hint": "Top minus bottom, in order.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Count up on a number line",
+     "def": "**To find 4 1/6 − 2 2/3, count up from 2 2/3: 1/3 to reach 3, 1 more to reach 4, then 1/6.**\n• 1/3 + 1 + 1/6 is 1 1/2.",
+     "hint": "Jump to whole numbers first.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "A difference less than 1",
+     "def": "**When the whole numbers are 1 apart and you rename, the answer can be less than 1.**\n• 3 1/5 − 2 3/5 = 3/5.",
+     "hint": "Wholes can cancel out.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "How much farther or longer",
+     "def": "**\"How much farther\" or \"how much longer\" means subtract the smaller amount from the larger.**",
+     "hint": "Compare means subtract.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Check by adding",
+     "def": "**Add the difference to the amount you took away; you should get the number you started with.**\n• 6 1/4 − 2 5/8 = 3 5/8, and 3 5/8 + 2 5/8 = 6 1/4.",
+     "hint": "Add back to check.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which subtraction needs 1 whole renamed as fraction pieces?",
+     "opts": [
+      "5 1/3 − 2 3/4",
+      "5 3/4 − 2 1/3",
+      "6 5/6 − 4 1/2",
+      "7 2/3 − 3 1/6"
+     ],
+     "ans": 0,
+     "hint": "Rename each pair of fractions with a common denominator and compare.",
+     "steps": [
+      "1/3 is 4/12 and 3/4 is 9/12: 4/12 is less than 9/12.",
+      "3/4 is more than 1/3, 5/6 is more than 1/2, and 2/3 is more than 1/6.",
+      "Only 5 1/3 − 2 3/4 takes away more of a fraction than it has."
+     ],
+     "ex": {
+      "main": "**5 1/3 − 2 3/4.** 1/3 is less than 3/4, so a whole has to be broken into twelfths first. In the others, the first fraction is already the bigger one.",
+      "tip": "Rename when the fraction you take away is bigger than the one you have."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In a model of 4 1/5, you break 1 whole into fifths so you can take some away. What does the model show now?",
+     "opts": [
+      "4 wholes and 6/5",
+      "3 wholes and 6/5",
+      "3 wholes and 1/5",
+      "3 wholes and 5/5"
+     ],
+     "ans": 1,
+     "hint": "One whole leaves the wholes and joins the fifths as 5/5.",
+     "steps": [
+      "Breaking 1 whole leaves 3 wholes.",
+      "That whole becomes 5/5.",
+      "5/5 + 1/5 = 6/5.",
+      "So the model shows 3 wholes and 6/5."
+     ],
+     "ex": {
+      "main": "**3 wholes and 6/5.** The value has not changed: it is still 4 1/5. Keeping 4 wholes double-counts the broken one; 3 and 1/5 or 3 and 5/5 lose pieces.",
+      "tip": "Renaming moves a whole into the fraction part. Nothing is lost."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ravi walks 3 3/4 miles and Gwen walks 5 1/8 miles. Which tells how much farther Gwen walks?",
+     "opts": [
+      "5 1/8 + 3 3/4",
+      "3 3/4 − 5 1/8",
+      "5 1/8 − 3 3/4",
+      "5 3/4 − 3 1/8"
+     ],
+     "ans": 2,
+     "hint": "\"How much farther\" compares two distances.",
+     "steps": [
+      "Gwen walks farther, so start with her distance.",
+      "Take away Ravi's distance.",
+      "So the expression is 5 1/8 − 3 3/4.",
+      "5 1/8 − 3 3/4 = 1 3/8 miles."
+     ],
+     "ex": {
+      "main": "**5 1/8 − 3 3/4.** Start with the larger distance and subtract the smaller. Adding gives the total; swapping the fractions between the numbers changes both distances.",
+      "tip": "\"How much farther\" means subtract the smaller from the larger."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Pia found 6 1/4 − 2 5/8 = 3 5/8. Which addition checks her answer?",
+     "opts": [
+      "2 5/8 + 6 1/4 = 3 5/8",
+      "3 5/8 + 6 1/4 = 2 5/8",
+      "6 1/4 + 2 5/8 = 3 5/8",
+      "3 5/8 + 2 5/8 = 6 1/4"
+     ],
+     "ans": 3,
+     "hint": "Add the difference to the number that was taken away.",
+     "steps": [
+      "The difference plus the part taken away gives back the start.",
+      "5/8 + 5/8 = 10/8, which is 1 2/8.",
+      "3 5/8 + 2 5/8 = 6 1/4.",
+      "It matches, so her answer is right."
+     ],
+     "ex": {
+      "main": "**3 5/8 + 2 5/8 = 6 1/4.** Adding the difference to what was taken away rebuilds the starting number. The other sentences add the wrong pair.",
+      "tip": "Check subtraction by adding back."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5 1/4 − 2 5/6?",
+     "opts": [
+      "2 5/12",
+      "3 7/12",
+      "3 5/12",
+      "2 1/4"
+     ],
+     "ans": 0,
+     "hint": "Twelfths: 1/4 is 3/12 and 5/6 is 10/12. Is 3/12 enough?",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 1/4 is 3/12 and 5/6 is 10/12.",
+      "3/12 is less than 10/12, so rename 1 whole: 5 3/12 becomes 4 15/12.",
+      "Subtract the fractions: 15/12 − 10/12 = 5/12.",
+      "Subtract the whole numbers: 4 − 2 = 2.",
+      "So 5 1/4 − 2 5/6 = 2 5/12.",
+      "Check by adding: 2 5/12 + 2 5/6 = 5 1/4."
+     ],
+     "ex": {
+      "main": "**2 5/12.** So 5 1/4 − 2 5/6 = 2 5/12. The wrong answers come from real slips: 3 7/12 is subtracting the smaller fraction from the larger instead of renaming a whole; 3 5/12 is renaming a whole as fraction pieces but never taking 1 from the whole number; 2 1/4 is renaming the whole as 10 pieces instead of a full set of pieces.",
+      "tip": "Rename a whole when the top fraction is too small."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 4 2/5 − 1 7/10?",
+     "opts": [
+      "3 3/10",
+      "2 7/10",
+      "3 7/10",
+      "6 1/10"
+     ],
+     "ans": 1,
+     "hint": "2/5 is 4/10. Can you take 7/10 from it?",
+     "steps": [
+      "Rename the fractions with a common denominator of 10: 2/5 is 4/10 and 7/10 is 7/10.",
+      "4/10 is less than 7/10, so rename 1 whole: 4 4/10 becomes 3 14/10.",
+      "Subtract the fractions: 14/10 − 7/10 = 7/10.",
+      "Subtract the whole numbers: 3 − 1 = 2.",
+      "So 4 2/5 − 1 7/10 = 2 7/10.",
+      "Check by adding: 2 7/10 + 1 7/10 = 4 2/5."
+     ],
+     "ex": {
+      "main": "**2 7/10.** So 4 2/5 − 1 7/10 = 2 7/10. The wrong answers come from real slips: 3 3/10 is subtracting the smaller fraction from the larger instead of renaming a whole; 3 7/10 is renaming a whole as fraction pieces but never taking 1 from the whole number; 6 1/10 is adding instead of subtracting.",
+      "tip": "Break a whole into tenths when you run short."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 6 3/4 − 2 1/6?",
+     "opts": [
+      "3 7/12",
+      "8 11/12",
+      "4 7/12",
+      "4 1/3"
+     ],
+     "ans": 2,
+     "hint": "Twelfths: is 9/12 enough to take 2/12 from?",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 3/4 is 9/12 and 1/6 is 2/12.",
+      "Subtract the fractions: 9/12 − 2/12 = 7/12.",
+      "Subtract the whole numbers: 6 − 2 = 4.",
+      "So 6 3/4 − 2 1/6 = 4 7/12.",
+      "Check by adding: 4 7/12 + 2 1/6 = 6 3/4."
+     ],
+     "ex": {
+      "main": "**4 7/12.** So 6 3/4 − 2 1/6 = 4 7/12. The wrong answers come from real slips: 8 11/12 is adding instead of subtracting; 3 7/12 is taking 1 from the wholes when no renaming was needed; 4 1/3 is subtracting the numerators over the bigger denominator without renaming.",
+      "tip": "Only rename a whole when you need to."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7 1/8 − 4 1/2?",
+     "opts": [
+      "2 7/8",
+      "3 3/8",
+      "3 5/8",
+      "2 5/8"
+     ],
+     "ans": 3,
+     "hint": "1/2 is 4/8. Is 1/8 enough?",
+     "steps": [
+      "Rename the fractions with a common denominator of 8: 1/8 is 1/8 and 1/2 is 4/8.",
+      "1/8 is less than 4/8, so rename 1 whole: 7 1/8 becomes 6 9/8.",
+      "Subtract the fractions: 9/8 − 4/8 = 5/8.",
+      "Subtract the whole numbers: 6 − 4 = 2.",
+      "So 7 1/8 − 4 1/2 = 2 5/8.",
+      "Check by adding: 2 5/8 + 4 1/2 = 7 1/8."
+     ],
+     "ex": {
+      "main": "**2 5/8.** So 7 1/8 − 4 1/2 = 2 5/8. The wrong answers come from real slips: 3 3/8 is subtracting the smaller fraction from the larger instead of renaming a whole; 3 5/8 is renaming a whole as fraction pieces but never taking 1 from the whole number; 2 7/8 is renaming the whole as 10 pieces instead of a full set of pieces.",
+      "tip": "A whole is 8/8 here, not 10/8."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ribbon is 4 1/6 feet long. Mia cuts off 2 3/4 feet for a bow. How much ribbon is left?",
+     "opts": [
+      "1 5/12 feet",
+      "2 7/12 feet",
+      "2 5/12 feet",
+      "6 11/12 feet"
+     ],
+     "ans": 0,
+     "hint": "Twelfths: 1/6 is 2/12 and 3/4 is 9/12.",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 1/6 is 2/12 and 3/4 is 9/12.",
+      "2/12 is less than 9/12, so rename 1 whole: 4 2/12 becomes 3 14/12.",
+      "Subtract the fractions: 14/12 − 9/12 = 5/12.",
+      "Subtract the whole numbers: 3 − 2 = 1.",
+      "So 4 1/6 − 2 3/4 = 1 5/12, so the answer is 1 5/12 feet."
+     ],
+     "ex": {
+      "main": "**1 5/12 feet.** The wrong answers come from real slips: 2 7/12 feet is subtracting the smaller fraction from the larger instead of renaming a whole; 2 5/12 feet is renaming a whole as fraction pieces but never taking 1 from the whole number; 6 11/12 feet is adding instead of subtracting.",
+      "tip": "\"Left\" means subtract what was cut off."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A sunflower grew 8 1/10 inches in May and 5 4/5 inches in June. How much more did it grow in May?",
+     "opts": [
+      "3 7/10 inches",
+      "2 3/10 inches",
+      "3 3/10 inches",
+      "13 9/10 inches"
+     ],
+     "ans": 1,
+     "hint": "4/5 is 8/10. Is 1/10 enough?",
+     "steps": [
+      "Rename the fractions with a common denominator of 10: 1/10 is 1/10 and 4/5 is 8/10.",
+      "1/10 is less than 8/10, so rename 1 whole: 8 1/10 becomes 7 11/10.",
+      "Subtract the fractions: 11/10 − 8/10 = 3/10.",
+      "Subtract the whole numbers: 7 − 5 = 2.",
+      "So 8 1/10 − 5 4/5 = 2 3/10, so the answer is 2 3/10 inches."
+     ],
+     "ex": {
+      "main": "**2 3/10 inches.** The wrong answers come from real slips: 3 7/10 inches is subtracting the smaller fraction from the larger instead of renaming a whole; 3 3/10 inches is renaming a whole as fraction pieces but never taking 1 from the whole number; 13 9/10 inches is adding instead of subtracting.",
+      "tip": "\"How much more\" compares by subtracting."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5 1/6 − 4 3/4?",
+     "opts": [
+      "1 5/12",
+      "1 7/12",
+      "5/12",
+      "9 11/12"
+     ],
+     "ans": 2,
+     "hint": "The whole numbers are 1 apart, so the answer may be less than 1.",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 1/6 is 2/12 and 3/4 is 9/12.",
+      "2/12 is less than 9/12, so rename 1 whole: 5 2/12 becomes 4 14/12.",
+      "Subtract the fractions: 14/12 − 9/12 = 5/12.",
+      "Subtract the whole numbers: 4 − 4 = 0.",
+      "So 5 1/6 − 4 3/4 = 5/12.",
+      "Check by adding: 5/12 + 4 3/4 = 5 1/6."
+     ],
+     "ex": {
+      "main": "**5/12.** So 5 1/6 − 4 3/4 = 5/12. The wrong answers come from real slips: 1 7/12 is subtracting the smaller fraction from the larger instead of renaming a whole; 1 5/12 is renaming a whole as fraction pieces but never taking 1 from the whole number; 9 11/12 is adding instead of subtracting.",
+      "tip": "After renaming, the wholes can cancel out completely."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Zoe models 6 2/5 − 3 4/5. She crosses out 3 wholes, then says 4/5 cannot come out of 2/5, so she takes 2/5 from 4/5 and writes 3 2/5. What should she do instead?",
+     "opts": [
+      "Break 1 whole into tenths, so the answer is 2 8/10",
+      "Nothing: fractions always subtract the smaller from the larger",
+      "Add the 4/5 instead, so the answer is 4 1/5",
+      "Break 1 whole into fifths: 2 7/5 − 4/5 leaves 2 3/5"
+     ],
+     "ans": 3,
+     "hint": "Fractions must come out of the number you start with, in order.",
+     "steps": [
+      "6 2/5 becomes 5 7/5 when 1 whole is broken into fifths.",
+      "7/5 − 4/5 = 3/5.",
+      "5 − 3 = 2.",
+      "So 6 2/5 − 3 4/5 = 2 3/5."
+     ],
+     "ex": {
+      "main": "**Break a whole into fifths.** Taking 2/5 from 4/5 subtracts the wrong way round and gives an answer 4/5 too big. The pieces must be fifths, not tenths.",
+      "tip": "Never swap the fractions; rename a whole instead."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Count up on a number line from 1 7/10 to 4 1/2. How far is it?",
+     "opts": [
+      "2 4/5",
+      "3 1/5",
+      "3 4/5",
+      "6 1/5"
+     ],
+     "ans": 0,
+     "hint": "Jump to the next whole number, then to 4, then the last piece.",
+     "steps": [
+      "From 1 7/10 to 2 is 3/10.",
+      "From 2 to 4 is 2.",
+      "From 4 to 4 1/2 is 5/10.",
+      "2 3/10 + 5/10 = 2 8/10, which is 2 4/5."
+     ],
+     "ex": {
+      "main": "**2 4/5.** Counting up finds 4 1/2 − 1 7/10 without renaming. 3 1/5 subtracts 5/10 from 7/10 instead; 3 4/5 forgets that a whole was broken; 6 1/5 adds.",
+      "tip": "Counting up is subtraction without the renaming."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ava's kite string is 12 1/3 yards and Ben's is 9 7/9 yards. Ben says the difference is 3 4/9 yards, because 7/9 − 3/9 = 4/9. What is the real difference?",
+     "opts": [
+      "3 4/9 yards",
+      "2 5/9 yards",
+      "3 5/9 yards",
+      "22 1/9 yards"
+     ],
+     "ans": 1,
+     "hint": "1/3 is 3/9. Is 3/9 enough to take 7/9 from?",
+     "steps": [
+      "1/3 is 3/9, which is less than 7/9.",
+      "Rename: 12 3/9 becomes 11 12/9.",
+      "12/9 − 7/9 = 5/9.",
+      "11 − 9 = 2.",
+      "So 12 1/3 − 9 7/9 = 2 5/9 yards."
+     ],
+     "ex": {
+      "main": "**2 5/9 yards.** Ben subtracted the fractions the wrong way round. 3 5/9 breaks a whole but never takes it away; 22 1/9 adds the strings.",
+      "tip": "Subtract the fraction you are taking away, from the one you have."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Carla walks 4 2/3 miles and Dina walks 6 1/4 miles. Who walks farther, and by how much?",
+     "opts": [
+      "Carla, by 1 7/12 miles",
+      "Dina, by 2 5/12 miles",
+      "Dina, by 1 7/12 miles",
+      "Dina, by 10 11/12 miles"
+     ],
+     "ans": 2,
+     "hint": "Compare the whole numbers first, then subtract.",
+     "steps": [
+      "6 1/4 is more than 4 2/3, so Dina walks farther.",
+      "Twelfths: 1/4 is 3/12, 2/3 is 8/12.",
+      "Rename 6 3/12 as 5 15/12.",
+      "15/12 − 8/12 = 7/12 and 5 − 4 = 1.",
+      "So 6 1/4 − 4 2/3 = 1 7/12 miles."
+     ],
+     "ex": {
+      "main": "**Dina, by 1 7/12 miles.** 2 5/12 subtracts the smaller fraction from the larger; 10 11/12 is the total, not the difference.",
+      "tip": "Name who, then say how much."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

@@ -1,0 +1,530 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u2": {
+   "id": "unit-m7u2",
+   "type": "unit",
+   "updatedAt": 1797526633708,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 2: Find Common Denominators",
+   "srcName": "Lesson 7-2 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting fractions (Drive)",
+   "summary": {
+    "text": "Lesson 7-2 practice pages: finding a common denominator by multiplying the denominators or by noticing one is a multiple of the other, writing equivalent fractions, finding which numbers can be common denominators, and spotting renaming mistakes.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Fractions can only be added or subtracted once their pieces are the same size, and a common denominator is how you make them the same size.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Find a common denominator for two or three fractions",
+     "from": "source"
+    },
+    {
+     "text": "Find the least common denominator",
+     "from": "added"
+    },
+    {
+     "text": "Rename fractions as equivalent fractions with a common denominator",
+     "from": "source"
+    },
+    {
+     "text": "Spot and fix a renaming mistake",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-2 practice pages in the Unit 7 folder, read for what they ask, not for anything written on them. There is no 7-4 page in the folder, so the shelf skips Lesson 4. Every number is fresh rather than the page's own, and every value was computed and checked. Wrong options come from named slips: changing only the denominator, adding the same number to top and bottom, using the sum of the denominators, or using a multiple of only one denominator.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Find a multiple of both denominators, then multiply top and bottom of each fraction by the same number.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Common denominator",
+     "def": "**A common denominator is a number that is a multiple of both denominators.**\n• 12 is a common denominator for 1/4 and 1/6.",
+     "hint": "Shared multiple.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Equivalent fractions",
+     "def": "**Multiply the numerator and the denominator by the same number to rename a fraction without changing its size.**\n• 2/5 = 6/15 (both × 3).",
+     "hint": "Same multiplier, top and bottom.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Multiply the denominators",
+     "def": "**Multiplying the two denominators always gives a common denominator.**\n• 2/3 and 1/5: 3 × 5 = 15.",
+     "hint": "The product always works.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "One denominator is a multiple of the other",
+     "def": "**If one denominator is a multiple of the other, use the bigger one.**\n• 1/3 and 5/9: 9 is a multiple of 3, so use 9.\n• Only 1/3 needs renaming: 1/3 = 3/9.",
+     "hint": "Check the bigger one first.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Least common denominator",
+     "def": "**The least common denominator is the smallest number both denominators go into.**\n• List the multiples of the bigger denominator until the other one divides it.\n• 1/6 and 3/10: 10, 20, 30. Use 30, not 60.",
+     "hint": "Walk up the bigger one's multiples.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Least common denominator of 1/6 and 3/10",
+       "head": [
+        "",
+        "× 1",
+        "× 2",
+        "× 3"
+       ],
+       "rows": [
+        [
+         "Multiples of 10",
+         "10",
+         "20",
+         "30"
+        ],
+        [
+         "Does 6 divide it?",
+         "no",
+         "no",
+         "yes"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         3
+        ]
+       ],
+       "note": "30 is the first multiple of 10 that 6 also goes into."
+      }
+     }
+    },
+    {
+     "id": "c5",
+     "term": "Rename the top too",
+     "def": "**When you change the denominator, change the numerator by the same factor.**\n• 3/4 = 9/12, not 3/12.",
+     "hint": "Top and bottom move together.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Adding is not renaming",
+     "def": "**Adding the same number to the top and bottom changes the size of a fraction.**\n• 1/2 is not equal to 3/4, even though 2 was added to both.",
+     "hint": "Multiply, never add.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Same size, smaller pieces",
+     "def": "**Renaming cuts the same whole into more, smaller pieces; the amount does not change.**\n• A third of a bar is the same as four twelfths of it.",
+     "hint": "More pieces, same amount.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Check a common denominator",
+     "def": "**Divide the number by each denominator. If both divide evenly, it works.**\n• 30 ÷ 6 = 5, but 30 ÷ 4 leaves 2, so 30 does not work for 1/4 and 1/6.",
+     "hint": "Both must divide it evenly.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which number is a common denominator for 5/6 and 1/9?",
+     "opts": [
+      "18",
+      "15",
+      "9",
+      "24"
+     ],
+     "ans": 0,
+     "hint": "A common denominator is a multiple of BOTH denominators.",
+     "steps": [
+      "List multiples of 9: 9, 18, 27, …",
+      "Is 18 a multiple of 6? Yes, 6 × 3 = 18.",
+      "15 is not a multiple of either; 9 is not a multiple of 6; 24 is not a multiple of 9.",
+      "So 18 is a common denominator."
+     ],
+     "ex": {
+      "main": "**18.** 18 is a multiple of 6 and of 9. 15 is 6 + 9, which is not a multiple of either; 9 works for ninths only; 24 works for sixths only.",
+      "tip": "Check the number against both denominators."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the least common denominator of 2/9 and 1/6?",
+     "opts": [
+      "54",
+      "18",
+      "15",
+      "9"
+     ],
+     "ans": 1,
+     "hint": "List the multiples of 9 until one is also a multiple of 6.",
+     "steps": [
+      "Multiples of 9: 9, 18, 27, …",
+      "9 is not a multiple of 6.",
+      "18 is: 6 × 3 = 18.",
+      "So 18 is the least common denominator."
+     ],
+     "ex": {
+      "main": "**18.** It is the first multiple of 9 that 6 also goes into. 54 is the product, which works but is not the least; 15 is the sum; 9 is not a multiple of 6.",
+      "tip": "The least common denominator is the smallest shared multiple."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Rename 3/5 with a denominator of 20.",
+     "opts": [
+      "18/20",
+      "3/20",
+      "12/20",
+      "15/20"
+     ],
+     "ans": 2,
+     "hint": "What do you multiply 5 by to get 20? Do the same to 3.",
+     "steps": [
+      "5 × 4 = 20.",
+      "Multiply the numerator by the same 4: 3 × 4 = 12.",
+      "So 3/5 = 12/20."
+     ],
+     "ex": {
+      "main": "**12/20.** Multiply top and bottom by 4. 3/20 changes only the bottom; 18/20 adds 15 to both; 15/20 multiplies the top by 5 instead of 4.",
+      "tip": "Whatever the bottom is multiplied by, the top is multiplied by too."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which pair shows 2/7 and 1/3 renamed with a common denominator?",
+     "opts": [
+      "2/10 and 1/10",
+      "2/21 and 1/21",
+      "6/21 and 1/21",
+      "6/21 and 7/21"
+     ],
+     "ans": 3,
+     "hint": "Find a multiple of 7 and 3, then rename both fractions.",
+     "steps": [
+      "7 × 3 = 21, a multiple of both.",
+      "2/7: multiply top and bottom by 3 to get 6/21.",
+      "1/3: multiply top and bottom by 7 to get 7/21.",
+      "So the pair is 6/21 and 7/21."
+     ],
+     "ex": {
+      "main": "**6/21 and 7/21.** Both fractions keep their size. 2/21 and 1/21 change only the denominators; 6/21 and 1/21 forgets to rename 1/3's numerator; 2/10 and 1/10 adds the denominators.",
+      "tip": "Rename both fractions, top and bottom."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which list contains only common denominators for 3/10 and 1/4?",
+     "opts": [
+      "20, 40 and 60",
+      "14, 20 and 40",
+      "10, 20 and 30",
+      "4, 10 and 40"
+     ],
+     "ans": 0,
+     "hint": "Every number in the list must be a multiple of 10 AND of 4.",
+     "steps": [
+      "Multiples of 10: 10, 20, 30, 40, 50, 60, …",
+      "Which of those are also multiples of 4? 20, 40, 60.",
+      "14, 10, 30 and 4 each fail for one of the denominators.",
+      "So the list is 20, 40 and 60."
+     ],
+     "ex": {
+      "main": "**20, 40 and 60.** Each is a multiple of both 10 and 4. 14 is the sum 10 + 4; 10 and 30 are not multiples of 4; 4 is not a multiple of 10.",
+      "tip": "One number that fails spoils the list."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Sam writes 5/6 = 10/12 and 3/4 = 6/12. What went wrong?",
+     "opts": [
+      "5/6 should be 5/12",
+      "3/4 should be 9/12: 4 × 3 = 12, so 3 × 3 = 9",
+      "12 is not a common denominator for 5/6 and 3/4",
+      "Nothing: both are correct"
+     ],
+     "ans": 1,
+     "hint": "Check each renaming: was the top multiplied by the same number as the bottom?",
+     "steps": [
+      "5/6: 6 × 2 = 12 and 5 × 2 = 10, so 10/12 is right.",
+      "3/4: 4 × 3 = 12, so the top should be 3 × 3 = 9.",
+      "Sam wrote 6, which would be 3 × 2.",
+      "So 3/4 should be 9/12."
+     ],
+     "ex": {
+      "main": "**3/4 should be 9/12.** The denominator was multiplied by 3, so the numerator must be too. 12 is a fine common denominator, and 10/12 is correct.",
+      "tip": "Same multiplier, top and bottom."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "One pizza is cut into 4 equal slices and a same-size pizza into 10. What is the fewest number of equal slices each pizza could be cut into so that every slice on both pizzas matches in size?",
+     "opts": [
+      "14",
+      "40",
+      "20",
+      "10"
+     ],
+     "ans": 2,
+     "hint": "Look for the least common multiple of 4 and 10.",
+     "steps": [
+      "Multiples of 10: 10, 20, …",
+      "10 is not a multiple of 4.",
+      "20 is: 4 × 5 = 20.",
+      "So 20 slices each."
+     ],
+     "ex": {
+      "main": "**20.** It is the smallest number of slices that both 4 and 10 divide into evenly. 40 also works but is not the fewest; 14 is the sum; 10 cannot be made from fourths.",
+      "tip": "Fewest means least common multiple."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A year has 12 months. How many months are in 5/6 of a year?",
+     "opts": [
+      "2",
+      "5",
+      "12",
+      "10"
+     ],
+     "ans": 3,
+     "hint": "Rename 5/6 with a denominator of 12.",
+     "steps": [
+      "6 × 2 = 12.",
+      "5 × 2 = 10.",
+      "5/6 = 10/12.",
+      "So 5/6 of a year is 10 months."
+     ],
+     "ex": {
+      "main": "**10.** 5/6 = 10/12, and each twelfth of a year is one month. 2 is the size of one sixth, not five of them; 5 reads only the numerator; 12 is the whole year.",
+      "tip": "Rename to the denominator you can count."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why does multiplying two denominators always give a common denominator?",
+     "opts": [
+      "The product is a multiple of each denominator",
+      "The product is always the least common denominator",
+      "The product is always smaller than both denominators",
+      "The product makes the numerators equal"
+     ],
+     "ans": 0,
+     "hint": "Is 7 × 4 a multiple of 7? Of 4?",
+     "steps": [
+      "7 × 4 = 28.",
+      "28 is 7 groups of 4 and also 4 groups of 7.",
+      "So it is a multiple of both."
+     ],
+     "ex": {
+      "main": "**The product is a multiple of each denominator.** It always works, but it is not always the least: 6 × 9 = 54, and 18 also works.",
+      "tip": "Product always works; least is smaller sometimes."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Is 24 the least common denominator of 3/8 and 5/12?",
+     "opts": [
+      "No: the least common denominator is 96, the product",
+      "Yes: 24 is the first number in both lists of multiples",
+      "No: 12 works, because 12 is bigger than 8",
+      "No: 20 works, because 8 + 12 = 20"
+     ],
+     "ans": 1,
+     "hint": "List multiples of 12 and check each against 8.",
+     "steps": [
+      "Multiples of 12: 12, 24, 36, …",
+      "12 is not a multiple of 8.",
+      "24 is: 8 × 3 = 24.",
+      "So 24 is the least."
+     ],
+     "ex": {
+      "main": "**Yes.** 24 is the first multiple of 12 that 8 divides. 96 works but is larger; 12 is not a multiple of 8; 20 is not a multiple of either.",
+      "tip": "Walk up the bigger denominator's multiples."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction is NOT equivalent to 2/3?",
+     "opts": [
+      "10/15",
+      "6/9",
+      "8/9",
+      "14/21"
+     ],
+     "ans": 2,
+     "hint": "Check each: was the top multiplied by the same number as the bottom?",
+     "steps": [
+      "6/9: ×3 top and bottom.",
+      "10/15: ×5 top and bottom.",
+      "14/21: ×7 top and bottom.",
+      "8/9 adds 6 to the top and bottom, which changes the size.",
+      "So 8/9 is not equivalent."
+     ],
+     "ex": {
+      "main": "**8/9.** Adding the same number to top and bottom changes a fraction's size. The other three multiply top and bottom by the same number.",
+      "tip": "Equivalent means multiplied, never added."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Kai says 30 is a common denominator for 1/4 and 1/6 because 30 is a multiple of 6. Is he right?",
+     "opts": [
+      "No: the only common denominator for fourths and sixths is 24, their product",
+      "Yes: any multiple of either denominator works for both fractions",
+      "Yes: 30 is bigger than both denominators, so both of them fit into it",
+      "No: 30 is not a multiple of 4, so 1/4 cannot be renamed in thirtieths"
+     ],
+     "ans": 3,
+     "hint": "Does 4 go into 30 evenly?",
+     "steps": [
+      "30 ÷ 6 = 5, so sixths work.",
+      "30 ÷ 4 = 7 with 2 left over, so fourths do not.",
+      "12 is a multiple of both 4 and 6.",
+      "So Kai is not right."
+     ],
+     "ex": {
+      "main": "**No.** A common denominator has to work for both fractions. 30 fails for 4. 12 works, and so do 24, 36 and more, so 24 is not the only one.",
+      "tip": "Both denominators must divide it."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which number goes in the box?  4/9 = □/27",
+     "opts": [
+      "12",
+      "4",
+      "22",
+      "36"
+     ],
+     "ans": 0,
+     "hint": "What do you multiply 9 by to get 27?",
+     "steps": [
+      "9 × 3 = 27.",
+      "Multiply the top by 3 too: 4 × 3 = 12.",
+      "So 4/9 = 12/27."
+     ],
+     "ex": {
+      "main": "**12.** 9 was multiplied by 3, so 4 is too. 4 forgets to change the top; 22 adds 18; 36 multiplies 4 by 9.",
+      "tip": "Find the multiplier from the denominators."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the least common denominator of 1/5 and 7/15, and why?",
+     "opts": [
+      "75, because 5 × 15 = 75",
+      "15, because 15 is already a multiple of 5",
+      "20, because 5 + 15 = 20",
+      "5, because 5 is the smaller denominator"
+     ],
+     "ans": 1,
+     "hint": "Is one denominator a multiple of the other?",
+     "steps": [
+      "5 × 3 = 15.",
+      "So 15 is already a multiple of 5.",
+      "Only 1/5 needs renaming: 1/5 = 3/15.",
+      "So the least common denominator is 15."
+     ],
+     "ex": {
+      "main": "**15.** When one denominator is a multiple of the other, the larger one is the least common denominator. 75 works but is not least; 20 is not a multiple of 15; 15 does not go into 5.",
+      "tip": "Check whether the bigger denominator already works."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the least common denominator of 1/2, 5/6 and 3/8?",
+     "opts": [
+      "16",
+      "96",
+      "24",
+      "12"
+     ],
+     "ans": 2,
+     "hint": "Find the smallest number that 2, 6 and 8 all go into.",
+     "steps": [
+      "Multiples of 8: 8, 16, 24, …",
+      "8 and 16 are not multiples of 6.",
+      "24 is a multiple of 2, 6 and 8.",
+      "So the least common denominator is 24."
+     ],
+     "ex": {
+      "main": "**24.** 2, 6 and 8 all go into 24. 96 is the product, which works but is not least; 16 is the sum; 12 does not work for eighths.",
+      "tip": "With three fractions, check all three denominators."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

@@ -1,0 +1,527 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u5": {
+   "id": "unit-m7u5",
+   "type": "unit",
+   "updatedAt": 1797526633719,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 5: Add and Subtract Fractions to Solve Problems",
+   "srcName": "Lesson 7-5 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting fractions (Drive)",
+   "summary": {
+    "text": "Lesson 7-5 practice pages: adding and subtracting fractions with unlike denominators, working with parentheses, solving multi-step word problems, finding missing fractions, and using estimates to check answers.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Real problems rarely use one step: you often add what was used and subtract it from what you had, and an estimate tells you whether the answer is believable.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Subtract fractions with unlike denominators",
+     "from": "source"
+    },
+    {
+     "text": "Solve multi-step problems by adding and subtracting fractions",
+     "from": "source"
+    },
+    {
+     "text": "Evaluate expressions with parentheses",
+     "from": "source"
+    },
+    {
+     "text": "Use an estimate to check whether an answer is reasonable",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-5 practice pages in the Unit 7 folder, read for what they ask, not for anything written on them. There is no 7-4 page in the folder, so the shelf skips Lesson 4. Every number is fresh rather than the page's own, and every value was computed and checked. Since 7-4 (subtracting fractions with unlike denominators) is missing, the cards here teach the subtraction steps directly.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Rename with a common denominator, add or subtract, simplify, then check with an estimate.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Subtract unlike fractions",
+     "def": "**Rename both fractions with a common denominator, then subtract the numerators.**\n• 5/6 − 1/10 = 25/30 − 3/30 = 22/30 = 11/15.",
+     "hint": "Same steps as adding.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Two-step problems",
+     "def": "**When a problem uses several amounts from one whole, add what was used, then subtract it from the whole.**\n• Had 7/8, used 1/4 and 1/8: used 3/8, so 4/8 = 1/2 is left.",
+     "hint": "Used: add. Left: subtract.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Two steps: had 7/8, used 1/4 and 1/8",
+       "head": [
+        "Step",
+        "Work",
+        "Result"
+       ],
+       "rows": [
+        [
+         "Add what was used",
+         "2/8 + 1/8",
+         "3/8"
+        ],
+        [
+         "Subtract from what you had",
+         "7/8 − 3/8",
+         "4/8 = 1/2"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "1/2 is left."
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Parentheses first",
+     "def": "**Do the work inside parentheses before anything else.**\n• 3/4 − (1/8 + 1/8) = 3/4 − 1/4 = 1/2.",
+     "hint": "Inside first.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "One denominator for all",
+     "def": "**With three fractions, find one common denominator for all three.**\n• 1/2, 1/3 and 1/6: sixths.",
+     "hint": "All three must divide it.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "\"How much more\" means subtract",
+     "def": "**To compare two amounts, subtract the smaller from the larger.**\n• 3/4 cup is 1/4 cup more than 1/2 cup.",
+     "hint": "Compare by subtracting.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Write 1 as a fraction",
+     "def": "**To subtract from 1, write 1 with the denominator you need.**\n• 1 = 8/8, so 1 − 3/8 = 5/8.",
+     "hint": "A whole is d/d.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Missing number",
+     "def": "**Find a missing part by subtracting the known part from the total.**\n• □ + 1/3 = 5/6: 5/6 − 2/6 = 3/6 = 1/2.",
+     "hint": "Total minus part.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Estimate to check",
+     "def": "**Round each fraction to 0, 1/2 or 1 to see whether an answer makes sense.**\n• 7/8 − 1/10 is about 1, so 3/2 or 0 would be wrong.",
+     "hint": "Estimate first.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Check subtraction by adding",
+     "def": "**Add the difference to the part you took away; you should get back where you started.**\n• 11/15 + 1/10 = 22/30 + 3/30 = 25/30 = 5/6.",
+     "hint": "Undo it to check it.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5/6 − 1/10?",
+     "opts": [
+      "11/15",
+      "2/3",
+      "4/5",
+      "14/15"
+     ],
+     "ans": 0,
+     "hint": "Rename both in thirtieths.",
+     "steps": [
+      "Find a common denominator: 30 is a multiple of both 6 and 10.",
+      "Rename: 5/6 = 25/30, and 1/10 = 3/30.",
+      "Subtract the numerators: 25 − 3 = 22, so the answer is 22/30.",
+      "Write it in simplest form: 22/30 = 11/15.",
+      "So 5/6 − 1/10 = 11/15."
+     ],
+     "ex": {
+      "main": "**11/15.** Renamed with 30 as the denominator, the fractions are 25/30 and 3/30, and 25 − 3 = 22, so the answer is 22/30, which is 11/15. The wrong answers come from real slips: 2/3 comes from the numerators combined over the first denominator, with nothing renamed; 4/5 comes from one fraction renamed and the other given the new denominator without changing its numerator; 14/15 comes from adding instead of subtracting.",
+      "tip": "Check by adding the answer back to the part you took away."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7/10 − 1/3?",
+     "opts": [
+      "2/3",
+      "11/30",
+      "3/5",
+      "1 1/30"
+     ],
+     "ans": 1,
+     "hint": "10 and 3 share no factors, so use 30.",
+     "steps": [
+      "Find a common denominator: 30 is a multiple of both 10 and 3.",
+      "Rename: 7/10 = 21/30, and 1/3 = 10/30.",
+      "Subtract the numerators: 21 − 10 = 11, so the answer is 11/30.",
+      "So 7/10 − 1/3 = 11/30."
+     ],
+     "ex": {
+      "main": "**11/30.** Renamed with 30 as the denominator, the fractions are 21/30 and 10/30, and 21 − 10 = 11, so the answer is 11/30. The wrong answers come from real slips: 2/3 comes from one fraction renamed and the other given the new denominator without changing its numerator; 3/5 comes from the numerators combined over the first denominator, with nothing renamed; 1 1/30 comes from adding instead of subtracting.",
+      "tip": "Rename both, top and bottom."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 4/5 − 3/10?",
+     "opts": [
+      "1/10",
+      "1/5",
+      "1/2",
+      "1 1/10"
+     ],
+     "ans": 2,
+     "hint": "10 is a multiple of 5.",
+     "steps": [
+      "Find a common denominator: 10 is a multiple of both 5 and 10.",
+      "Rename: 4/5 = 8/10, and 3/10 already has that denominator.",
+      "Subtract the numerators: 8 − 3 = 5, so the answer is 5/10.",
+      "Write it in simplest form: 5/10 = 1/2.",
+      "So 4/5 − 3/10 = 1/2."
+     ],
+     "ex": {
+      "main": "**1/2.** Renamed with 10 as the denominator, the fractions are 8/10 and 3/10, and 8 − 3 = 5, so the answer is 5/10, which is 1/2. The wrong answers come from real slips: 1/5 comes from the numerators combined over the first denominator, with nothing renamed; 1/10 comes from the denominators changed but not the numerators; 1 1/10 comes from adding instead of subtracting.",
+      "tip": "Only rename the fraction that needs it."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 2/3 − 1/6?",
+     "opts": [
+      "5/6",
+      "1/3",
+      "1/6",
+      "1/2"
+     ],
+     "ans": 3,
+     "hint": "6 is a multiple of 3.",
+     "steps": [
+      "Find a common denominator: 6 is a multiple of both 3 and 6.",
+      "Rename: 2/3 = 4/6, and 1/6 already has that denominator.",
+      "Subtract the numerators: 4 − 1 = 3, so the answer is 3/6.",
+      "Write it in simplest form: 3/6 = 1/2.",
+      "So 2/3 − 1/6 = 1/2."
+     ],
+     "ex": {
+      "main": "**1/2.** Renamed with 6 as the denominator, the fractions are 4/6 and 1/6, and 4 − 1 = 3, so the answer is 3/6, which is 1/2. The wrong answers come from real slips: 1/3 comes from the numerators combined over the first denominator, with nothing renamed; 1/6 comes from the denominators changed but not the numerators; 5/6 comes from adding instead of subtracting.",
+      "tip": "Simplify at the end."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5/6 − (1/5 + 1/10)?",
+     "opts": [
+      "8/15",
+      "11/15",
+      "19/30",
+      "7/10"
+     ],
+     "ans": 0,
+     "hint": "Work inside the parentheses first.",
+     "steps": [
+      "1/5 + 1/10 = 2/10 + 1/10 = 3/10.",
+      "30 is a multiple of 6 and 10.",
+      "5/6 = 25/30 and 3/10 = 9/30.",
+      "25 − 9 = 16, and 16/30 = 8/15."
+     ],
+     "ex": {
+      "main": "**8/15.** The parentheses say add 1/5 and 1/10 first, then take that from 5/6. 11/15 ignores the parentheses and adds 1/10 back; 19/30 takes away only 1/5; 7/10 adds 1/5 + 1/10 as 2/15 by adding tops and bottoms.",
+      "tip": "Parentheses first."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 1/2 + 1/5 + 1/10?",
+     "opts": [
+      "3/17",
+      "4/5",
+      "3/100",
+      "7/10"
+     ],
+     "ans": 1,
+     "hint": "All three denominators go into 10.",
+     "steps": [
+      "1/2 = 5/10 and 1/5 = 2/10.",
+      "5/10 + 2/10 + 1/10 = 8/10.",
+      "8/10 = 4/5.",
+      "So 1/2 + 1/5 + 1/10 = 4/5."
+     ],
+     "ex": {
+      "main": "**4/5.** 5/10 + 2/10 + 1/10 = 8/10 = 4/5. 3/17 adds all the tops and bottoms; 3/100 puts the tops over the product of the bottoms; 7/10 renames 1/2 but gives 1/5 the new denominator without changing its top.",
+      "tip": "One denominator for all three."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ivy has 5/6 gallon of paint. She uses 1/8 gallon on a door and 1/2 gallon on a fence. How much paint is left?",
+     "opts": [
+      "5/8 gallon",
+      "1/3 gallon",
+      "5/24 gallon",
+      "1 11/24 gallon"
+     ],
+     "ans": 2,
+     "hint": "Two steps: add what she used, then subtract it from what she had.",
+     "steps": [
+      "She used 1/8 + 1/2 = 1/8 + 4/8 = 5/8 gallon.",
+      "24 is a multiple of 6 and 8.",
+      "5/6 = 20/24 and 5/8 = 15/24.",
+      "20 − 15 = 5, so 5/24 gallon is left."
+     ],
+     "ex": {
+      "main": "**5/24 gallon.** She used 5/8 gallon and had 5/6. 1/3 subtracts only the fence; 5/8 is the amount used, not left; 1 11/24 adds everything.",
+      "tip": "Used is added; left is subtracted."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A recipe uses 7/10 cup of flour and 1/4 cup of sugar. How much more flour than sugar does it use?",
+     "opts": [
+      "13/20 cup",
+      "19/20 cup",
+      "3/5 cup",
+      "9/20 cup"
+     ],
+     "ans": 3,
+     "hint": "\"How much more\" means subtract.",
+     "steps": [
+      "20 is a multiple of 10 and 4.",
+      "7/10 = 14/20 and 1/4 = 5/20.",
+      "14 − 5 = 9.",
+      "So it uses 9/20 cup more flour."
+     ],
+     "ex": {
+      "main": "**9/20 cup.** 14/20 − 5/20 = 9/20. 19/20 adds instead of comparing; 3/5 subtracts the tops over 10 without renaming; 13/20 renames 7/10 but leaves 1/4's top at 1.",
+      "tip": "Comparing two amounts is subtraction."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction goes in the box?  1 − □ = 1/6 + 3/10",
+     "opts": [
+      "8/15",
+      "7/15",
+      "3/4",
+      "1 7/15"
+     ],
+     "ans": 0,
+     "hint": "Find the right side first, then ask what to take from 1 to get it.",
+     "steps": [
+      "1/6 + 3/10 = 5/30 + 9/30 = 14/30 = 7/15.",
+      "1 = 15/15.",
+      "15/15 − 7/15 = 8/15.",
+      "So □ = 8/15."
+     ],
+     "ex": {
+      "main": "**8/15.** 1 − 8/15 = 7/15, which matches 1/6 + 3/10. 7/15 stops at the sum; 3/4 adds 1/6 + 3/10 as 4/16 by adding tops and bottoms; 1 7/15 adds the sum to 1.",
+      "tip": "Write 1 as a fraction with the common denominator."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Omar practices piano for 3/5 hour on Monday, 1/6 hour on Tuesday and 1/4 hour on Wednesday. Did he practice more or less than 1 hour in all?",
+     "opts": [
+      "Less than 1 hour, by 1/60 hour",
+      "More than 1 hour, by 1/60 hour",
+      "Exactly 1 hour",
+      "Less than 1 hour: about 1/3 hour in all"
+     ],
+     "ans": 1,
+     "hint": "Use 60 as the common denominator.",
+     "steps": [
+      "3/5 = 36/60, 1/6 = 10/60, 1/4 = 15/60.",
+      "36 + 10 + 15 = 61.",
+      "61/60 is 1/60 more than 60/60.",
+      "So he practiced 1/60 hour more than 1 hour."
+     ],
+     "ex": {
+      "main": "**More than 1 hour, by 1/60 hour.** The total is 61/60 hour, just over 1. About 1/3 hour comes from adding tops and bottoms, 5/15.",
+      "tip": "Compare the sum with 1 written as 60/60."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which pair of fractions has a difference of 1/4?",
+     "opts": [
+      "2/3 and 1/6",
+      "5/7 and 1/2",
+      "5/6 and 7/12",
+      "4/5 and 1/2"
+     ],
+     "ans": 2,
+     "hint": "Subtract each pair.",
+     "steps": [
+      "5/6 − 7/12 = 10/12 − 7/12 = 3/12 = 1/4.",
+      "5/7 − 1/2 = 3/14.",
+      "2/3 − 1/6 = 1/2.",
+      "4/5 − 1/2 = 3/10.",
+      "So 5/6 and 7/12."
+     ],
+     "ex": {
+      "main": "**5/6 and 7/12.** 10/12 − 7/12 = 3/12 = 1/4. The other differences are 3/14, 1/2 and 3/10.",
+      "tip": "Test every choice."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Lu writes 11/12 − 3/8 = 8/4 = 2. Which estimate shows the answer cannot be right?",
+     "opts": [
+      "Both fractions are close to 1, so the difference is about 0",
+      "11/12 is about 1 and 3/8 is about 0, so the difference is about 1",
+      "11 − 3 = 8 and 12 − 8 = 4, so 2 is about right",
+      "11/12 is about 1 and 3/8 is about 1/2, so the difference is about 1/2"
+     ],
+     "ans": 3,
+     "hint": "Round each fraction to 0, 1/2 or 1.",
+     "steps": [
+      "11/12 is close to 1.",
+      "3/8 is closer to 1/2 than to 0: double 3 is 6, near 8.",
+      "So the difference is about 1/2.",
+      "A difference of two fractions less than 1 cannot be 2. (It is 13/24.)"
+     ],
+     "ex": {
+      "main": "**About 1/2.** 11/12 is about 1 and 3/8 is about 1/2. Lu subtracted the tops and the bottoms. Rounding 3/8 to 0 is the wrong way, since 3/8 is closer to 1/2.",
+      "tip": "Estimate first and you catch impossible answers."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which addition checks that 5/8 − 1/6 = 11/24?",
+     "opts": [
+      "11/24 + 1/6 = 5/8",
+      "11/24 + 5/8 = 1/6",
+      "5/8 + 1/6 = 11/24",
+      "11/24 − 1/6 = 5/8"
+     ],
+     "ans": 0,
+     "hint": "Add the answer to the part that was taken away.",
+     "steps": [
+      "Subtraction undoes addition.",
+      "If 5/8 − 1/6 = 11/24, then 11/24 + 1/6 should give back 5/8.",
+      "11/24 + 4/24 = 15/24 = 5/8, so it checks."
+     ],
+     "ex": {
+      "main": "**11/24 + 1/6 = 5/8.** The difference plus the part taken away gives back the whole. The other equations mix up which number is the whole.",
+      "tip": "Difference + part taken away = starting amount."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is the least common denominator for 7/9 and 1/6?",
+     "opts": [
+      "54",
+      "18",
+      "15",
+      "9"
+     ],
+     "ans": 1,
+     "hint": "Walk up the multiples of 9.",
+     "steps": [
+      "Multiples of 9: 9, 18, …",
+      "9 is not a multiple of 6.",
+      "18 is.",
+      "So 18."
+     ],
+     "ex": {
+      "main": "**18.** It is the first multiple of 9 that 6 goes into. 54 is the product, which works but is not least; 15 is the sum; 9 does not work for sixths.",
+      "tip": "Least common denominator, then subtract."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A ribbon is 1 yard long. Jen cuts off 7/10 yard. How much is left?",
+     "opts": [
+      "7/10 yard",
+      "1 7/10 yards",
+      "3/10 yard",
+      "2/3 yard"
+     ],
+     "ans": 2,
+     "hint": "Write 1 as tenths.",
+     "steps": [
+      "1 = 10/10.",
+      "10/10 − 7/10 = 3/10.",
+      "So 3/10 yard is left."
+     ],
+     "ex": {
+      "main": "**3/10 yard.** 1 whole is 10/10. 1 7/10 adds; 7/10 is the piece cut off; 2/3 takes 1 away from both the top and the bottom of 7/10.",
+      "tip": "Write 1 with the denominator you need."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

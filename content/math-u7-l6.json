@@ -1,0 +1,535 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u6": {
+   "id": "unit-m7u6",
+   "type": "unit",
+   "updatedAt": 1797526633724,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 6: Estimate Sums and Differences of Mixed Numbers",
+   "srcName": "Lesson 7-6 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting fractions (Drive)",
+   "summary": {
+    "text": "Lesson 7-6 practice pages: rounding mixed numbers to the nearest whole number or the nearest half, estimating sums and differences of mixed numbers, and using estimates to decide whether there is enough and whether an answer is reasonable.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Estimating with mixed numbers is how you check a recipe, a trip or a piece of fabric quickly, and it catches mistakes before the exact work starts.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Round a mixed number to the nearest whole number or half",
+     "from": "source"
+    },
+    {
+     "text": "Estimate sums and differences of mixed numbers",
+     "from": "source"
+    },
+    {
+     "text": "Decide whether there is enough using an estimate",
+     "from": "source"
+    },
+    {
+     "text": "Tell an overestimate from an underestimate",
+     "from": "added"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-6 practice pages in the Unit 7 folder, read for what they ask, not for anything written on them. There is no 7-4 page in the folder, so the shelf skips Lesson 4. Every number is fresh rather than the page's own, and every value was computed and checked. No graded question rounds a fraction part of exactly 1/2, since classes differ on that; the card gives the usual round-up rule.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Round each mixed number, then add or subtract, and compare with what the question asks.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Round to the nearest whole",
+     "def": "**Look at the fraction part: more than 1/2 rounds up, less than 1/2 rounds down.**\n• 6 5/8 rounds to 7.\n• 6 3/8 rounds to 6.",
+     "hint": "Compare the fraction part with 1/2.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Rounding to the nearest whole",
+       "head": [
+        "Mixed number",
+        "Fraction part vs 1/2",
+        "Rounds to"
+       ],
+       "rows": [
+        [
+         "6 5/8",
+         "more",
+         "7"
+        ],
+        [
+         "6 3/8",
+         "less",
+         "6"
+        ],
+        [
+         "2 9/10",
+         "more",
+         "3"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         2
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         2,
+         2
+        ]
+       ],
+       "note": "Only the fraction part decides which way it rounds."
+      }
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Exactly one half",
+     "def": "**A fraction part of exactly 1/2 sits halfway; most classes round it up.**\n• 4 1/2 rounds to 5.",
+     "hint": "Halfway goes up.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Round to the nearest half",
+     "def": "**Replace the fraction part with 0, 1/2 or 1, whichever it is closest to.**\n• 5 4/9 is about 5 1/2.\n• 5 1/10 is about 5.",
+     "hint": "Benchmarks again.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Estimate a sum",
+     "def": "**Round each mixed number, then add.**\n• 3 5/6 + 1 2/9 is about 4 + 1 = 5.",
+     "hint": "Round, then add.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Estimate a difference",
+     "def": "**Round each mixed number, then subtract.**\n• 7 1/7 − 2 4/5 is about 7 − 3 = 4.",
+     "hint": "Round, then subtract.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Halves can be closer",
+     "def": "**Rounding to the nearest half gives a closer estimate when fraction parts are near 1/2.**\n• 1 5/11 + 2 6/13 is about 1 1/2 + 2 1/2 = 4, closer than 1 + 2 = 3.",
+     "hint": "Near a half? Use halves.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Overestimates and underestimates",
+     "def": "**Rounding every number up gives an overestimate; rounding every number down gives an underestimate.**\n• Overestimate when you need to be sure you have enough.",
+     "hint": "Up is over, down is under.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Is it reasonable?",
+     "def": "**Compare an exact answer with an estimate. If they are more than about 1 apart, check the work.**\n• 6 1/8 + 1 7/9 is about 6 + 2 = 8, so an answer of 7 8/9 makes sense.",
+     "hint": "Estimate, then compare.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "When to estimate",
+     "def": "**Estimate when the question says \"about\", or asks whether there is enough.**\n• \"Does 9 1/3 yards cover a 10-yard job?\" needs only an estimate.",
+     "hint": "Read what the question asks.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 4 5/9 rounded to the nearest whole number?",
+     "opts": [
+      "5",
+      "4",
+      "9",
+      "4 1/2"
+     ],
+     "ans": 0,
+     "hint": "Is 5/9 more or less than 1/2?",
+     "steps": [
+      "Half of 9 is 4 1/2.",
+      "5 is more than 4 1/2, so 5/9 is more than 1/2.",
+      "More than 1/2 rounds up.",
+      "So 4 5/9 rounds to 5."
+     ],
+     "ex": {
+      "main": "**5.** 5/9 is more than 1/2, so 4 5/9 is closer to 5. 4 rounds the wrong way; 9 reads the denominator; 4 1/2 is the nearest half, not the nearest whole.",
+      "tip": "Fraction part more than 1/2: round up."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7 3/10 rounded to the nearest whole number?",
+     "opts": [
+      "8",
+      "7",
+      "10",
+      "7 1/2"
+     ],
+     "ans": 1,
+     "hint": "Is 3/10 more or less than 1/2?",
+     "steps": [
+      "Half of 10 is 5.",
+      "3 is less than 5, so 3/10 is less than 1/2.",
+      "Less than 1/2 rounds down.",
+      "So 7 3/10 rounds to 7."
+     ],
+     "ex": {
+      "main": "**7.** 3/10 is less than 1/2, so 7 3/10 is closer to 7. 8 rounds the wrong way; 10 reads the denominator; 7 1/2 is the nearest half, not the nearest whole.",
+      "tip": "Fraction part less than 1/2: round down."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5 3/7 rounded to the nearest half?",
+     "opts": [
+      "6",
+      "5",
+      "5 1/2",
+      "4 1/2"
+     ],
+     "ans": 2,
+     "hint": "Is 3/7 closest to 0, 1/2 or 1?",
+     "steps": [
+      "Double 3 is 6, almost 7, so 3/7 is close to 1/2.",
+      "3/7 is much closer to 1/2 than to 0 or 1.",
+      "So 5 3/7 is about 5 1/2."
+     ],
+     "ex": {
+      "main": "**5 1/2.** 3/7 is just under 1/2. 5 is the nearest whole, not the nearest half; 6 rounds up a whole; 4 1/2 goes the wrong way.",
+      "tip": "Nearest half: 0, 1/2 or 1 for the fraction part."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 3 7/8 + 2 1/6 by rounding each to the nearest whole number.",
+     "opts": [
+      "6 1/2",
+      "5",
+      "7",
+      "6"
+     ],
+     "ans": 3,
+     "hint": "Round each mixed number first.",
+     "steps": [
+      "3 7/8 rounds to 4.",
+      "2 1/6 rounds to 2.",
+      "4 + 2 = 6.",
+      "So the estimate is 6."
+     ],
+     "ex": {
+      "main": "**6.** 3 7/8 is about 4 and 2 1/6 is about 2. 5 keeps only the whole numbers; 7 rounds both up; 6 1/2 treats 2 1/6 as 2 1/2.",
+      "tip": "Round, then add."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 9 2/9 − 4 5/6 by rounding each to the nearest whole number.",
+     "opts": [
+      "4",
+      "5",
+      "6",
+      "14"
+     ],
+     "ans": 0,
+     "hint": "Round each mixed number first.",
+     "steps": [
+      "9 2/9 rounds to 9.",
+      "4 5/6 rounds to 5.",
+      "9 − 5 = 4.",
+      "So the estimate is 4."
+     ],
+     "ex": {
+      "main": "**4.** 9 2/9 is about 9 and 4 5/6 is about 5. 5 rounds 4 5/6 down; 6 rounds both the wrong way; 14 adds instead of subtracting.",
+      "tip": "Round, then subtract."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Rosa's dog is 23 5/8 inches tall and her cat is 9 1/5 inches tall. About how much taller is the dog?",
+     "opts": [
+      "About 14 inches",
+      "About 15 inches",
+      "About 33 inches",
+      "About 13 inches"
+     ],
+     "ans": 1,
+     "hint": "\"How much taller\" means subtract. Round first.",
+     "steps": [
+      "23 5/8 rounds to 24.",
+      "9 1/5 rounds to 9.",
+      "24 − 9 = 15.",
+      "So about 15 inches taller."
+     ],
+     "ex": {
+      "main": "**About 15 inches.** 24 − 9 = 15. 14 rounds 23 5/8 down; 33 adds the heights; 13 rounds both the wrong way, 23 − 10.",
+      "tip": "Comparing heights is subtraction."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A park has two trails, one 2 4/5 miles long and one 4 1/3 miles long. About how far is it to walk both?",
+     "opts": [
+      "About 8 miles",
+      "About 6 miles",
+      "About 7 miles",
+      "About 1 miles"
+     ],
+     "ans": 2,
+     "hint": "Round each length to the nearest whole mile.",
+     "steps": [
+      "2 4/5 rounds to 3.",
+      "4 1/3 rounds to 4.",
+      "3 + 4 = 7.",
+      "So about 7 miles."
+     ],
+     "ex": {
+      "main": "**About 7 miles.** 3 + 4 = 7. 6 keeps only the whole numbers; 8 rounds both up; 1 subtracts instead of adding.",
+      "tip": "Round each, then add."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 1 5/6 + 3 1/12 + 6 4/7 by rounding each to the nearest whole number.",
+     "opts": [
+      "11",
+      "10",
+      "13",
+      "12"
+     ],
+     "ans": 3,
+     "hint": "Round all three mixed numbers.",
+     "steps": [
+      "1 5/6 rounds to 2.",
+      "3 1/12 rounds to 3.",
+      "6 4/7 rounds to 7.",
+      "2 + 3 + 7 = 12."
+     ],
+     "ex": {
+      "main": "**12.** 2 + 3 + 7 = 12. 10 keeps only the whole numbers; 13 rounds all three up; 11 rounds 6 4/7 down, but 4/7 is more than 1/2.",
+      "tip": "Check each fraction part against 1/2."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 3 1/10 + 1 9/20 by rounding each to the nearest half.",
+     "opts": [
+      "4 1/2",
+      "4",
+      "5",
+      "5 1/2"
+     ],
+     "ans": 0,
+     "hint": "Replace each fraction part with 0, 1/2 or 1.",
+     "steps": [
+      "1/10 is closest to 0, so 3 1/10 is about 3.",
+      "9/20 is closest to 1/2, so 1 9/20 is about 1 1/2.",
+      "3 + 1 1/2 = 4 1/2.",
+      "So the estimate is 4 1/2."
+     ],
+     "ex": {
+      "main": "**4 1/2.** Rounding to halves keeps 1 9/20 at 1 1/2, which is closer to the truth (the exact sum is 4 11/20). 4 rounds to whole numbers; 5 pushes each up to the next half, 3 1/2 + 1 1/2; 5 1/2 pushes 3 1/10 up to 3 1/2 and 1 9/20 up to 2.",
+      "tip": "Halves give a closer estimate when a fraction part is near 1/2."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "When does rounding to the nearest half give a better estimate than rounding to the nearest whole number?",
+     "opts": [
+      "When the fraction parts are close to 0",
+      "When the fraction parts are close to 1/2",
+      "When the whole-number parts are large",
+      "Never: whole numbers always give the closer estimate"
+     ],
+     "ans": 1,
+     "hint": "What happens to 6 9/20 when you round it each way?",
+     "steps": [
+      "6 9/20 to the nearest whole is 6, which is off by almost 1/2.",
+      "To the nearest half it is 6 1/2, which is off by only 1/20.",
+      "Halves help most when the fraction part sits near 1/2."
+     ],
+     "ex": {
+      "main": "**When the fraction parts are close to 1/2.** Rounding a number like 6 9/20 to a whole throws away almost half; rounding to a half keeps it. When the fraction part is near 0 or 1, both ways give the same estimate.",
+      "tip": "Pick the rounding that keeps the most information."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Zoe works out 8 1/6 − 2 6/7 = 6 13/42. Is her answer reasonable?",
+     "opts": [
+      "Yes: the answer is between 6 and 7, like the whole numbers",
+      "Yes: 8 − 2 = 6, so 6 13/42 is about right",
+      "No: 8 − 3 = 5, and 6 13/42 is more than 1 away from that",
+      "No: the answer should be about 11, since 8 + 3 = 11"
+     ],
+     "ans": 2,
+     "hint": "Round each mixed number to the nearest whole, then subtract.",
+     "steps": [
+      "8 1/6 rounds to 8.",
+      "2 6/7 rounds to 3.",
+      "8 − 3 = 5.",
+      "6 13/42 is more than 1 away from 5, so it is not reasonable. (The exact answer is 5 13/42.)"
+     ],
+     "ex": {
+      "main": "**No.** The estimate is 8 − 3 = 5. Rounding 2 6/7 down to 2 gives 6, which only looks like it agrees; 6/7 is close to 1, so 2 6/7 is about 3.",
+      "tip": "Round each number the right way before you trust an estimate."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ben rounds both 4 3/5 and 2 5/8 up to the next whole number to estimate their sum. How does his estimate compare with the exact sum?",
+     "opts": [
+      "It could be more or less; there is no way to tell",
+      "It is less than the exact sum, because rounding makes numbers smaller",
+      "It is exactly equal, because rounding never changes a sum",
+      "It is more than the exact sum, because both numbers were rounded up"
+     ],
+     "ans": 3,
+     "hint": "If every number goes up, what happens to the total?",
+     "steps": [
+      "4 3/5 becomes 5, which is bigger.",
+      "2 5/8 becomes 3, which is bigger.",
+      "So 5 + 3 = 8 is more than the exact sum.",
+      "So it is an overestimate."
+     ],
+     "ex": {
+      "main": "**It is more than the exact sum.** Both numbers went up, so the total went up too. That is an overestimate, which is useful when you want to be sure you have enough.",
+      "tip": "Round both up: overestimate. Both down: underestimate."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Pam has 10 yards of fabric. She needs 3 7/8 yards for a dress and 5 4/9 yards for a coat. Does she have enough?",
+     "opts": [
+      "Yes: about 4 + 5 = 9 yards, which is less than 10",
+      "No: about 4 + 6 = 10 yards, and she needs more",
+      "No: 3 + 5 = 8 yards, plus the fractions make more than 10",
+      "Yes: she needs exactly 10 yards"
+     ],
+     "ans": 0,
+     "hint": "Estimate the total she needs, then compare with 10.",
+     "steps": [
+      "3 7/8 rounds to 4.",
+      "5 4/9 rounds to 5: 4/9 is less than 1/2.",
+      "4 + 5 = 9.",
+      "9 is less than 10, so she has enough."
+     ],
+     "ex": {
+      "main": "**Yes.** She needs about 9 yards. 4 + 6 rounds 5 4/9 up, but 4/9 is less than 1/2. Adding the fraction parts 7/8 + 4/9 gives less than 2, so the total stays under 10.",
+      "tip": "Round, add, then compare."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ari uses 3 1/8 cups of milk in soup and 6 5/7 cups in pudding. About how much milk does he use in all?",
+     "opts": [
+      "About 9 cups",
+      "About 10 cups",
+      "About 11 cups",
+      "About 4 cups"
+     ],
+     "ans": 1,
+     "hint": "Round each amount to the nearest whole cup.",
+     "steps": [
+      "3 1/8 rounds to 3.",
+      "6 5/7 rounds to 7.",
+      "3 + 7 = 10.",
+      "So about 10 cups."
+     ],
+     "ex": {
+      "main": "**About 10 cups.** 3 + 7 = 10. 9 keeps only the whole numbers; 11 rounds both up; 4 subtracts instead of adding.",
+      "tip": "\"In all\" means add."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To round a mixed number to the nearest whole number, which part do you look at?",
+     "opts": [
+      "The denominator: is it more than 5?",
+      "The whole-number part: is it odd or even?",
+      "The fraction part: is it more or less than 1/2?",
+      "The numerator: is it more than 5?"
+     ],
+     "ans": 2,
+     "hint": "What decides whether 3 4/9 is closer to 3 or 4?",
+     "steps": [
+      "The whole number tells you which two whole numbers it sits between.",
+      "The fraction part tells you which one it is closer to.",
+      "More than 1/2 rounds up; less than 1/2 rounds down."
+     ],
+     "ex": {
+      "main": "**The fraction part.** Compare it with 1/2: more rounds up, less rounds down. The numerator alone tells you nothing; 4/9 and 4/5 have the same top but round differently.",
+      "tip": "Compare the fraction part with 1/2."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

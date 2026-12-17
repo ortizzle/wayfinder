@@ -1,0 +1,531 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u10": {
+   "id": "unit-m7u10",
+   "type": "unit",
+   "updatedAt": 1797526438437,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 10: Subtract Mixed Numbers",
+   "srcName": "Lesson 7-10 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting mixed numbers (Drive)",
+   "summary": {
+    "text": "Lesson 7-10 practice pages: subtracting mixed numbers with unlike denominators, renaming a whole to subtract, subtracting a mixed number from a whole number, estimating first and judging whether an answer is reasonable, finding missing numbers, and comparison word problems with weights and lengths.",
+    "from": "source"
+   },
+   "why": {
+    "text": "This is the written method for subtracting mixed numbers; renaming a whole is the step that decides most answers.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Subtract mixed numbers with unlike denominators",
+     "from": "source"
+    },
+    {
+     "text": "Rename a whole number or a mixed number to subtract",
+     "from": "source"
+    },
+    {
+     "text": "Estimate a difference and use it to judge an answer",
+     "from": "source"
+    },
+    {
+     "text": "Find a missing number in a subtraction equation",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-10 practice pages in the Unit 7 folder, read for what they ask, not for the answers written on them. The numbers are fresh, not the pages' own. Every wrong option on a worked difference comes from a named slip: subtracting the fractions the wrong way round, renaming without taking 1 from the whole number, renaming a whole as 10 pieces, bringing the fraction down in a whole-number subtraction, or adding instead.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Estimate, rename a whole if you are short, subtract, and check by adding back.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Subtracting mixed numbers",
+     "def": "**Rename with a common denominator, rename 1 whole if you need to, subtract the fractions, then subtract the whole numbers.**",
+     "hint": "Rename, rename, subtract, subtract.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Renaming a whole",
+     "def": "**Take 1 from the whole number and add it to the fraction as a full set of pieces: 5 1/4 becomes 4 5/4.**",
+     "hint": "One whole = 4/4, 6/6, 12/12...",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Renaming 1 whole",
+       "head": [
+        "Number",
+        "Renamed"
+       ],
+       "rows": [
+        [
+         "5 1/4",
+         "4 5/4"
+        ],
+        [
+         "3 2/5",
+         "2 7/5"
+        ],
+        [
+         "7",
+         "6 6/6"
+        ],
+        [
+         "9 1/8",
+         "8 9/8"
+        ]
+       ],
+       "note": "Each pair is the same amount."
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Whole number minus a mixed number",
+     "def": "**Rename the whole number as one less and a full set of pieces: 7 becomes 6 6/6.**\n• 7 − 2 1/6 = 4 5/6.",
+     "hint": "A whole number has a hidden fraction.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Estimate first",
+     "def": "**Round each mixed number to the nearest whole and subtract.**\n• 8 5/6 − 3 1/8 is about 9 − 3 = 6.",
+     "hint": "Nearest whole, then subtract.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Check by adding",
+     "def": "**The difference plus the amount taken away equals the number you started with.**",
+     "hint": "Add back to check.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Slip: flipping the fractions",
+     "def": "**Never subtract the fractions the wrong way round; rename a whole instead.**\n• In 5 1/4 − 2 3/4, 3/4 − 1/4 is the wrong subtraction.",
+     "hint": "Top minus bottom, always.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Slip: the lost whole",
+     "def": "**After you rename, the whole number is one less: 6 1/5 becomes 5 6/5, not 6 6/5.**",
+     "hint": "A whole moved; the whole number shrinks.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Missing numbers",
+     "def": "**In a − ? = c, find ? as a − c. In ? − b = c, find ? as c + b.**\n• Check by putting the number back in.",
+     "hint": "Undo, then check.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Simplest form",
+     "def": "**Simplify the fraction part at the end: 3 6/8 becomes 3 3/4.**",
+     "hint": "Look for a common factor.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "You want to take 5/9 away from 7 2/9. How do you rename 7 2/9 first?",
+     "opts": [
+      "6 11/9",
+      "7 11/9",
+      "6 12/9",
+      "6 2/9"
+     ],
+     "ans": 0,
+     "hint": "Take 1 from the 7 and add it to the fraction as 9/9.",
+     "steps": [
+      "2/9 is less than 5/9, so rename 1 whole.",
+      "7 becomes 6.",
+      "9/9 + 2/9 = 11/9.",
+      "So 7 2/9 becomes 6 11/9."
+     ],
+     "ex": {
+      "main": "**6 11/9.** It is still worth 7 2/9. 7 11/9 forgets to take the whole away; 6 12/9 renames the whole as 10 ninths; 6 2/9 takes the whole and loses it.",
+      "tip": "One whole out, a full set of pieces in."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To find 9 − 3 5/7, how do you rename the 9?",
+     "opts": [
+      "9 7/7",
+      "8 7/7",
+      "8 10/7",
+      "8 5/7"
+     ],
+     "ans": 1,
+     "hint": "Take 1 whole and write it as sevenths.",
+     "steps": [
+      "There is no fraction in 9 to take 5/7 from.",
+      "Take 1 whole: 9 becomes 8.",
+      "That whole is 7/7, so 9 is 8 7/7.",
+      "So rename 9 as 8 7/7, and 9 − 3 5/7 = 5 2/7."
+     ],
+     "ex": {
+      "main": "**8 7/7.** One whole becomes 7 sevenths. 9 7/7 adds a whole that was never there; 8 10/7 uses 10 pieces for a whole; 8 5/7 copies the fraction being taken away.",
+      "tip": "A whole number has a hidden fraction: a full set of pieces."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best whole-number estimate of 9 1/8 − 3 5/6?",
+     "opts": [
+      "13",
+      "6",
+      "5",
+      "4"
+     ],
+     "ans": 2,
+     "hint": "Round each mixed number to the nearest whole number first.",
+     "steps": [
+      "9 1/8 rounds to 9.",
+      "3 5/6 rounds to 4.",
+      "About 9 − 4 = 5."
+     ],
+     "ex": {
+      "main": "**5.** 9 minus 4. 6 subtracts only the whole numbers, 13 adds, and 4 rounds 9 1/8 down to 8, which is farther from it than 9.",
+      "tip": "Round to the nearest whole, then subtract."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which addition checks that 8 1/3 − 2 3/4 = 5 7/12?",
+     "opts": [
+      "2 3/4 + 8 1/3 = 5 7/12",
+      "5 7/12 + 8 1/3 = 2 3/4",
+      "8 1/3 + 2 3/4 = 5 7/12",
+      "5 7/12 + 2 3/4 = 8 1/3"
+     ],
+     "ans": 3,
+     "hint": "The difference plus what was taken away gives the start.",
+     "steps": [
+      "Add the difference, 5 7/12, to the part taken away, 2 3/4.",
+      "3/4 is 9/12, and 7/12 + 9/12 = 16/12.",
+      "5 7/12 + 2 3/4 = 8 1/3."
+     ],
+     "ex": {
+      "main": "**5 7/12 + 2 3/4 = 8 1/3.** Adding back rebuilds the starting number. The others add the wrong pair, so their sums cannot match.",
+      "tip": "Check every subtraction by adding back."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 9 1/6 − 3 3/8?",
+     "opts": [
+      "5 19/24",
+      "6 5/24",
+      "6 19/24",
+      "5 5/24"
+     ],
+     "ans": 0,
+     "hint": "Twenty-fourths: 1/6 is 4/24 and 3/8 is 9/24.",
+     "steps": [
+      "Estimate first: about 9 − 3 = 6.",
+      "Rename the fractions with a common denominator of 24: 1/6 is 4/24 and 3/8 is 9/24.",
+      "4/24 is less than 9/24, so rename 1 whole: 9 4/24 becomes 8 28/24.",
+      "Subtract the fractions: 28/24 − 9/24 = 19/24.",
+      "Subtract the whole numbers: 8 − 3 = 5.",
+      "So 9 1/6 − 3 3/8 = 5 19/24."
+     ],
+     "ex": {
+      "main": "**5 19/24.** So 9 1/6 − 3 3/8 = 5 19/24. The wrong answers come from real slips: 6 5/24 is subtracting the smaller fraction from the larger instead of renaming a whole; 6 19/24 is renaming a whole as fraction pieces but never taking 1 from the whole number; 5 5/24 is renaming the whole as 10 pieces instead of a full set of pieces.",
+      "tip": "Rename when the first fraction is too small."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 6 − 2 4/9?",
+     "opts": [
+      "4 4/9",
+      "3 5/9",
+      "3 2/3",
+      "4"
+     ],
+     "ans": 1,
+     "hint": "Rename 6 as 5 and a full set of ninths.",
+     "steps": [
+      "There is no fraction to take 4/9 from, so rename 1 whole: 6 becomes 5 9/9.",
+      "Subtract the fractions: 9/9 − 4/9 = 5/9.",
+      "Subtract the whole numbers: 5 − 2 = 3.",
+      "So 6 − 2 4/9 = 3 5/9.",
+      "Check by adding: 3 5/9 + 2 4/9 = 6."
+     ],
+     "ex": {
+      "main": "**3 5/9.** So 6 − 2 4/9 = 3 5/9. The wrong answers come from real slips: 4 4/9 is bringing the fraction down instead of subtracting it; 3 2/3 is renaming the whole as 10 pieces instead of a full set of pieces; 4 is subtracting only the whole numbers.",
+      "tip": "A whole number still needs a fraction to take from."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 10 2/5 − 4 2/3?",
+     "opts": [
+      "6 11/15",
+      "6 4/15",
+      "5 11/15",
+      "5 2/5"
+     ],
+     "ans": 2,
+     "hint": "Fifteenths: 2/5 is 6/15 and 2/3 is 10/15.",
+     "steps": [
+      "Estimate first: about 10 − 5 = 5.",
+      "Rename the fractions with a common denominator of 15: 2/5 is 6/15 and 2/3 is 10/15.",
+      "6/15 is less than 10/15, so rename 1 whole: 10 6/15 becomes 9 21/15.",
+      "Subtract the fractions: 21/15 − 10/15 = 11/15.",
+      "Subtract the whole numbers: 9 − 4 = 5.",
+      "So 10 2/5 − 4 2/3 = 5 11/15."
+     ],
+     "ex": {
+      "main": "**5 11/15.** So 10 2/5 − 4 2/3 = 5 11/15. The wrong answers come from real slips: 6 4/15 is subtracting the smaller fraction from the larger instead of renaming a whole; 6 11/15 is renaming a whole as fraction pieces but never taking 1 from the whole number; 5 2/5 is renaming the whole as 10 pieces instead of a full set of pieces.",
+      "tip": "A whole is 15/15 here."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 11 5/12 − 7 1/3?",
+     "opts": [
+      "4 1/3",
+      "18 3/4",
+      "3 1/12",
+      "4 1/12"
+     ],
+     "ans": 3,
+     "hint": "Twelfths: 1/3 is 4/12. Is 5/12 enough?",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 5/12 is 5/12 and 1/3 is 4/12.",
+      "Subtract the fractions: 5/12 − 4/12 = 1/12.",
+      "Subtract the whole numbers: 11 − 7 = 4.",
+      "So 11 5/12 − 7 1/3 = 4 1/12.",
+      "Check by adding: 4 1/12 + 7 1/3 = 11 5/12."
+     ],
+     "ex": {
+      "main": "**4 1/12.** So 11 5/12 − 7 1/3 = 4 1/12. The wrong answers come from real slips: 18 3/4 is adding instead of subtracting; 3 1/12 is taking 1 from the wholes when no renaming was needed; 4 1/3 is subtracting the numerators over the bigger denominator without renaming.",
+      "tip": "Rename only when you need to."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 7 3/10 − 2 9/10? Write the answer in simplest form.",
+     "opts": [
+      "4 2/5",
+      "5 3/5",
+      "5 2/5",
+      "10 1/5"
+     ],
+     "ans": 0,
+     "hint": "Same denominators, but is 3/10 enough to take 9/10 from?",
+     "steps": [
+      "3/10 is less than 9/10, so rename 1 whole: 7 3/10 becomes 6 13/10.",
+      "Subtract the fractions: 13/10 − 9/10 = 4/10.",
+      "Subtract the whole numbers: 6 − 2 = 4.",
+      "So 7 3/10 − 2 9/10 = 4 2/5.",
+      "Check by adding: 4 2/5 + 2 9/10 = 7 3/10."
+     ],
+     "ex": {
+      "main": "**4 2/5.** So 7 3/10 − 2 9/10 = 4 2/5. The wrong answers come from real slips: 5 3/5 is subtracting the smaller fraction from the larger instead of renaming a whole; 5 2/5 is renaming a whole as fraction pieces but never taking 1 from the whole number; 10 1/5 is adding instead of subtracting.",
+      "tip": "Simplify the fraction part at the end."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A water cooler held 5 1/3 gallons before practice. After practice, 2 7/8 gallons are left. How much did the team drink?",
+     "opts": [
+      "3 13/24 gallons",
+      "2 11/24 gallons",
+      "3 11/24 gallons",
+      "8 5/24 gallons"
+     ],
+     "ans": 1,
+     "hint": "Twenty-fourths: 1/3 is 8/24 and 7/8 is 21/24.",
+     "steps": [
+      "Estimate first: about 5 − 3 = 2.",
+      "Rename the fractions with a common denominator of 24: 1/3 is 8/24 and 7/8 is 21/24.",
+      "8/24 is less than 21/24, so rename 1 whole: 5 8/24 becomes 4 32/24.",
+      "Subtract the fractions: 32/24 − 21/24 = 11/24.",
+      "Subtract the whole numbers: 4 − 2 = 2.",
+      "So 5 1/3 − 2 7/8 = 2 11/24, so the answer is 2 11/24 gallons."
+     ],
+     "ex": {
+      "main": "**2 11/24 gallons.** The wrong answers come from real slips: 3 13/24 gallons is subtracting the smaller fraction from the larger instead of renaming a whole; 3 11/24 gallons is renaming a whole as fraction pieces but never taking 1 from the whole number; 8 5/24 gallons is adding instead of subtracting.",
+      "tip": "What was there minus what is left is what was used."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What number makes 8 1/4 − ? = 3 5/8 true?",
+     "opts": [
+      "5 3/8",
+      "11 7/8",
+      "4 5/8",
+      "5 5/8"
+     ],
+     "ans": 2,
+     "hint": "The missing number is the difference between 8 1/4 and 3 5/8.",
+     "steps": [
+      "The missing number is 8 1/4 − 3 5/8.",
+      "1/4 is 2/8, which is less than 5/8, so rename: 7 10/8.",
+      "10/8 − 5/8 = 5/8 and 7 − 3 = 4.",
+      "Check: 8 1/4 − 4 5/8 = 3 5/8."
+     ],
+     "ex": {
+      "main": "**4 5/8.** 11 7/8 adds; 5 3/8 subtracts the fractions the wrong way round; 5 5/8 renames a whole but never takes it from the 8.",
+      "tip": "Subtract to find a missing number in a subtraction, then check it."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Lu says 12 1/5 − 6 3/4 = 6 9/20. Is that reasonable?",
+     "opts": [
+      "No: the answer must be less than 5",
+      "Yes: 12 − 6 = 6, so 6 and a bit is right",
+      "Yes: anything between 5 and 7 is close enough",
+      "No: about 12 − 7 = 5, and the exact answer is 5 9/20"
+     ],
+     "ans": 3,
+     "hint": "Round each number to the nearest whole first.",
+     "steps": [
+      "Estimate: about 12 − 7 = 5.",
+      "Twentieths: 1/5 is 4/20 and 3/4 is 15/20, so rename 12 4/20 as 11 24/20.",
+      "24/20 − 15/20 = 9/20 and 11 − 6 = 5.",
+      "Lu renamed a whole but never took 1 from the 12."
+     ],
+     "ex": {
+      "main": "**No.** The exact answer is 5 9/20, close to the estimate of 5. Lu kept the 12 after borrowing from it.",
+      "tip": "If the answer is a whole away from the estimate, look for a lost whole."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Kim works out 8 1/6 − 3 3/4 and gets 5 7/12. What went wrong?",
+     "opts": [
+      "She took 2/12 from 9/12 instead of renaming; the answer is 4 5/12",
+      "She forgot to take 1 from the 8; the answer is 5 5/12",
+      "She added instead of subtracting; the answer is 11 11/12",
+      "Nothing went wrong; 5 7/12 is right"
+     ],
+     "ans": 0,
+     "hint": "Twelfths: is 2/12 enough to take 9/12 from?",
+     "steps": [
+      "1/6 is 2/12 and 3/4 is 9/12.",
+      "2/12 is too small, so 8 2/12 becomes 7 14/12.",
+      "14/12 − 9/12 = 5/12 and 7 − 3 = 4.",
+      "So 8 1/6 − 3 3/4 = 4 5/12. Kim's 7/12 is 9/12 − 2/12, the wrong way round."
+     ],
+     "ex": {
+      "main": "**She subtracted the fractions the wrong way round.** The answer is 4 5/12. 9/12 − 2/12 = 7/12 is the giveaway.",
+      "tip": "A flipped subtraction leaves a whole too many."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which subtraction has the greatest difference?",
+     "opts": [
+      "9 1/4 − 3 5/6",
+      "7 5/6 − 1 1/2",
+      "8 7/8 − 2 3/4",
+      "10 1/3 − 4 1/2"
+     ],
+     "ans": 1,
+     "hint": "Work out each difference, or compare them carefully.",
+     "steps": [
+      "9 1/4 − 3 5/6 = 5 5/12.",
+      "8 7/8 − 2 3/4 = 6 1/8.",
+      "10 1/3 − 4 1/2 = 5 5/6.",
+      "7 5/6 − 1 1/2 = 6 1/3, the greatest."
+     ],
+     "ex": {
+      "main": "**7 5/6 − 1 1/2.** It is 6 1/3; the others are 5 5/12, 6 1/8 and 5 5/6.",
+      "tip": "The whole numbers alone can mislead; finish the fractions."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What number makes ? − 4 3/8 = 2 5/6 true?",
+     "opts": [
+      "6 5/24",
+      "1 13/24",
+      "7 5/24",
+      "6 4/7"
+     ],
+     "ans": 2,
+     "hint": "Undo the subtraction: add 4 3/8 back to 2 5/6.",
+     "steps": [
+      "The missing number is 2 5/6 + 4 3/8.",
+      "Twenty-fourths: 5/6 is 20/24 and 3/8 is 9/24.",
+      "20/24 + 9/24 = 29/24, which is 1 5/24.",
+      "2 5/6 + 4 3/8 = 7 5/24.",
+      "Check: 7 5/24 − 4 3/8 = 2 5/6."
+     ],
+     "ex": {
+      "main": "**7 5/24.** 1 13/24 subtracts instead of adding back; 6 5/24 drops the traded whole; 6 4/7 adds tops and bottoms.",
+      "tip": "The number you start from is the biggest one in a subtraction."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

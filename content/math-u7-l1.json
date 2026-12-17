@@ -1,0 +1,549 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u1": {
+   "id": "unit-m7u1",
+   "type": "unit",
+   "updatedAt": 1797526633702,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 1: Estimate Sums and Differences of Fractions",
+   "srcName": "Lesson 7-1 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting fractions (Drive)",
+   "summary": {
+    "text": "Lesson 7-1 practice pages: deciding whether a fraction is closest to 0, 1/2 or 1, estimating sums and differences with those benchmarks, checking whether an answer is reasonable, and deciding when an estimate is enough.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Estimating first tells you roughly where the exact answer must land, which catches most adding mistakes before they happen.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Decide whether a fraction is closest to 0, 1/2 or 1",
+     "from": "source"
+    },
+    {
+     "text": "Estimate a sum or difference of fractions with benchmarks",
+     "from": "source"
+    },
+    {
+     "text": "Use an estimate to judge whether an answer is reasonable",
+     "from": "source"
+    },
+    {
+     "text": "Spot why \"less than half\" does not always mean \"close to 0\"",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-1 practice pages in the Unit 7 folder, read for what they ask, not for anything written on them. There is no 7-4 page in the folder, so the shelf skips Lesson 4. Every number is fresh rather than the page's own, and every value was computed and checked. The page asks whether a fraction with a denominator more than twice its numerator can always be replaced with 0; the unit answers that with 9/19-style counterexamples, since being less than 1/2 is not the same as being close to 0.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Round each fraction to 0, 1/2 or 1, then add or subtract the benchmarks.",
+    "minutes": 10,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Benchmark fractions",
+     "def": "**0, 1/2 and 1 are benchmark fractions: easy numbers you swap in to estimate.**\n• Replace each fraction with the benchmark it is closest to.\n• Then add or subtract the benchmarks in your head.",
+     "hint": "Zero, half, whole.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Which benchmark?",
+       "head": [
+        "Fraction",
+        "Numerator × 2",
+        "Denominator",
+        "Closest to"
+       ],
+       "rows": [
+        [
+         "2/19",
+         "4",
+         "19",
+         "0"
+        ],
+        [
+         "8/17",
+         "16",
+         "17",
+         "1/2"
+        ],
+        [
+         "15/16",
+         "30",
+         "16",
+         "1"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         3
+        ]
+       ],
+       "note": "Numerator about equal to the denominator means close to 1."
+      }
+     }
+    },
+    {
+     "id": "c1",
+     "term": "Close to 0",
+     "def": "**A fraction is close to 0 when its numerator is tiny next to its denominator.**\n• 2/19: 2 is much less than half of 19.",
+     "hint": "Tiny top, big bottom.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Close to 1/2",
+     "def": "**A fraction is close to 1/2 when its numerator is about half its denominator.**\n• 8/17: half of 17 is 8 1/2, and 8 is close to that.",
+     "hint": "Top is about half the bottom.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Close to 1",
+     "def": "**A fraction is close to 1 when its numerator is almost as big as its denominator.**\n• 15/16 is just 1/16 short of 1.",
+     "hint": "Top almost equals the bottom.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Double the numerator",
+     "def": "**Double the numerator and compare it with the denominator to find the nearest benchmark.**\n• Double about equal to the denominator: close to 1/2.\n• Double far below the denominator: close to 0.\n• Numerator about equal to the denominator: close to 1.",
+     "hint": "Double the top, look at the bottom.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Less than half is not close to 0",
+     "def": "**A fraction can be less than 1/2 and still be closest to 1/2.**\n• 9/20 is less than 1/2, but only by 1/20.\n• A denominator more than twice the numerator does not mean \"replace it with 0\".",
+     "hint": "Check the distance, not just the side.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Estimate a sum",
+     "def": "**Replace each fraction with its nearest benchmark, then add.**\n• 7/8 + 4/9 is about 1 + 1/2 = 1 1/2.",
+     "hint": "Round, then add.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Estimate a difference",
+     "def": "**Replace each fraction with its nearest benchmark, then subtract.**\n• 11/13 − 1/10 is about 1 − 0 = 1.",
+     "hint": "Round, then subtract.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Is the answer reasonable?",
+     "def": "**Compare an exact answer with your estimate. If they are far apart, check the work.**\n• 1/9 + 6/7 is about 0 + 1 = 1, so an answer near 1/2 is too small.",
+     "hint": "Estimate, then compare.",
+     "from": "source"
+    },
+    {
+     "id": "c9",
+     "term": "Estimate or exact?",
+     "def": "**Estimate when the question says \"about\" or only asks whether there is enough.**\n• Find the exact answer when you need the precise amount.",
+     "hint": "Read what the question needs.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction is closest to 0?",
+     "opts": [
+      "2/17",
+      "9/17",
+      "16/17",
+      "8/15"
+     ],
+     "ans": 0,
+     "hint": "Compare each numerator with its denominator.",
+     "steps": [
+      "A fraction is close to 0 when its numerator is tiny next to its denominator.",
+      "2 is much less than half of 17.",
+      "9/17 is about 1/2, 16/17 is about 1, and 8/15 is about 1/2.",
+      "So 2/17 is closest to 0."
+     ],
+     "ex": {
+      "main": "**2/17.** 2 is tiny next to 17. 9/17 and 8/15 are each about half their denominator, so they sit near 1/2, and 16/17 is nearly a whole.",
+      "tip": "Tiny top, big bottom: close to 0."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction is closest to 1/2?",
+     "opts": [
+      "1/13",
+      "7/15",
+      "12/13",
+      "2/11"
+     ],
+     "ans": 1,
+     "hint": "Double each numerator and compare with the denominator.",
+     "steps": [
+      "Double the numerators: 14, 2, 24 and 4.",
+      "14 is very close to 15, so 7/15 is close to 1/2.",
+      "1/13 and 2/11 are close to 0; 12/13 is close to 1.",
+      "So 7/15 is closest to 1/2."
+     ],
+     "ex": {
+      "main": "**7/15.** Doubling 7 gives 14, almost exactly 15, so 7/15 is just under 1/2. 1/13 and 2/11 are near 0, and 12/13 is near 1.",
+      "tip": "Double the top. If it is close to the bottom, the fraction is close to 1/2."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction is closest to 1?",
+     "opts": [
+      "1/11",
+      "5/11",
+      "10/11",
+      "3/7"
+     ],
+     "ans": 2,
+     "hint": "Which numerator is almost as big as its denominator?",
+     "steps": [
+      "10 is just 1 less than 11.",
+      "5/11 and 3/7 are each about half their denominators.",
+      "1/11 is tiny.",
+      "So 10/11 is closest to 1."
+     ],
+     "ex": {
+      "main": "**10/11.** It is only 1/11 short of a whole. 5/11 and 3/7 sit near 1/2, and 1/11 sits near 0.",
+      "tip": "Numerator almost equal to the denominator: close to 1."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which benchmark is 6/13 closest to, and why?",
+     "opts": [
+      "0, because 6 is less than half of 13",
+      "0, because 13 is more than twice 6",
+      "1, because 6 and 13 are both small numbers",
+      "1/2, because double 6 is 12, which is almost 13"
+     ],
+     "ans": 3,
+     "hint": "How far is 6/13 from 1/2? How far from 0?",
+     "steps": [
+      "Half of 13 is 6 1/2.",
+      "6 is only 1/2 less than 6 1/2, so 6/13 is just under 1/2.",
+      "6/13 is a long way from 0.",
+      "So 6/13 is closest to 1/2."
+     ],
+     "ex": {
+      "main": "**1/2.** 6/13 is a little less than 1/2, but being less than 1/2 is not the same as being close to 0. The distance to 1/2 is tiny; the distance to 0 is almost 1/2.",
+      "tip": "Less than half does not mean close to 0. Check the distance."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 11/12 + 3/7 using the benchmarks 0, 1/2 and 1.",
+     "opts": [
+      "About 1 1/2",
+      "About 1",
+      "About 2",
+      "About 1/2"
+     ],
+     "ans": 0,
+     "hint": "Replace each fraction with its nearest benchmark first.",
+     "steps": [
+      "11/12 is close to 1.",
+      "3/7 is close to 1/2: double 3 is 6, almost 7.",
+      "1 + 1/2 = 1 1/2.",
+      "So the estimate is 1 1/2."
+     ],
+     "ex": {
+      "main": "**About 1 1/2.** 11/12 is about 1 and 3/7 is about 1/2. 1 comes from rounding 3/7 down to 0; 2 rounds 3/7 all the way up to 1; 1/2 comes from adding the numerators and denominators, which gives 14/19.",
+      "tip": "Round each fraction, then add the benchmarks."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Estimate 14/15 − 1/8 using the benchmarks 0, 1/2 and 1.",
+     "opts": [
+      "About 1/2",
+      "About 1",
+      "About 0",
+      "About 2"
+     ],
+     "ans": 1,
+     "hint": "Which benchmark is each fraction nearest?",
+     "steps": [
+      "14/15 is close to 1.",
+      "1/8 is close to 0.",
+      "1 − 0 = 1.",
+      "So the estimate is 1."
+     ],
+     "ex": {
+      "main": "**About 1.** 14/15 is about 1 and 1/8 is about 0. 1/2 treats 14/15 as 1/2; 0 rounds 1/8 all the way up to 1; 2 comes from subtracting the numerators and denominators, which gives 13/7, about 2.",
+      "tip": "Round, then subtract."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Mara walks 5/6 mile to the library and then 1/10 mile to the bakery. About how far does she walk in all?",
+     "opts": [
+      "About 1 1/2 miles",
+      "About 1/2 mile",
+      "About 1 mile",
+      "About 2 miles"
+     ],
+     "ans": 2,
+     "hint": "Round each distance to 0, 1/2 or 1.",
+     "steps": [
+      "5/6 is close to 1.",
+      "1/10 is close to 0.",
+      "1 + 0 = 1.",
+      "So she walks about 1 mile."
+     ],
+     "ex": {
+      "main": "**About 1 mile.** 5/6 is about 1 and 1/10 is about 0. 1 1/2 rounds 1/10 up to 1/2, and 2 rounds both up to 1.",
+      "tip": "\"About\" means an estimate is enough."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A jug holds 9/10 liter of juice. Teo pours out 5/11 liter. About how much juice is left?",
+     "opts": [
+      "About 1 1/2 liters",
+      "About 1 liter",
+      "About 0 liters",
+      "About 1/2 liter"
+     ],
+     "ans": 3,
+     "hint": "Round each amount, then subtract.",
+     "steps": [
+      "9/10 is close to 1.",
+      "5/11 is close to 1/2.",
+      "1 − 1/2 = 1/2.",
+      "So about 1/2 liter is left."
+     ],
+     "ex": {
+      "main": "**About 1/2 liter.** 9/10 is about 1, and 5/11 is about 1/2. 1 liter treats 5/11 as 0, 0 treats it as 1, and 1 1/2 adds instead of subtracting.",
+      "tip": "\"Left\" means subtract."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Without finding the exact sum, is 8/15 + 7/12 more or less than 1?",
+     "opts": [
+      "More than 1, because each fraction is a little more than 1/2",
+      "Less than 1, because each fraction is close to 1/2",
+      "Exactly 1, because each fraction is equal to 1/2",
+      "Less than 1, because 15 and 12 are large denominators"
+     ],
+     "ans": 0,
+     "hint": "Is each fraction a little more or a little less than 1/2?",
+     "steps": [
+      "Half of 15 is 7 1/2, and 8 is more, so 8/15 is more than 1/2.",
+      "Half of 12 is 6, and 7 is more, so 7/12 is more than 1/2.",
+      "Two numbers that are each more than 1/2 add to more than 1.",
+      "So the sum is more than 1."
+     ],
+     "ex": {
+      "main": "**More than 1.** Each fraction is a little more than 1/2, so together they pass 1. Being close to 1/2 is not enough to decide; which side of 1/2 they are on decides it.",
+      "tip": "Ask which side of the benchmark each fraction is on."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Dani says any fraction whose denominator is more than twice its numerator can be replaced with 0. Which fraction shows she is wrong?",
+     "opts": [
+      "1/9",
+      "9/19",
+      "2/11",
+      "3/25"
+     ],
+     "ans": 1,
+     "hint": "Each of these has a denominator more than twice its numerator. Which one is still close to 1/2?",
+     "steps": [
+      "Check each: is the denominator more than twice the numerator? Yes, for all four.",
+      "9/19: double 9 is 18, almost 19, so 9/19 is close to 1/2.",
+      "1/9, 2/11 and 3/25 really are close to 0.",
+      "So 9/19 shows the rule is wrong."
+     ],
+     "ex": {
+      "main": "**9/19.** 19 is more than twice 9, yet 9/19 is only a hair less than 1/2. Less than half is not the same as close to 0.",
+      "tip": "A rule with \"always\" needs only one example to break it."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which sum is closest to 1?",
+     "opts": [
+      "9/10 + 11/12",
+      "1/7 + 2/13",
+      "7/15 + 6/11",
+      "1/8 + 6/13"
+     ],
+     "ans": 2,
+     "hint": "Estimate each sum with benchmarks.",
+     "steps": [
+      "7/15 + 6/11 is about 1/2 + 1/2 = 1.",
+      "1/7 + 2/13 is about 0 + 0 = 0.",
+      "9/10 + 11/12 is about 1 + 1 = 2.",
+      "1/8 + 6/13 is about 0 + 1/2 = 1/2.",
+      "So 7/15 + 6/11 is closest to 1."
+     ],
+     "ex": {
+      "main": "**7/15 + 6/11.** Each is about 1/2, so the sum is about 1. The others come out near 0, 2 and 1/2.",
+      "tip": "Estimate every choice before you pick."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ken says 12/13 − 1/11 is about 1/2. Is his estimate reasonable?",
+     "opts": [
+      "No: the difference is about 0, because both fractions are small",
+      "Yes: both fractions are less than 1, so the difference is about 1/2",
+      "Yes: 1/11 is close to 1/2, so taking it away leaves about 1/2",
+      "No: 12/13 is close to 1 and 1/11 is close to 0, so the difference is about 1"
+     ],
+     "ans": 3,
+     "hint": "Round each fraction to a benchmark.",
+     "steps": [
+      "12/13 is close to 1.",
+      "1/11 is close to 0.",
+      "1 − 0 = 1.",
+      "So a fair estimate is 1, not 1/2."
+     ],
+     "ex": {
+      "main": "**No.** 12/13 is almost 1 and 1/11 is almost 0, so the difference is close to 1. (It is a little more than 3/4.)",
+      "tip": "An estimate is a check, so it has to use the real sizes of the fractions."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To estimate 4/5 + 1/9, what do you do first?",
+     "opts": [
+      "Replace each fraction with the nearest of 0, 1/2 and 1",
+      "Find a common denominator",
+      "Add the numerators and add the denominators",
+      "Round each denominator to the nearest ten"
+     ],
+     "ans": 0,
+     "hint": "An estimate swaps in easy numbers.",
+     "steps": [
+      "Estimating means using easy numbers.",
+      "The easy numbers for fractions are 0, 1/2 and 1.",
+      "4/5 is about 1 and 1/9 is about 0, so the estimate is 1."
+     ],
+     "ex": {
+      "main": "**Replace each fraction with the nearest benchmark.** A common denominator is for the exact answer, and adding tops and bottoms is never right.",
+      "tip": "Benchmarks first, then the easy math."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ari needs 5/9 yard of ribbon for one bow and 11/12 yard for another. She has 1 yard. Does she have enough?",
+     "opts": [
+      "Yes, with about 1/2 yard left over",
+      "No, she needs about 1/2 yard more",
+      "Yes, it is exactly enough",
+      "No, she needs about 1 1/2 yards more"
+     ],
+     "ans": 1,
+     "hint": "Estimate the total she needs, then compare it with 1 yard.",
+     "steps": [
+      "5/9 is close to 1/2.",
+      "11/12 is close to 1.",
+      "She needs about 1/2 + 1 = 1 1/2 yards.",
+      "1 1/2 − 1 = 1/2, so she needs about 1/2 yard more."
+     ],
+     "ex": {
+      "main": "**No, she needs about 1/2 yard more.** She needs about 1 1/2 yards and has 1. 1 1/2 yards more is the whole amount she needs, not the amount she is short.",
+      "tip": "Compare the estimate with what you have."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Without finding the exact sum, which is greater: 1/8 + 1/10, or 1/2?",
+     "opts": [
+      "They are equal, because 8 + 10 = 18 and half of that is 9",
+      "1/8 + 1/10, because two fractions are more than one",
+      "1/2, because both fractions are close to 0",
+      "1/8 + 1/10, because 10 is more than 2"
+     ],
+     "ans": 2,
+     "hint": "Where does each fraction sit: near 0, 1/2 or 1?",
+     "steps": [
+      "1/8 is close to 0.",
+      "1/10 is close to 0.",
+      "Two small fractions make a small sum, about 0.",
+      "So 1/2 is greater."
+     ],
+     "ex": {
+      "main": "**1/2.** Both fractions are close to 0, so their sum is small. (It is 9/40, less than 1/4.)",
+      "tip": "Two tiny pieces still make a small amount."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

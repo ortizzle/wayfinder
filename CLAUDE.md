@@ -2087,6 +2087,63 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### Unit 7 · fractions and mixed numbers, ten lessons (v218)
+
+Chris: *"Made some updates to the files for River's math, let's update some
+study materials for her in wayfinder."* A new `Unit 7 - Math` folder (12/17)
+holds enVision grade-5 Topic 7 practice pages 7-1, 7-2, 7-3 and 7-5 to 7-11,
+listed to the end of the page token. **There is no 7-4 page** (subtracting
+fractions with unlike denominators), so there is no Lesson 4; Lesson 5's cards
+teach the subtraction steps, and its `parentNote` says so.
+
+Ten lessons on a new `Unit 7` shelf, the Unit 6 shape: `Unit 7 · Lesson N:
+<skill>` (N is the book's number, the skill the page's Essential Question
+shortened), `series:'Unit 7'`, `round:10`, `libv:1`, **`quarter:3`** (taught
+after Winter Break), live (no `status`), no `order`, no `prep`. 9–10 cards and
+15 questions each, one table card per lesson.
+
+| Lesson | Skill | Built by |
+|---|---|---|
+| 1 | Estimate sums and differences of fractions | `build_math_unit7_a.py` |
+| 2 | Find common denominators | |
+| 3 | Add fractions with unlike denominators | |
+| 5 | Add and subtract fractions to solve problems | |
+| 6 | Estimate sums and differences of mixed numbers | |
+| 7 | Model adding mixed numbers | `build_math_unit7_b.py` |
+| 8 | Add mixed numbers | |
+| 9 | Model subtracting mixed numbers | |
+| 10 | Subtract mixed numbers | |
+| 11 | Solve problems with mixed numbers | |
+
+- **Built by two parallel agents**, content, builders and tests only, then
+  integrated here (the v208 split).
+- **Every value is a `fractions.Fraction`, asserted in the builder.** Every
+  wrong option on a worked sum or difference comes from a named slip (adding
+  tops and bottoms, numerators over one denominator, no regrouping, flipping
+  the fractions instead of renaming, renaming a whole without taking 1 from
+  the whole number, renaming a whole as 10 pieces), asserted to be a distinct
+  value. Choosing numbers where two slips land on the same value was refused.
+- **Fresh numbers.** Each builder refuses the number pairs printed on its
+  pages; where the jumbled OCR could be read two ways, both are refused.
+- **Pages read through Drive's text layer**, which scrambles stacked
+  fractions. Items too mangled to read, and the map and table pictures, were
+  used only for the refuse list; their skills get fresh contexts.
+- **Rounding a fraction part of exactly 1/2 is graded nowhere**, since classes
+  differ; one card gives the usual round-up rule.
+- The 7-10 page's critique item claims 8 1/3 − 3 3/4 = 5 7/12 (it is 4 7/12);
+  it reads as a deliberate find-the-mistake item, rebuilt with fresh numbers.
+
+`tools/test_unit7_a.js` and `tools/test_unit7_b.js` re-derive every answer with
+integer gcd arithmetic and pin the live flags, the shelf order, distinct wrong
+options, answer spread, no reused page numbers, the standalone rules, a mark
+sweep, a full round and the deck on each lesson. Both were mutation-checked.
+Together on a fresh install the shelf reads 1, 2, 3, 5, 6, 7, 8, 9, 10, 11,
+all live, none in the review queue.
+
+> `test_suggest.js` fails on 12/17 on the previous build too: every
+> `SUGGESTED_ASSESS` date is behind, so nothing is ahead to exercise. Calendar
+> rot, not a regression; it recovers when the next newsletter adds a date.
+
 ### Unit 4 · Hydrosphere Study Test (v217)
 
 Chris: *"Please update these is new material in the drive."* One new file since

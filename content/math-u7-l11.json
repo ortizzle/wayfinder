@@ -1,0 +1,522 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u11": {
+   "id": "unit-m7u11",
+   "type": "unit",
+   "updatedAt": 1797526438441,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 11: Solve Problems with Mixed Numbers",
+   "srcName": "Lesson 7-11 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting mixed numbers (Drive)",
+   "summary": {
+    "text": "Lesson 7-11 practice pages: choosing whether to add or subtract, two-step problems that add a total and then subtract what is used, expressions with parentheses, finding which equation is true with a number in the blank, and reading the numbers a question needs from a table.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Real problems rarely say \"add\" or \"subtract\"; this lesson is about deciding which, and in what order.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Decide whether a problem needs addition, subtraction, or both",
+     "from": "source"
+    },
+    {
+     "text": "Work expressions with parentheses that add and subtract mixed numbers",
+     "from": "source"
+    },
+    {
+     "text": "Solve two-step word problems with mixed numbers",
+     "from": "source"
+    },
+    {
+     "text": "Use an estimate to judge a two-step answer",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-11 practice pages in the Unit 7 folder, read for what they ask, not for the answers written on them. The numbers are fresh, not the pages' own. Every wrong option on a worked item comes from a named slip: subtracting fractions the wrong way round, adding all three numbers, ignoring the parentheses, stopping after the first step, or renaming a whole as 10 pieces.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Decide the operations, do the parentheses first, and check with an estimate.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Choose the operation",
+     "def": "**Add to find a total; subtract to find what is left or how much more.**\n• \"In all\" and \"together\" mean add.\n• \"Left\", \"how much more\" and \"how much farther\" mean subtract.",
+     "hint": "Read the question, then pick.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Two-step problems",
+     "def": "**Some problems need two steps: add first to find a total, then subtract what is used.**\n• 2 1/2 + 1 3/4 = 4 1/4, then 6 − 4 1/4 = 1 3/4.",
+     "hint": "Total first, then take away.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Two steps: a 6-foot board, two cuts",
+       "head": [
+        "Step",
+        "Work",
+        "Result"
+       ],
+       "rows": [
+        [
+         "1. Total cut",
+         "2 1/2 + 1 3/4",
+         "4 1/4"
+        ],
+        [
+         "2. Left over",
+         "6 − 4 1/4",
+         "1 3/4"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         1,
+         2
+        ]
+       ],
+       "note": "Add the cuts, then subtract from the board."
+      }
+     }
+    },
+    {
+     "id": "c2",
+     "term": "Parentheses first",
+     "def": "**Do the work inside the parentheses before anything else.**\n• (3 1/2 + 1 1/4) − 2 1/3: first 4 3/4, then 4 3/4 − 2 1/3 = 2 5/12.",
+     "hint": "Inside out.",
+     "from": "source"
+    },
+    {
+     "id": "c3",
+     "term": "Is it enough?",
+     "def": "**Find the total needed, then compare it with what you have.**\n• Enough means the amount you have is at least the amount needed.",
+     "hint": "Total, then compare.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Estimate to check",
+     "def": "**Round each number to the nearest whole, do the same steps, and compare with your answer.**",
+     "hint": "Same steps, easier numbers.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Use the numbers you need",
+     "def": "**A table or a list may give more numbers than the question uses; pick only the ones it names.**",
+     "hint": "Underline what the question asks about.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "A number in the blank",
+     "def": "**Put the number in the blank and work out the equation; it is true only if both sides match.**\n• Or undo it: ___ + 2 1/3 = 5 1/2 means the blank is 5 1/2 − 2 1/3 = 3 1/6.",
+     "hint": "Test it, or undo it.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "Two take-aways",
+     "def": "**Subtracting two amounts one after another is the same as subtracting their total.**\n• Order matters in subtraction: 6 1/4 − 2 is not the same as 2 − 6 1/4.",
+     "hint": "Add what goes, then subtract once.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Answer the question",
+     "def": "**Give the answer with its unit, and check that it answers what was asked.**\n• A \"does she have enough\" question needs a yes or no as well as a number.",
+     "hint": "Number, unit, and the answer to the question.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ella had 7 1/2 yards of rope and used some for a swing. Which operation finds how much rope is left?",
+     "opts": [
+      "Subtraction: the amount used comes off the 7 1/2 yards",
+      "Addition: the rope used joins the rope she had",
+      "Addition: \"left\" always means put together",
+      "Neither: you cannot tell without a picture"
+     ],
+     "ans": 0,
+     "hint": "Is the rope getting longer or shorter?",
+     "steps": [
+      "She starts with 7 1/2 yards.",
+      "Some is used, so the amount gets smaller.",
+      "Finding what is left after some is used is subtraction."
+     ],
+     "ex": {
+      "main": "**Subtraction.** Using some of an amount takes it away, so subtract the amount used from the amount she started with.",
+      "tip": "\"Left\" or \"remaining\" usually means subtract."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "In 3 2/3 + (5 1/4 − 2 1/2), which step comes first?",
+     "opts": [
+      "Add 3 2/3 and 5 1/4, because addition comes first",
+      "Subtract 2 1/2 from 5 1/4, because it is in the parentheses",
+      "Add all three numbers, then take away 2 1/2",
+      "Subtract 3 2/3 from 5 1/4, because it is bigger"
+     ],
+     "ans": 1,
+     "hint": "Parentheses mark the work that happens first.",
+     "steps": [
+      "The parentheses hold 5 1/4 − 2 1/2.",
+      "Do that first: 5 1/4 − 2 1/2 = 2 3/4.",
+      "Then 3 2/3 + 2 3/4 = 6 5/12."
+     ],
+     "ex": {
+      "main": "**The subtraction in the parentheses.** Work inside parentheses always comes first; then add 3 2/3.",
+      "tip": "Parentheses first, then the rest."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "A jar holds 4 3/4 cups. Two friends pour in 1 1/2 cups and 2 1/8 cups. Which expression finds how much more the jar can hold?",
+     "opts": [
+      "4 3/4 + 1 1/2 + 2 1/8",
+      "(4 3/4 − 1 1/2) + 2 1/8",
+      "4 3/4 − (1 1/2 + 2 1/8)",
+      "1 1/2 + 2 1/8 − 4 3/4"
+     ],
+     "ans": 2,
+     "hint": "First find how much is in the jar, then compare with what it holds.",
+     "steps": [
+      "The friends pour in 1 1/2 + 2 1/8 cups in all.",
+      "1 1/2 + 2 1/8 = 3 5/8.",
+      "Space left is 4 3/4 minus that: 4 3/4 − 3 5/8 = 1 1/8 cups."
+     ],
+     "ex": {
+      "main": "**4 3/4 − (1 1/2 + 2 1/8).** Add what was poured in, then subtract from what the jar holds. The jar has 1 1/8 cups of space left.",
+      "tip": "Group the amounts that belong together in parentheses."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which is the best whole-number estimate of (5 7/8 + 2 1/6) − 3 1/4?",
+     "opts": [
+      "1",
+      "4",
+      "11",
+      "5"
+     ],
+     "ans": 3,
+     "hint": "Round each number to the nearest whole, then follow the same steps.",
+     "steps": [
+      "5 7/8 rounds to 6, 2 1/6 to 2, 3 1/4 to 3.",
+      "About 6 + 2 = 8.",
+      "About 8 − 3 = 5."
+     ],
+     "ex": {
+      "main": "**5.** (6 + 2) − 3 = 5. 4 uses only the whole numbers (5 + 2 − 3), 11 adds all three, and 1 subtracts both from 6.",
+      "tip": "Estimate with the same steps the problem uses."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is (2 3/8 + 1 1/4) − 2 5/6?",
+     "opts": [
+      "19/24",
+      "1 5/24",
+      "6 11/24",
+      "3 5/8"
+     ],
+     "ans": 0,
+     "hint": "Add inside the parentheses, then subtract 2 5/6.",
+     "steps": [
+      "Parentheses first: 2 3/8 + 1 1/4 = 3 5/8.",
+      "Twenty-fourths: 5/8 is 15/24 and 5/6 is 20/24.",
+      "15/24 is too small, so 3 15/24 becomes 2 39/24.",
+      "39/24 − 20/24 = 19/24 and 2 − 2 = 0.",
+      "So 3 5/8 − 2 5/6 = 19/24."
+     ],
+     "ex": {
+      "main": "**19/24.** The wrong answers come from real slips: 1 5/24 is subtracting the fractions the wrong way round in the second step; 6 11/24 is adding all three numbers; 3 5/8 is stopping after the parentheses.",
+      "tip": "A two-step answer can be less than 1."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 6 2/3 − (1 1/4 + 2 5/6)?",
+     "opts": [
+      "8 1/4",
+      "2 7/12",
+      "10 3/4",
+      "4 1/12"
+     ],
+     "ans": 1,
+     "hint": "Add 1 1/4 and 2 5/6 first.",
+     "steps": [
+      "Parentheses first: 1 1/4 + 2 5/6 = 4 1/12.",
+      "Twelfths: 6 2/3 is 6 8/12.",
+      "8/12 − 1/12 = 7/12 and 6 − 4 = 2.",
+      "So 6 2/3 − 4 1/12 = 2 7/12."
+     ],
+     "ex": {
+      "main": "**2 7/12.** The wrong answers come from real slips: 8 1/4 is ignoring the parentheses: subtracting 1 1/4, then adding 2 5/6; 10 3/4 is adding all three numbers; 4 1/12 is stopping after the parentheses.",
+      "tip": "Without the parentheses, the answer changes."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 4 1/2 + (7 1/5 − 3 3/4)?",
+     "opts": [
+      "15 9/20",
+      "9 1/20",
+      "7 19/20",
+      "3 9/20"
+     ],
+     "ans": 2,
+     "hint": "Subtract inside the parentheses first.",
+     "steps": [
+      "Twentieths: 1/5 is 4/20 and 3/4 is 15/20, so 7 4/20 becomes 6 24/20.",
+      "Parentheses first: 7 1/5 − 3 3/4 = 3 9/20.",
+      "Then 1/2 is 10/20: 9/20 + 10/20 = 19/20.",
+      "So 4 1/2 + 3 9/20 = 7 19/20."
+     ],
+     "ex": {
+      "main": "**7 19/20.** The wrong answers come from real slips: 9 1/20 is subtracting the fractions the wrong way round inside the parentheses; 15 9/20 is adding all three numbers; 3 9/20 is stopping after the parentheses.",
+      "tip": "Rename in the first step, then add."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Noah has a 2 3/4 pound bag and a 3 5/8 pound bag of clay. He uses 4 1/2 pounds for a pot. How much clay is left?",
+     "opts": [
+      "6 3/8 pounds",
+      "2 1/8 pounds",
+      "10 7/8 pounds",
+      "1 7/8 pounds"
+     ],
+     "ans": 3,
+     "hint": "Add the two bags first, then subtract what he used.",
+     "steps": [
+      "Total clay: 2 3/4 + 3 5/8 = 6 3/8 pounds.",
+      "1/2 is 4/8, and 3/8 is too small, so 6 3/8 becomes 5 11/8.",
+      "11/8 − 4/8 = 7/8 and 5 − 4 = 1.",
+      "So 6 3/8 − 4 1/2 = 1 7/8 pounds are left."
+     ],
+     "ex": {
+      "main": "**1 7/8 pounds.** The wrong answers come from real slips: 2 1/8 pounds is subtracting the fractions the wrong way round; 10 7/8 pounds is adding all three amounts; 6 3/8 pounds is finding the total and stopping.",
+      "tip": "Two steps: find the total, then take away."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "A path is 10 miles long. Zara runs 3 1/3 miles and walks 2 5/6 miles. How much farther does she have to go?",
+     "opts": [
+      "3 5/6 miles",
+      "4 1/6 miles",
+      "16 1/6 miles",
+      "6 1/6 miles"
+     ],
+     "ans": 0,
+     "hint": "Find how far she has gone, then subtract from 10.",
+     "steps": [
+      "Gone so far: 3 1/3 + 2 5/6 = 6 1/6 miles.",
+      "Rename 10 as 9 6/6.",
+      "6/6 − 1/6 = 5/6 and 9 − 6 = 3.",
+      "So 10 − 6 1/6 = 3 5/6 miles to go."
+     ],
+     "ex": {
+      "main": "**3 5/6 miles.** The wrong answers come from real slips: 4 1/6 miles is bringing the fraction down instead of subtracting it; 16 1/6 miles is adding instead of subtracting; 6 1/6 miles is finding how far she has gone and stopping.",
+      "tip": "Rename a whole number before taking a fraction from it."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Three puppies weigh: Bo 5 3/8 pounds, Kit 7 1/4 pounds, and Rue 4 5/6 pounds. How much more does Kit weigh than Rue?",
+     "opts": [
+      "3 7/12 pounds",
+      "2 5/12 pounds",
+      "3 5/12 pounds",
+      "12 1/12 pounds"
+     ],
+     "ans": 1,
+     "hint": "Use only the two weights the question names.",
+     "steps": [
+      "Rename the fractions with a common denominator of 12: 1/4 is 3/12 and 5/6 is 10/12.",
+      "3/12 is less than 10/12, so rename 1 whole: 7 3/12 becomes 6 15/12.",
+      "Subtract the fractions: 15/12 − 10/12 = 5/12.",
+      "Subtract the whole numbers: 6 − 4 = 2.",
+      "So 7 1/4 − 4 5/6 = 2 5/12, so the answer is 2 5/12 pounds."
+     ],
+     "ex": {
+      "main": "**2 5/12 pounds.** The wrong answers come from real slips: 3 7/12 pounds is subtracting the smaller fraction from the larger instead of renaming a whole; 3 5/12 pounds is renaming a whole as fraction pieces but never taking 1 from the whole number; 12 1/12 pounds is adding instead of subtracting.",
+      "tip": "A table or list often gives more numbers than you need."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Gia has a board 9 1/2 feet long. She cuts a 3 3/4-foot piece for a shelf and a 5 2/3-foot piece for a step. How much of the board is left?",
+     "opts": [
+      "7 7/12 feet",
+      "1 1/12 feet",
+      "1/12 foot",
+      "9 5/12 feet"
+     ],
+     "ans": 2,
+     "hint": "Add what she needs, then compare it with 9 1/2.",
+     "steps": [
+      "Needed: 3 3/4 + 5 2/3 = 9 5/12 feet.",
+      "1/2 is 6/12, so 9 1/2 is 9 6/12.",
+      "9 6/12 is more than 9 5/12, so there is enough.",
+      "Left over: 9 1/2 − 9 5/12 = 1/12 foot."
+     ],
+     "ex": {
+      "main": "**1/12 foot.** The wrong answers come from real slips: 1 1/12 feet is forgetting the whole that 17/12 makes; 7 7/12 feet is adding the shelf instead of subtracting it; 9 5/12 feet is finding what she needs and stopping.",
+      "tip": "For \"is it enough\", find the total needed and compare."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which equation is true when 2 3/4 goes in the blank?",
+     "opts": [
+      "___ + 3 1/8 = 6 7/8",
+      "___ + 1 1/3 = 4 1/6",
+      "6 1/2 − ___ = 4 1/4",
+      "5 1/6 − ___ = 2 5/12"
+     ],
+     "ans": 3,
+     "hint": "Put 2 3/4 in each blank and work it out.",
+     "steps": [
+      "5 1/6 − 2 3/4 = 2 5/12: true.",
+      "2 3/4 + 1 1/3 = 4 1/12, not 4 1/6.",
+      "6 1/2 − 2 3/4 = 3 3/4, not 4 1/4.",
+      "2 3/4 + 3 1/8 = 5 7/8, not 6 7/8."
+     ],
+     "ex": {
+      "main": "**5 1/6 − ___ = 2 5/12.** With 2 3/4 in the blank it is true. The others give 4 1/12, 3 3/4 and 5 7/8.",
+      "tip": "Test the number in each equation; do not guess from the look."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ivan buys 1 5/6 pounds of grapes and 2 1/4 pounds of cherries, then eats 3/4 pound. He says 2 1/3 pounds are left. How much is really left?",
+     "opts": [
+      "3 1/3 pounds",
+      "2 1/3 pounds",
+      "4 1/12 pounds",
+      "4 5/6 pounds"
+     ],
+     "ans": 0,
+     "hint": "Estimate: about 2 + 2 − 1. Then work it exactly.",
+     "steps": [
+      "Estimate: about 2 + 2 = 4, then 4 − 1 = 3.",
+      "Bought: 1 5/6 + 2 1/4 = 4 1/12 pounds.",
+      "3/4 is 9/12, so 4 1/12 becomes 3 13/12.",
+      "Left: 4 1/12 − 3/4 = 3 1/3 pounds. Ivan's 2 1/3 is a whole below that and below the estimate."
+     ],
+     "ex": {
+      "main": "**3 1/3 pounds.** The wrong answers come from real slips: 2 1/3 pounds is Ivan's answer, which subtracts a whole too many; 4 1/12 pounds is finding the total and stopping; 4 5/6 pounds is adding the 3/4 pound instead of taking it away.",
+      "tip": "Compare a two-step answer with a two-step estimate."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "A cook has 12 cups of broth. She uses 2 3/4 cups for soup and 3 2/3 cups for rice. How much broth is left?",
+     "opts": [
+      "5 5/12 cups",
+      "5 7/12 cups",
+      "18 5/12 cups",
+      "6 5/12 cups"
+     ],
+     "ans": 1,
+     "hint": "Add the two amounts used, then subtract from 12.",
+     "steps": [
+      "Used: 2 3/4 + 3 2/3 = 6 5/12 cups.",
+      "Rename 12 as 11 12/12.",
+      "12/12 − 5/12 = 7/12 and 11 − 6 = 5.",
+      "So 12 − 6 5/12 = 5 7/12 cups are left."
+     ],
+     "ex": {
+      "main": "**5 7/12 cups.** The wrong answers come from real slips: 5 5/12 cups is renaming a whole as 10 twelfths; 18 5/12 cups is adding instead of subtracting; 6 5/12 cups is finding how much she used and stopping.",
+      "tip": "Add the parts used, then take them away together."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which gives the same answer as 8 1/2 − 2 1/4 − 3 1/3?",
+     "opts": [
+      "8 1/2 − (3 1/3 − 2 1/4)",
+      "(8 1/2 − 2 1/4) + 3 1/3",
+      "8 1/2 − (2 1/4 + 3 1/3)",
+      "2 1/4 + 3 1/3 − 8 1/2"
+     ],
+     "ans": 2,
+     "hint": "Taking away two amounts one after another is the same as taking away their total.",
+     "steps": [
+      "2 1/4 + 3 1/3 = 5 7/12.",
+      "8 1/2 − 5 7/12 = 2 11/12.",
+      "8 1/2 − 2 1/4 = 6 1/4, then 6 1/4 − 3 1/3 = 2 11/12: the same."
+     ],
+     "ex": {
+      "main": "**8 1/2 − (2 1/4 + 3 1/3).** Both give 2 11/12. Adding 3 1/3 back, or subtracting only the gap between the two amounts, changes the answer.",
+      "tip": "Two take-aways in a row: add them, then take the total away."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}

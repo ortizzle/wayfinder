@@ -1,0 +1,530 @@
+{
+ "v": 4,
+ "records": {
+  "unit-m7u3": {
+   "id": "unit-m7u3",
+   "type": "unit",
+   "updatedAt": 1797526633713,
+   "classId": "math",
+   "quarter": 3,
+   "title": "Unit 7 · Lesson 3: Add Fractions with Unlike Denominators",
+   "srcName": "Lesson 7-3 Student Edition practice pages (Drive)",
+   "source": "enVision Topic 7 Student Edition practice pages — adding and subtracting fractions (Drive)",
+   "summary": {
+    "text": "Lesson 7-3 practice pages: adding two or three fractions with unlike denominators by renaming them with a common denominator, writing sums in simplest form, recognizing equivalent answers, and finding a missing addend.",
+    "from": "source"
+   },
+   "why": {
+    "text": "Adding unlike fractions shows up in every recipe, measurement and trip, and it is the base for subtracting and for mixed numbers later in the unit.",
+    "from": "added"
+   },
+   "objectives": [
+    {
+     "text": "Add fractions with unlike denominators",
+     "from": "source"
+    },
+    {
+     "text": "Add three fractions using one common denominator",
+     "from": "source"
+    },
+    {
+     "text": "Write a sum in simplest form and recognize equivalent answers",
+     "from": "source"
+    },
+    {
+     "text": "Find a missing fraction in an addition equation",
+     "from": "source"
+    }
+   ],
+   "parentNote": {
+    "text": "Built from the lesson 7-3 practice pages in the Unit 7 folder, read for what they ask, not for anything written on them. There is no 7-4 page in the folder, so the shelf skips Lesson 4. Every number is fresh rather than the page's own, and every value was computed and checked. Wrong options come from named slips: adding numerators and denominators, combining numerators over one original denominator, or giving a fraction the new denominator without changing its numerator.",
+    "from": "added"
+   },
+   "nextUp": {
+    "text": "Find a common denominator, rename both fractions, add the numerators, and simplify.",
+    "minutes": 12,
+    "from": "added"
+   },
+   "cards": [
+    {
+     "id": "c0",
+     "term": "Unlike denominators",
+     "def": "**Fractions with different denominators have different-size pieces, so rename them before adding.**\n• 1/3 + 1/4: thirds and fourths, then twelfths.",
+     "hint": "Same-size pieces first.",
+     "from": "source"
+    },
+    {
+     "id": "c1",
+     "term": "Step 1: common denominator",
+     "def": "**Find a multiple of both denominators, the least one if you can.**\n• 1/4 and 1/6: 12.",
+     "hint": "Least keeps numbers small.",
+     "from": "source"
+    },
+    {
+     "id": "c2",
+     "term": "Step 2: rename",
+     "def": "**Rename each fraction with the common denominator, multiplying top and bottom by the same number.**\n• 1/4 = 3/12, 1/6 = 2/12.",
+     "hint": "Top and bottom together.",
+     "from": "source",
+     "graph": {
+      "table": {
+       "title": "Renaming 1/4 + 1/6 in twelfths",
+       "head": [
+        "Fraction",
+        "Multiply by",
+        "Twelfths"
+       ],
+       "rows": [
+        [
+         "1/4",
+         "3/3",
+         "3/12"
+        ],
+        [
+         "1/6",
+         "2/2",
+         "2/12"
+        ],
+        [
+         "Sum",
+         "",
+         "5/12"
+        ]
+       ],
+       "rowHead": true,
+       "hl": [
+        [
+         2,
+         2
+        ]
+       ],
+       "note": "3/12 + 2/12 = 5/12."
+      }
+     }
+    },
+    {
+     "id": "c3",
+     "term": "Step 3: add the numerators",
+     "def": "**Add the numerators and keep the common denominator.**\n• 3/12 + 2/12 = 5/12.",
+     "hint": "Count pieces, keep the size.",
+     "from": "source"
+    },
+    {
+     "id": "c4",
+     "term": "Step 4: simplest form",
+     "def": "**Divide the top and bottom by a common factor until none is left.**\n• 6/8 = 3/4.\n• A sum bigger than 1 is written as a mixed number: 13/10 = 1 3/10.",
+     "hint": "Tidy the answer.",
+     "from": "source"
+    },
+    {
+     "id": "c5",
+     "term": "Never add the denominators",
+     "def": "**Adding the denominators is always wrong.**\n• 1/2 + 1/3 is not 2/5: 2/5 is less than 1/2 alone.",
+     "hint": "The sum must be bigger than each part.",
+     "from": "source"
+    },
+    {
+     "id": "c6",
+     "term": "Equivalent answers",
+     "def": "**Different-looking answers can name the same amount.**\n• 9/12 and 3/4 are both right; 3/4 is in simplest form.",
+     "hint": "Same amount, two names.",
+     "from": "source"
+    },
+    {
+     "id": "c7",
+     "term": "More than two fractions",
+     "def": "**For three fractions, find one denominator all three go into.**\n• 1/2 + 1/3 + 1/6: sixths, 3/6 + 2/6 + 1/6 = 1.",
+     "hint": "One denominator for all.",
+     "from": "source"
+    },
+    {
+     "id": "c8",
+     "term": "Check with an estimate",
+     "def": "**Estimate with 0, 1/2 and 1 to see whether a sum makes sense.**\n• 5/6 + 3/4 is about 1 + 1 = 2, so 1 7/12 is reasonable.",
+     "hint": "Estimate, then compare.",
+     "from": "source"
+    }
+   ],
+   "questions": [
+    {
+     "id": "q0",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 1/5 + 3/10?",
+     "opts": [
+      "1/2",
+      "4/15",
+      "4/5",
+      "2/5"
+     ],
+     "ans": 0,
+     "hint": "10 is already a multiple of 5.",
+     "steps": [
+      "Find a common denominator: 10 is a multiple of both 5 and 10.",
+      "Rename: 1/5 = 2/10, and 3/10 already has that denominator.",
+      "Add the numerators: 2 + 3 = 5, so the answer is 5/10.",
+      "Write it in simplest form: 5/10 = 1/2.",
+      "So 1/5 + 3/10 = 1/2."
+     ],
+     "ex": {
+      "main": "**1/2.** Renamed with 10 as the denominator, the fractions are 2/10 and 3/10, and 2 + 3 = 5, so the answer is 5/10, which is 1/2. The wrong answers come from real slips: 4/15 comes from adding the numerators and adding the denominators; 4/5 comes from the numerators combined over the first denominator, with nothing renamed; 2/5 comes from the denominators changed but not the numerators.",
+      "tip": "Rename only the fraction that needs it."
+     }
+    },
+    {
+     "id": "q1",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 2/9 + 1/3?",
+     "opts": [
+      "1/4",
+      "5/9",
+      "1/3",
+      "1/9"
+     ],
+     "ans": 1,
+     "hint": "9 is a multiple of 3, so use ninths.",
+     "steps": [
+      "Find a common denominator: 9 is a multiple of both 9 and 3.",
+      "Rename: 2/9 already has that denominator, and 1/3 = 3/9.",
+      "Add the numerators: 2 + 3 = 5, so the answer is 5/9.",
+      "So 2/9 + 1/3 = 5/9."
+     ],
+     "ex": {
+      "main": "**5/9.** Renamed with 9 as the denominator, the fractions are 2/9 and 3/9, and 2 + 3 = 5, so the answer is 5/9. The wrong answers come from real slips: 1/4 comes from adding the numerators and adding the denominators; 1/3 comes from the denominators changed but not the numerators; 1/9 comes from the numerators combined over the product of the denominators, with nothing renamed.",
+      "tip": "Check whether one denominator already works."
+     }
+    },
+    {
+     "id": "q2",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 1/4 + 2/7?",
+     "opts": [
+      "9/28",
+      "3/11",
+      "15/28",
+      "3/4"
+     ],
+     "ans": 2,
+     "hint": "4 and 7 share no factors, so multiply them.",
+     "steps": [
+      "Find a common denominator: 28 is a multiple of both 4 and 7.",
+      "Rename: 1/4 = 7/28, and 2/7 = 8/28.",
+      "Add the numerators: 7 + 8 = 15, so the answer is 15/28.",
+      "So 1/4 + 2/7 = 15/28."
+     ],
+     "ex": {
+      "main": "**15/28.** Renamed with 28 as the denominator, the fractions are 7/28 and 8/28, and 7 + 8 = 15, so the answer is 15/28. The wrong answers come from real slips: 3/11 comes from adding the numerators and adding the denominators; 9/28 comes from one fraction renamed and the other given the new denominator without changing its numerator; 3/4 comes from the numerators combined over the first denominator, with nothing renamed.",
+      "tip": "Rename both, top and bottom."
+     }
+    },
+    {
+     "id": "q3",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 3/8 + 1/10?",
+     "opts": [
+      "2/5",
+      "2/9",
+      "1/20",
+      "19/40"
+     ],
+     "ans": 3,
+     "hint": "Walk up the multiples of 10 until 8 goes in.",
+     "steps": [
+      "Find a common denominator: 40 is a multiple of both 8 and 10.",
+      "Rename: 3/8 = 15/40, and 1/10 = 4/40.",
+      "Add the numerators: 15 + 4 = 19, so the answer is 19/40.",
+      "So 3/8 + 1/10 = 19/40."
+     ],
+     "ex": {
+      "main": "**19/40.** Renamed with 40 as the denominator, the fractions are 15/40 and 4/40, and 15 + 4 = 19, so the answer is 19/40. The wrong answers come from real slips: 2/9 comes from adding the numerators and adding the denominators; 1/20 comes from the numerators combined over the product of the denominators, with nothing renamed; 2/5 comes from one fraction renamed and the other given the new denominator without changing its numerator.",
+      "tip": "Least common denominator keeps the numbers small."
+     }
+    },
+    {
+     "id": "q4",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 3/5 + 1/4?",
+     "opts": [
+      "17/20",
+      "4/9",
+      "4/5",
+      "13/20"
+     ],
+     "ans": 0,
+     "hint": "20 is a multiple of both 5 and 4.",
+     "steps": [
+      "Find a common denominator: 20 is a multiple of both 5 and 4.",
+      "Rename: 3/5 = 12/20, and 1/4 = 5/20.",
+      "Add the numerators: 12 + 5 = 17, so the answer is 17/20.",
+      "So 3/5 + 1/4 = 17/20."
+     ],
+     "ex": {
+      "main": "**17/20.** Renamed with 20 as the denominator, the fractions are 12/20 and 5/20, and 12 + 5 = 17, so the answer is 17/20. The wrong answers come from real slips: 4/9 comes from adding the numerators and adding the denominators; 4/5 comes from the numerators combined over the first denominator, with nothing renamed; 13/20 comes from one fraction renamed and the other given the new denominator without changing its numerator.",
+      "tip": "Least common denominator first, then rename both fractions."
+     }
+    },
+    {
+     "id": "q5",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 5/6 + 3/4?",
+     "opts": [
+      "4/5",
+      "1 7/12",
+      "1 1/12",
+      "2/3"
+     ],
+     "ans": 1,
+     "hint": "Find the least multiple of 6 and 4.",
+     "steps": [
+      "Find a common denominator: 12 is a multiple of both 6 and 4.",
+      "Rename: 5/6 = 10/12, and 3/4 = 9/12.",
+      "Add the numerators: 10 + 9 = 19, so the answer is 19/12.",
+      "Write it in simplest form: 19/12 = 1 7/12.",
+      "So 5/6 + 3/4 = 1 7/12."
+     ],
+     "ex": {
+      "main": "**1 7/12.** Renamed with 12 as the denominator, the fractions are 10/12 and 9/12, and 10 + 9 = 19, so the answer is 19/12, which is 1 7/12. The wrong answers come from real slips: 4/5 comes from adding the numerators and adding the denominators; 1 1/12 comes from one fraction renamed and the other given the new denominator without changing its numerator; 2/3 comes from the denominators changed but not the numerators.",
+      "tip": "Estimate: about 1 + 1 = 2, so the sum should be between 1 and 2."
+     }
+    },
+    {
+     "id": "q6",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "What is 2/3 + 1/9 + 1/6?",
+     "opts": [
+      "7/9",
+      "2/9",
+      "17/18",
+      "2/81"
+     ],
+     "ans": 2,
+     "hint": "Find one denominator that 3, 9 and 6 all go into.",
+     "steps": [
+      "18 is a multiple of 3, 9 and 6.",
+      "2/3 = 12/18, 1/9 = 2/18, 1/6 = 3/18.",
+      "12 + 2 + 3 = 17, so the sum is 17/18.",
+      "So 2/3 + 1/9 + 1/6 = 17/18."
+     ],
+     "ex": {
+      "main": "**17/18.** All three fractions become eighteenths: 12/18 + 2/18 + 3/18. 2/9 adds all the tops and all the bottoms; 7/9 renames 2/3 but gives 1/9 and 1/6 the new denominator without changing their tops; 2/81 puts the tops over the product of the bottoms.",
+      "tip": "One denominator for all three."
+     }
+    },
+    {
+     "id": "q7",
+     "lv": 1,
+     "from": "source",
+     "kind": "mc",
+     "q": "To add 1/4 + 1/6, what must you do first?",
+     "opts": [
+      "Change 1/6 to 1/4 because 4 is smaller",
+      "Add the numerators and add the denominators",
+      "Multiply the two fractions",
+      "Rename both fractions with a common denominator"
+     ],
+     "ans": 3,
+     "hint": "You can only add pieces of the same size.",
+     "steps": [
+      "Fourths and sixths are different-size pieces.",
+      "Rename them as twelfths: 3/12 and 2/12.",
+      "Then add the numerators."
+     ],
+     "ex": {
+      "main": "**Rename with a common denominator.** Fourths and sixths are different sizes, so they must become the same size, twelfths, before you can count them together.",
+      "tip": "Same-size pieces first."
+     }
+    },
+    {
+     "id": "q8",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Ana walks 3/8 mile to the pool and then 1/5 mile to the park. How far does she walk in all?",
+     "opts": [
+      "23/40 mile",
+      "4/13 mile",
+      "2/5 mile",
+      "1/2 mile"
+     ],
+     "ans": 0,
+     "hint": "Rename both distances with 40 as the denominator.",
+     "steps": [
+      "40 is a multiple of 8 and 5.",
+      "3/8 = 15/40 and 1/5 = 8/40.",
+      "15 + 8 = 23.",
+      "So she walks 23/40 mile."
+     ],
+     "ex": {
+      "main": "**23/40 mile.** 15/40 + 8/40 = 23/40. 4/13 adds tops and bottoms; 2/5 renames 3/8 but leaves 1/5's top at 1; 1/2 puts 3 + 1 over the larger denominator 8.",
+      "tip": "Add the parts of a trip to get the total."
+     }
+    },
+    {
+     "id": "q9",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "On a shelf, 1/6 of the books are mysteries and 3/5 are science books. What fraction of the books are mysteries or science books?",
+     "opts": [
+      "4/11",
+      "23/30",
+      "4/15",
+      "2/3"
+     ],
+     "ans": 1,
+     "hint": "\"Or\" means put the two groups together.",
+     "steps": [
+      "30 is a multiple of 6 and 5.",
+      "1/6 = 5/30 and 3/5 = 18/30.",
+      "5 + 18 = 23.",
+      "So 23/30 of the books."
+     ],
+     "ex": {
+      "main": "**23/30.** 5/30 + 18/30 = 23/30. 4/11 adds tops and bottoms; 4/15 renames 1/6 but leaves 3/5's top at 3; 2/3 puts 1 + 3 over 6 without renaming.",
+      "tip": "Rename both, then add."
+     }
+    },
+    {
+     "id": "q10",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Lee and Ruth both add 3/10 + 1/5. Lee writes 5/10 and Ruth writes 1/2. Who is right?",
+     "opts": [
+      "Only Ruth, because 5/10 is a different amount",
+      "Only Lee, because 10 is the common denominator",
+      "Both: 5/10 and 1/2 are equivalent fractions",
+      "Neither: the sum is 4/15"
+     ],
+     "ans": 2,
+     "hint": "Find the sum, then check whether the two answers name the same amount.",
+     "steps": [
+      "1/5 = 2/10.",
+      "3/10 + 2/10 = 5/10.",
+      "5/10 simplifies: divide top and bottom by 5 to get 1/2.",
+      "So both answers are the same amount."
+     ],
+     "ex": {
+      "main": "**Both.** 5/10 and 1/2 are equivalent: same size, written two ways. 1/2 is in simplest form. 4/15 adds tops and bottoms.",
+      "tip": "Equivalent answers are both correct; simplest form is just tidier."
+     }
+    },
+    {
+     "id": "q11",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "If you add 1/4 + 1/6 using 24 as the denominator instead of 12, does the sum change?",
+     "opts": [
+      "No, but only because 24 is the least common denominator",
+      "Yes: a larger denominator always gives a larger sum",
+      "Yes: 24 is not a multiple of 6, so it cannot be used",
+      "No: 10/24 and 5/12 name the same amount"
+     ],
+     "ans": 3,
+     "hint": "Work it both ways and compare.",
+     "steps": [
+      "With 12: 3/12 + 2/12 = 5/12.",
+      "With 24: 6/24 + 4/24 = 10/24.",
+      "10/24 simplifies to 5/12.",
+      "So the sum does not change."
+     ],
+     "ex": {
+      "main": "**No.** Any common denominator gives the same amount; a bigger one just gives bigger numbers to simplify. 24 is a multiple of 6, and the least common denominator is 12, not 24.",
+      "tip": "Any common denominator works; the least one saves simplifying."
+     }
+    },
+    {
+     "id": "q12",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Which fraction goes in the box?  1/5 + □ = 7/10",
+     "opts": [
+      "1/2",
+      "3/5",
+      "1 1/5",
+      "9/10"
+     ],
+     "ans": 0,
+     "hint": "What do you add to 1/5 to reach 7/10? Rename 1/5 in tenths first.",
+     "steps": [
+      "1/5 = 2/10.",
+      "2/10 + □ = 7/10.",
+      "7 − 2 = 5, so □ = 5/10.",
+      "5/10 = 1/2."
+     ],
+     "ex": {
+      "main": "**1/2.** 2/10 + 5/10 = 7/10. 3/5 forgets to rename 1/5 and takes away 1/10; 1 1/5 subtracts tops and bottoms; 9/10 adds instead of finding the missing part.",
+      "tip": "Check by adding it back."
+     }
+    },
+    {
+     "id": "q13",
+     "lv": 2,
+     "from": "source",
+     "kind": "mc",
+     "q": "Why does the denominator stay 9 when you add 2/9 + 5/9 = 7/9?",
+     "opts": [
+      "Denominators are always copied from the first fraction",
+      "The pieces are all ninths; adding counts how many ninths there are",
+      "The denominators should be added, so 7/9 is wrong",
+      "Denominators are only changed when you subtract"
+     ],
+     "ans": 1,
+     "hint": "What does the denominator tell you about the pieces?",
+     "steps": [
+      "The denominator names the size of the pieces: ninths.",
+      "2 ninths and 5 ninths make 7 ninths.",
+      "The pieces do not change size, so the denominator stays 9."
+     ],
+     "ex": {
+      "main": "**The pieces are all ninths.** Adding counts pieces of one size, so only the count, the numerator, changes. Adding the denominators would give 7/18, which is smaller than 5/9 alone.",
+      "tip": "The denominator is the name of the piece."
+     }
+    },
+    {
+     "id": "q14",
+     "lv": 3,
+     "from": "source",
+     "kind": "mc",
+     "q": "Maya spends 1/3 of a day at school and 5/12 of the day sleeping. What fraction of the day is that in all?",
+     "opts": [
+      "1/2",
+      "2/5",
+      "3/4",
+      "2"
+     ],
+     "ans": 2,
+     "hint": "12 is already a multiple of 3.",
+     "steps": [
+      "1/3 = 4/12.",
+      "4/12 + 5/12 = 9/12.",
+      "9/12 = 3/4 in simplest form.",
+      "So it is 3/4 of the day."
+     ],
+     "ex": {
+      "main": "**3/4.** 4/12 + 5/12 = 9/12 = 3/4. 2/5 adds tops and bottoms; 1/2 writes 1/3 as 1/12 by changing only the denominator; 2 puts 1 + 5 over 3.",
+      "tip": "Simplify at the end."
+     }
+    }
+   ],
+   "round": 10,
+   "series": "Unit 7",
+   "libv": 1
+  }
+ }
+}
