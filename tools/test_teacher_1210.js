@@ -2,7 +2,7 @@
    Points the clock at Monday 12/14 so it cannot rot, and pins: the Unit 6
    vocabulary quiz suggestion on Wednesday 12/16, the 12/11 essay and grammar
    quiz still listed, the fixer deadline on Thursday 12/17 as a Writing note
-   that reaches Coming up, no row for the undated post-break test, and no
+   that reaches Coming up, the post-break test only once the 12/18 newsletter dated it, and no
    name or late-penalty detail in anything shipped. */
 const { chromium } = require('playwright');
 const port = process.argv[2] || 8427;
@@ -23,7 +23,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
             gram: sg('sg-wri-2026-12-11-gram'), fx,
             onDay: eventsOn('2026-12-17').some(e => e === fx || e.name === 'Grammar quiz fixers due'),
             coming: /Grammar quiz fixers due/.test(txt),
-            postBreak: SUGGESTED_ASSESS.some(s => /vocabulary test/i.test(s.title)),
+            postBreak: SUGGESTED_ASSESS.filter(s => /vocabulary test/i.test(s.title)).every(s => s.date === '2027-01-06'),
             wd16: new Date('2026-12-16T12:00:00Z').getUTCDay(),
             wd17: new Date('2026-12-17T12:00:00Z').getUTCDay(),
             ids: SUGGESTED_ASSESS.map(s => s.id), cls: CLASS_BY_ID && !!CLASS_BY_ID.english};
@@ -35,7 +35,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) fails++
   ok(r.fx && r.fx.start === '2026-12-17' && !r.fx.end && r.fx.classId === 'writing' && r.fx.kind === 'note', 'fixer deadline is a one-day Writing note on 12/17');
   ok(r.onDay, 'the deadline lands on 12/17');
   ok(r.coming, 'it reaches Coming up from Monday 12/14');
-  ok(!r.postBreak, 'no row for the post-break vocabulary test, which has no date');
+  ok(r.postBreak, 'the post-break vocabulary test appears only once dated (1/6, from the 12/18 newsletter)');
   ok(new Set(r.ids).size === r.ids.length, 'suggestion ids unique');
   const shipped = JSON.stringify([r.vq, r.fx]);
   ok(!/@|\b(Mr|Mrs|Ms|Dr)\.|\d+\s*%|late/i.test(shipped), 'no name, email, percentage or late-penalty detail');

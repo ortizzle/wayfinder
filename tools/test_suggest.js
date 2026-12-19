@@ -73,7 +73,9 @@ const port = process.argv[2] || 8302;
 
   // and it should now drive the runway / study plan like a real test
   const plan = live.pick && await pg.evaluate((pick) => {
-    const p = studyPlan(AZ.today());
+    // Plan from three days before the test: a suggestion can sit beyond the
+    // plan's two-week window (1/6 seen from 12/19), which says nothing.
+    const p = studyPlan(AZ.shift(pick.date, -3));
     const m = p.find(x => x.classId === pick.classId);
     return m ? m.why || (m.reasons||[]).join('; ') : 'no entry for ' + pick.classId;
   }, live.pick);

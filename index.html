@@ -1790,7 +1790,7 @@ const Store = {
 const STUDENT = { grade:4 };
 /* Shown in Settings. Bump on every deploy, in step with sw.js CACHE_VERSION,
    as 'vNN · one-to-three words on what shipped'. */
-const APP_VERSION = 'v218 · Unit 7 fractions';
+const APP_VERSION = 'v219 · January dates';
 const DEFAULT_ROSTER = { studentName:'', school:'', teachers:{}, backupUrl:'' };
 function roster(){ return { ...DEFAULT_ROSTER, ...(DATA.records['roster']||{}) }; }
 function setRoster(k,v){
@@ -2055,11 +2055,20 @@ const CAL = {
      note:'Last day to turn in a fixer for any Quarter 2 grammar quiz.'},
     {start:'2026-12-18', name:'Early release — last day before Winter Break', icon:'🕑', kind:'early', early:true,
      dismiss:'11:40 AM', note:'No Late Bird. Class holiday party today.'},
+    /* 4th Grade Newsletter and Cub Hub of 12/18. */
+    {start:'2027-01-04', name:'Colonial America quiz fixers due', icon:'📜', kind:'note', classId:'history',
+     note:'If you are doing quiz fixers for the Colonial America quiz, they are due today, the first day back.'},
     {start:'2027-01-08', name:'Quarter 2 report cards', icon:'📊', kind:'note'},
     {start:'2027-01-15', name:'Spotlight Spectacular', icon:'🎭', kind:'celebration',
-     note:'Fourth grade at 1:15 PM in the MPR: the semester awards and your Musical Theatre concert, together.'},
+     note:'Fourth grade at 1:15 PM in the MPR: the semester awards and your Musical Theatre concert, together. The spring club catalog is previewed there too.'},
     {start:'2027-01-15', name:'Semester 1 Award Assembly', icon:'🏅', kind:'celebration', note:'Part of Spotlight Spectacular.'},
-    {start:'2027-01-22', name:'Multi-Cultural Festival', icon:'🌍', kind:'community', note:'6:00–7:30 PM.'},
+    {start:'2027-01-19', end:'2027-01-25', name:'Spring club registration', icon:'📝', kind:'note',
+     note:'Registration for spring clubs is open this week, through Monday 1/25.'},
+    {start:'2027-01-20', name:'100th Day of School', icon:'🎩', kind:'dress',
+     note:'100 Days Under the Big Top: wear your biggest hat.'},
+    {start:'2027-01-22', name:'Multi-Cultural Festival', icon:'🌍', kind:'community',
+     note:'6:00–7:30 PM. One flyer says Friday 1/29 instead, so check the date before you go.'},
+    {start:'2027-01-27', name:'SHINE lunch', icon:'🍱', kind:'community'},
     {start:'2027-02-03', name:'Early release — Professional Development', icon:'🕑', kind:'early', early:true},
     {start:'2027-02-19', name:'Night Under the Big Top', icon:'🎪', kind:'community', note:'6:00–7:30 PM.'},
     {start:'2027-03-12', name:'Early release — Parent/teacher conferences', icon:'🕑', kind:'early', early:true},
@@ -3631,7 +3640,12 @@ const SUGGESTED_ASSESS = [
      12/16. Its Study Menu (homework, a grown-up signs it) is due the same
      day; that lives in CAL.events. The Unit 8 shelf covers the material. */
   {id:'sg-hist-2026-12-16', classId:'history', kind:'quiz',
-   title:'History quiz · Colonial America', date:'2026-12-16'}
+   title:'History quiz · Colonial America', date:'2026-12-16'},
+  /* 4th Grade Newsletter of 12/18. */
+  {id:'sg-eng-2027-01-06', classId:'english', kind:'test',
+   title:'Vocabulary test · Wordly Wise Unit 6', date:'2027-01-06'},
+  {id:'sg-math-2027-01-08', classId:'math', kind:'quiz',
+   title:'Math quiz · Unit 7, lessons 7-1 to 7-5', date:'2027-01-08'}
 ];
 
 /* Mission Control reads the sibling app's gist, read-only — never merged,

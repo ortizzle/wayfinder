@@ -2087,6 +2087,51 @@ older science tests now point at the new shelves; `test_chem_test.js`
 compares shelf names unordered, because the subject screen puts the most
 recent book first.
 
+### The newsletter and Cub Hub of 12/18 (v219)
+
+Chris, after the 12/19 note's report: *"Let's go ahead and update the app with
+these details."* Both files read through text layers.
+
+**`SUGGESTED_ASSESS`:**
+
+| id | title |
+|---|---|
+| `sg-eng-2027-01-06` | Vocabulary test · Wordly Wise Unit 6 |
+| `sg-math-2027-01-08` | Math quiz · Unit 7, lessons 7-1 to 7-5 |
+
+The Unit 6 test was undated in the 12/10 note (v212); this issue dates it.
+The Unit 7 quiz is covered by Lessons 1, 2, 3 and 5 (v218); there is still no
+7-4 page.
+
+**`CAL.events`:**
+
+- Colonial America quiz fixers due Monday 1/4, a History note worded for
+  anyone doing them, never as a verdict on the quiz
+- spring club registration 1/19–1/25, a plain note with **no** `screen:'clubs'`
+  door, because the clubs screen holds the fall catalog and the spring one is
+  not out yet
+- the 100th Day of School, Wednesday 1/20, `kind:'dress'` ("wear your biggest
+  hat", the Big Top theme)
+- SHINE lunch 1/27
+- the Spotlight Spectacular note now says the spring club catalog is previewed
+  there
+- **the Multicultural Festival keeps 1/22** (the Cub Hub's dates list and
+  save-the-dates both say so) and its note names the flyer that says Friday
+  1/29, so she checks. Chris was told about the conflict.
+
+**Left out:** the Space unit test and the Nouns and Adjectives unit test (no
+dates yet), Writing's "Word Roots" vocabulary, the teacher names and emails,
+the donor lists, and the yearbook.
+
+`tools/test_newsletter_1218.js` (15 assertions) points the clock at 1/4 and
+1/20 and pins every row above, the weekdays, the fixers and the dress day on
+Today, and a sweep for a name, an email, a percentage or an exclamation mark.
+Two older tests were updated for what changed, not for rot:
+`test_teacher_1210.js` asserted the Unit 6 test had no row while it was
+undated, and now asserts it appears only once dated; `test_suggest.js` builds
+its study plan from three days before the suggestion under test, since 1/6
+seen from 12/19 is past the plan's two-week window and proved nothing.
+
 ### Unit 7 · fractions and mixed numbers, ten lessons (v218)
 
 Chris: *"Made some updates to the files for River's math, let's update some
